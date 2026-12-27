@@ -17,8 +17,8 @@ jobs:
     name: Build Linux x86_64 binary via Nix flake
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: DeterminateSystems/nix-installer-action@v16
+      - uses: actions/checkout@v7
+      - uses: DeterminateSystems/nix-installer-action@v23
       - name: Build BloodBank binary
         run: |
           nix build .#default
@@ -27,7 +27,7 @@ jobs:
           chmod +x dist/bloodbank-linux-x86_64
           (cd dist && sha256sum bloodbank-linux-x86_64 > SHA256SUMS)
       - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: bloodbank-linux-x86_64
           path: dist/
@@ -37,7 +37,7 @@ jobs:
     needs: linux-x86_64
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: bloodbank-linux-x86_64
           path: dist/

@@ -13,8 +13,8 @@ jobs:
     name: Validate registry, CSP, palette, and static catalog
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Check manifests and generated outputs
@@ -45,7 +45,7 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ vars.ENABLE_BLOOD_CI == 'true' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: DeterminateSystems/nix-installer-action@v16
+      - uses: actions/checkout@v7
+      - uses: DeterminateSystems/nix-installer-action@v23
       - name: Build and verify BloodBank via flake
         run: nix flake check
