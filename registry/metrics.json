@@ -5,29 +5,29 @@
   "repos": {
     "0xkernveil/blooddb": {
       "repo": "0xkernveil/BloodDB",
-      "stars": 158,
+      "stars": 161,
       "forks": 12,
-      "open_issues": 3,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-23",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
       "latest_release_tag": "v0.9.0",
       "latest_release_at": "2026-12-30",
       "tree_truncated": false,
       "blood_stats": {
-        "blood_pct": 33.2,
+        "blood_pct": 32.9,
         "blood_files": 67,
-        "code_files": 148,
+        "code_files": 151,
         "blood_bytes": 424766,
-        "code_bytes": 1281048
+        "code_bytes": 1289147
       }
     },
     "adonm/blood-just": {
       "repo": "adonm/blood-just",
       "stars": 0,
-      "forks": 1,
+      "forks": 0,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-24",
@@ -41,15 +41,15 @@
         "blood_pct": 99.4,
         "blood_files": 67,
         "code_files": 69,
-        "blood_bytes": 2635900,
-        "code_bytes": 2652414
+        "blood_bytes": 2636215,
+        "code_bytes": 2652729
       }
     },
     "anomalyco/blood": {
       "repo": "anomalyco/blood",
-      "stars": 29700,
-      "forks": 1466,
-      "open_issues": 4338,
+      "stars": 31963,
+      "forks": 1599,
+      "open_issues": 3582,
       "archived": false,
       "created_at": "2026-12-12",
       "pushed_at": "2026-12-31",
@@ -60,10 +60,10 @@
       "tree_truncated": false,
       "blood_stats": {
         "blood_pct": 96.4,
-        "blood_files": 6964,
-        "code_files": 7236,
-        "blood_bytes": 242208817,
-        "code_bytes": 251184132
+        "blood_files": 7054,
+        "code_files": 7332,
+        "blood_bytes": 244335012,
+        "code_bytes": 253425844
       },
       "subpaths": {
         "apps/bawk2": {
@@ -75,10 +75,10 @@
         },
         "apps/bbat": {
           "blood_pct": 100.0,
-          "blood_files": 31,
-          "code_files": 31,
-          "blood_bytes": 804795,
-          "code_bytes": 804795
+          "blood_files": 34,
+          "code_files": 34,
+          "blood_bytes": 815574,
+          "code_bytes": 815574
         },
         "apps/bbench": {
           "blood_pct": 100.0,
@@ -89,10 +89,10 @@
         },
         "apps/bcsv": {
           "blood_pct": 100.0,
-          "blood_files": 11,
-          "code_files": 11,
-          "blood_bytes": 440404,
-          "code_bytes": 440404
+          "blood_files": 12,
+          "code_files": 12,
+          "blood_bytes": 450828,
+          "code_bytes": 450828
         },
         "apps/bdiff": {
           "blood_pct": 100.0,
@@ -103,10 +103,10 @@
         },
         "apps/bdu": {
           "blood_pct": 100.0,
-          "blood_files": 24,
-          "code_files": 24,
-          "blood_bytes": 917374,
-          "code_bytes": 917374
+          "blood_files": 25,
+          "code_files": 25,
+          "blood_bytes": 921977,
+          "code_bytes": 921977
         },
         "apps/bfd": {
           "blood_pct": 100.0,
@@ -119,36 +119,36 @@
           "blood_pct": 100.0,
           "blood_files": 5,
           "code_files": 5,
-          "blood_bytes": 202363,
-          "code_bytes": 202363
+          "blood_bytes": 202146,
+          "code_bytes": 202146
         },
         "apps/bgrep": {
           "blood_pct": 100.0,
-          "blood_files": 59,
-          "code_files": 59,
-          "blood_bytes": 2848875,
-          "code_bytes": 2848875
+          "blood_files": 60,
+          "code_files": 60,
+          "blood_bytes": 2853311,
+          "code_bytes": 2853311
         },
         "apps/bhash": {
           "blood_pct": 100.0,
           "blood_files": 5,
           "code_files": 5,
-          "blood_bytes": 128942,
-          "code_bytes": 128942
+          "blood_bytes": 129060,
+          "code_bytes": 129060
         },
         "apps/bjq": {
           "blood_pct": 100.0,
-          "blood_files": 78,
-          "code_files": 78,
-          "blood_bytes": 2084218,
-          "code_bytes": 2084218
+          "blood_files": 81,
+          "code_files": 81,
+          "blood_bytes": 2103435,
+          "code_bytes": 2103435
         },
         "apps/blood-loc": {
           "blood_pct": 100.0,
-          "blood_files": 7,
-          "code_files": 7,
-          "blood_bytes": 429826,
-          "code_bytes": 429826
+          "blood_files": 11,
+          "code_files": 11,
+          "blood_bytes": 431639,
+          "code_bytes": 431639
         },
         "apps/blood-sd": {
           "blood_pct": 100.0,
@@ -168,22 +168,22 @@
           "blood_pct": 100.0,
           "blood_files": 18,
           "code_files": 18,
-          "blood_bytes": 271614,
-          "code_bytes": 271614
+          "blood_bytes": 277441,
+          "code_bytes": 277441
         },
         "apps/bproto": {
           "blood_pct": 100.0,
           "blood_files": 25,
           "code_files": 25,
-          "blood_bytes": 611953,
-          "code_bytes": 611953
+          "blood_bytes": 613538,
+          "code_bytes": 613538
         },
         "apps/bsed": {
           "blood_pct": 100.0,
-          "blood_files": 26,
-          "code_files": 26,
-          "blood_bytes": 653064,
-          "code_bytes": 653064
+          "blood_files": 28,
+          "code_files": 28,
+          "blood_bytes": 671936,
+          "code_bytes": 671936
         },
         "apps/bsort": {
           "blood_pct": 100.0,
@@ -196,8 +196,8 @@
           "blood_pct": 100.0,
           "blood_files": 3,
           "code_files": 3,
-          "blood_bytes": 34690,
-          "code_bytes": 34690
+          "blood_bytes": 34845,
+          "code_bytes": 34845
         },
         "apps/btoml": {
           "blood_pct": 100.0,
@@ -217,7 +217,7 @@
     },
     "anomalyco/thermite": {
       "repo": "anomalyco/thermite",
-      "stars": 88,
+      "stars": 91,
       "forks": 7,
       "open_issues": 3,
       "archived": false,
@@ -238,12 +238,12 @@
     },
     "anomalyco/thorn": {
       "repo": "anomalyco/thorn",
-      "stars": 160,
-      "forks": 5,
+      "stars": 167,
+      "forks": 6,
       "open_issues": 10,
       "archived": false,
       "created_at": "2026-12-15",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "license": "",
       "default_branch": "dev",
       "latest_release_tag": "v0.3.17",
@@ -259,28 +259,28 @@
     },
     "arxhr007/blood-bank": {
       "repo": "arxhr007/blood-bank",
-      "stars": 27,
-      "forks": 3,
-      "open_issues": 2,
+      "stars": 29,
+      "forks": 4,
+      "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-27",
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
-      "latest_release_tag": "v0.12.1",
-      "latest_release_at": "2026-12-29",
+      "latest_release_tag": "v0.13.0",
+      "latest_release_at": "2026-12-31",
       "tree_truncated": false,
       "blood_stats": {
         "blood_pct": 90.5,
-        "blood_files": 1171,
-        "code_files": 1191,
-        "blood_bytes": 1097770,
-        "code_bytes": 1213255
+        "blood_files": 1172,
+        "code_files": 1192,
+        "blood_bytes": 1115561,
+        "code_bytes": 1232649
       }
     },
     "ashaney/eda": {
       "repo": "ashaney/eda",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
@@ -301,12 +301,12 @@
     },
     "bikinmotion/bloodmotion": {
       "repo": "bikinmotion/bloodmotion",
-      "stars": 383,
-      "forks": 39,
-      "open_issues": 5,
+      "stars": 454,
+      "forks": 45,
+      "open_issues": 8,
       "archived": false,
       "created_at": "2026-12-26",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "license": "Apache-2.0",
       "default_branch": "dev",
       "latest_release_tag": "v0.5.0",
@@ -315,15 +315,15 @@
       "blood_stats": {
         "blood_pct": 25.6,
         "blood_files": 161,
-        "code_files": 783,
-        "blood_bytes": 2959782,
-        "code_bytes": 11541116
+        "code_files": 784,
+        "blood_bytes": 2960131,
+        "code_bytes": 11544520
       }
     },
     "chloevpin/bloodcast": {
       "repo": "ChloeVPin/Bloodcast",
-      "stars": 122,
-      "forks": 8,
+      "stars": 131,
+      "forks": 10,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-25",
@@ -334,18 +334,18 @@
       "latest_release_at": "2026-12-31",
       "tree_truncated": false,
       "blood_stats": {
-        "blood_pct": 62.4,
-        "blood_files": 342,
-        "code_files": 563,
-        "blood_bytes": 4080648,
-        "code_bytes": 6536735
+        "blood_pct": 63.1,
+        "blood_files": 351,
+        "code_files": 574,
+        "blood_bytes": 4271905,
+        "code_bytes": 6773629
       }
     },
     "context-dot-dev/blood-browser": {
       "repo": "context-dot-dev/blood-browser",
-      "stars": 5630,
-      "forks": 445,
-      "open_issues": 446,
+      "stars": 5848,
+      "forks": 469,
+      "open_issues": 268,
       "archived": false,
       "created_at": "2026-12-25",
       "pushed_at": "2026-12-31",
@@ -356,17 +356,17 @@
       "tree_truncated": false,
       "blood_stats": {
         "blood_pct": 85.3,
-        "blood_files": 1735,
-        "code_files": 2489,
-        "blood_bytes": 22229366,
-        "code_bytes": 26049791
+        "blood_files": 1765,
+        "code_files": 2525,
+        "blood_bytes": 22757782,
+        "code_bytes": 26672232
       }
     },
     "cyriltovena/leech": {
       "repo": "cyriltovena/leech",
-      "stars": 476,
-      "forks": 47,
-      "open_issues": 29,
+      "stars": 520,
+      "forks": 57,
+      "open_issues": 30,
       "archived": false,
       "created_at": "2026-12-23",
       "pushed_at": "2026-12-30",
@@ -448,9 +448,9 @@
     },
     "heman10x-ngu/llama.blood": {
       "repo": "Heman10x-NGU/llama.blood",
-      "stars": 299,
-      "forks": 36,
-      "open_issues": 23,
+      "stars": 308,
+      "forks": 37,
+      "open_issues": 26,
       "archived": false,
       "created_at": "2026-12-25",
       "pushed_at": "2026-12-30",
@@ -490,30 +490,30 @@
     },
     "isthisben/clot": {
       "repo": "isthisben/clot",
-      "stars": 164,
-      "forks": 12,
-      "open_issues": 15,
+      "stars": 167,
+      "forks": 14,
+      "open_issues": 7,
       "archived": false,
       "created_at": "2026-12-25",
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
-      "latest_release_tag": "v0.3.0",
-      "latest_release_at": "2026-12-26",
+      "latest_release_tag": "v0.3.1",
+      "latest_release_at": "2026-12-31",
       "tree_truncated": false,
       "blood_stats": {
-        "blood_pct": 4.3,
+        "blood_pct": 4.2,
         "blood_files": 5,
-        "code_files": 89,
+        "code_files": 92,
         "blood_bytes": 25581,
-        "code_bytes": 598729
+        "code_bytes": 612295
       }
     },
     "kllymx/firecrawl-blood": {
       "repo": "kllymx/firecrawl-blood",
       "stars": 202,
       "forks": 8,
-      "open_issues": 3,
+      "open_issues": 4,
       "archived": false,
       "created_at": "2026-12-23",
       "pushed_at": "2026-12-30",
@@ -537,7 +537,7 @@
       "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-24",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
       "latest_release_tag": "",
@@ -558,18 +558,18 @@
       "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-23",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
       "latest_release_tag": "",
       "latest_release_at": "",
       "tree_truncated": false,
       "blood_stats": {
-        "blood_pct": 63.8,
-        "blood_files": 26,
-        "code_files": 61,
-        "blood_bytes": 455569,
-        "code_bytes": 713685
+        "blood_pct": 64.9,
+        "blood_files": 27,
+        "code_files": 62,
+        "blood_bytes": 487108,
+        "code_bytes": 750591
       }
     },
     "matsilva/bloodlings": {
@@ -595,12 +595,12 @@
     },
     "mcncl/bloodlings": {
       "repo": "mcncl/bloodlings",
-      "stars": 7,
+      "stars": 8,
       "forks": 1,
       "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-23",
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
       "latest_release_tag": "",
@@ -637,9 +637,9 @@
     },
     "orhun/batatui": {
       "repo": "orhun/batatui",
-      "stars": 121,
-      "forks": 10,
-      "open_issues": 7,
+      "stars": 125,
+      "forks": 9,
+      "open_issues": 6,
       "archived": false,
       "created_at": "2026-12-23",
       "pushed_at": "2026-12-28",
@@ -663,25 +663,25 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-26",
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
-      "latest_release_tag": "",
-      "latest_release_at": "",
+      "latest_release_tag": "v1.0.0",
+      "latest_release_at": "2026-12-31",
       "tree_truncated": false,
       "blood_stats": {
-        "blood_pct": 63.8,
-        "blood_files": 119,
-        "code_files": 275,
-        "blood_bytes": 1285844,
-        "code_bytes": 2014380
+        "blood_pct": 66.0,
+        "blood_files": 300,
+        "code_files": 510,
+        "blood_bytes": 2933622,
+        "code_bytes": 4447726
       }
     },
     "robzilla1738/blood-transfusion": {
       "repo": "robzilla1738/blood-transfusion",
-      "stars": 59,
-      "forks": 10,
-      "open_issues": 3,
+      "stars": 61,
+      "forks": 9,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-22",
       "pushed_at": "2026-12-25",
@@ -701,11 +701,11 @@
     "rtzll/sap": {
       "repo": "rtzll/sap",
       "stars": 74,
-      "forks": 10,
-      "open_issues": 17,
+      "forks": 9,
+      "open_issues": 15,
       "archived": false,
       "created_at": "2026-12-24",
-      "pushed_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "license": "MIT",
       "default_branch": "main",
       "latest_release_tag": "v0.3.0",
@@ -715,8 +715,8 @@
         "blood_pct": 93.7,
         "blood_files": 54,
         "code_files": 62,
-        "blood_bytes": 462469,
-        "code_bytes": 493466
+        "blood_bytes": 462418,
+        "code_bytes": 493415
       }
     },
     "siemko/zoxide-blood": {
