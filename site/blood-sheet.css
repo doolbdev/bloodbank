@@ -685,7 +685,63 @@ body.is-locked {
   display: block;
 }
 
-/* Rankings leaderboard */
+/* Rankings leaderboard + Top-3 editorial podium */
+.bs-podium {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.bs-podium-card {
+  appearance: none;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 14px 12px;
+  background: var(--bs-surface-2);
+  border: 1px solid var(--bs-rule-soft);
+  border-top: 3px solid var(--bs-warn);
+  border-radius: 4px;
+  color: var(--bs-ink-1);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.16s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease;
+}
+.bs-podium-card.is-first { border-top-color: var(--bs-accent); border-top-width: 4px; }
+.bs-podium-card:hover { border-color: var(--bs-accent); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22); }
+.bs-podium-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.bs-podium-num {
+  font: 800 22px/1 var(--bs-mono);
+  color: var(--bs-warn);
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.bs-podium-card.is-first .bs-podium-num { color: var(--bs-accent-text); }
+.bs-podium-name { font-weight: 800; font-size: 15px; line-height: 1.2; color: var(--bs-ink-1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bs-podium-desc {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--bs-ink-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+.bs-podium-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--bs-rule-soft);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
 .bs-rank-list { display: flex; flex-direction: column; gap: 6px; }
 .bs-rank-row {
   appearance: none;
@@ -730,6 +786,25 @@ body.is-locked {
   font-size: 13px;
   color: var(--bs-ink-2);
 }
+
+/* Auto-discovered radar rows (unreviewed, no install authority) */
+.bs-radar-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px 14px;
+  padding: 10px 12px;
+  background: var(--bs-surface-2);
+  border: 1px dashed var(--bs-rule);
+  border-radius: 4px;
+  color: var(--bs-ink-1);
+  text-decoration: none;
+  transition: border-color 0.14s ease, transform 0.14s ease;
+}
+.bs-radar-row:hover { border-color: var(--bs-accent); border-style: solid; transform: translateX(2px); }
+.bs-radar-desc { font-size: 12.5px; color: var(--bs-ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bs-radar-side { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap; }
+.bs-badge-unreviewed { border-style: dashed; border-color: var(--bs-rule); color: var(--bs-ink-3); text-transform: lowercase; }
 
 /* Badge preview box (store + inspector) */
 .bs-badge-preview {
@@ -822,9 +897,22 @@ body.is-locked {
   background: var(--bs-surface);
   border: 1px solid var(--bs-rule-soft);
   border-radius: 4px;
-  transition: border-color 0.16s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: border-color 0.16s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease;
 }
-.bs-card:hover { border-color: var(--bs-accent); transform: translateY(-2px); }
+.bs-card.is-top-rank { border-top: 2px solid var(--bs-warn); }
+.bs-card.is-first-rank { border-top: 3px solid var(--bs-accent); }
+.bs-card:hover { border-color: var(--bs-accent); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22); }
+.bs-card-meta-num { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--bs-ink-2); }
+.bs-drawer-share {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--bs-surface-2);
+  border: 1px dashed var(--bs-rule);
+  border-radius: 4px;
+}
 .bs-card-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .bs-app-head-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .bs-app-icon {
@@ -1098,6 +1186,7 @@ body.is-locked {
 .bs-footer a:hover { color: var(--bs-ink-1); }
 
 @media (max-width: 900px) {
+  .bs-podium { grid-template-columns: 1fr; }
   .bs-band { grid-template-columns: minmax(0, 1fr); }
   .bs-rail { position: static; }
   .bs-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

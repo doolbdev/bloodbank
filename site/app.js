@@ -90,6 +90,8 @@
     orgs: [],
     rankings: null,
     history: null,
+    discovered: [],
+    discoveredSnapshot: "",
     snapshot: "",
     query: "",
     sort: "relevance",
@@ -103,6 +105,12 @@
     activeChart: "categories",
     activeRank: "all_time",
     activeFx: "pure",
+    initialApp: "",
+    openAppId: "",
+    radarTab: "all",
+    radarQuery: "",
+    radarSort: "stars",
+    radarLimit: 12,
     simSelected: ["grep", "fd", "jq", "du"],
     inkStir: null
   };
@@ -613,7 +621,44 @@
       return;
     }
 
-    rows.forEach(function (entry, idx) {
+    var podiumCount = rows.length >= 3 ? 3 : 0;
+    if (podiumCount > 0) {
+      var podium = el("div", { class: "bs-podium" });
+      rows.slice(0, podiumCount).forEach(function (entry, idx) {
+        var app = appMap[entry.id];
+        var card = el("button", { type: "button", class: idx === 0 ? "bs-podium-card is-first" : "bs-podium-card" });
+        var head = el("div", { class: "bs-podium-head" });
+        head.appendChild(makeAppIcon(app || entry, "bs-app-icon"));
+        head.appendChild(el("span", { class: "bs-podium-num" }, "0" + (idx + 1)));
+        card.appendChild(head);
+        card.appendChild(el("div", { class: "bs-podium-name" }, entry.name));
+        var badges = el("div", { class: "bs-badges" });
+        if (entry.org && entry.org.verified) badges.appendChild(makeVerifiedBadge(entry.org));
+        else badges.appendChild(el("span", { class: "bs-badge" }, entry.category));
+        if (entry.category_rank && entry.category_rank <= 3 && entry.stars > 0 && !entry.is_monorepo_subpath) {
+          badges.appendChild(el("span", { class: "bs-badge bs-badge-rank" }, "#" + entry.category_rank + " " + entry.category));
+        }
+        card.appendChild(badges);
+        if (app && app.description) card.appendChild(el("div", { class: "bs-podium-desc" }, app.description));
+        var foot = el("div", { class: "bs-podium-foot" });
+        var metric = (mode === "rising_week" && typeof entry.delta === "number")
+          ? ("+" + entry.delta.toLocaleString() + " ★")
+          : (entry.is_monorepo_subpath ? "monorepo" : ((entry.stars || 0).toLocaleString() + " ★"));
+        foot.appendChild(el("span", { class: "bs-rank-score" }, metric));
+        if (app && typeof app.blood_pct === "number") {
+          foot.appendChild(el("span", { class: "bs-rail-note" }, app.blood_pct.toFixed(0) + "% Blood"));
+        } else {
+          foot.appendChild(el("span", { class: "bs-rail-note" }, entry.category));
+        }
+        card.appendChild(foot);
+        if (app) card.addEventListener("click", function () { openInspector(app); });
+        podium.appendChild(card);
+      });
+      list.appendChild(podium);
+    }
+
+    rows.slice(podiumCount).forEach(function (entry, rIdx) {
+      var idx = rIdx + podiumCount;
       var app = appMap[entry.id];
       var btn = el("button", { type: "button", class: "bs-rank-row" });
       btn.appendChild(el("span", { class: "bs-rank-pos" }, "#" + (idx + 1)));
@@ -895,9 +940,29 @@
     var actionRow = el("div", { class: "bs-badges" });
     actionRow.appendChild(el("a", { class: "bs-btn bs-btn-primary", href: app.url, target: "_blank", rel: "noopener noreferrer" }, "Open repository"));
     var copyInfo = el("button", { type: "button", class: "bs-copy-btn" }, "Copy CLI cmd");
-    copyInfo.addEventListener("click", function () { copyText(copyInfo, "./build/bloodbank info " + app.id); });
+    copyInfo.addEventListener("click", function () { copyText(copyInfo, "bloodbank info " + app.id); });
     actionRow.appendChild(copyInfo);
     body.appendChild(actionRow);
+
+    var showcaseUrl = siteOrigin() + "/?app=" + encodeURIComponent(app.id);
+    var shareBar = el("div", { class: "bs-drawer-share" });
+    shareBar.appendChild(el("span", { class: "bs-rail-label" }, "share"));
+    var copyLink = el("button", { type: "button", class: "bs-copy-btn" }, "Copy showcase link");
+    copyLink.addEventListener("click", function () { copyText(copyLink, showcaseUrl); });
+    var copyPost = el("button", { type: "button", class: "bs-copy-btn" }, "Copy launch post");
+    copyPost.addEventListener("click", function () {
+      var rankBit = (!isMonorepoSubpath(app) && app.category_rank && app.category_rank <= 3)
+        ? (" — #" + app.category_rank + " in " + app.category)
+        : "";
+      var statsBits = [];
+      if (!isMonorepoSubpath(app) && app.stars > 0) statsBits.push(app.stars.toLocaleString() + " GitHub stars");
+      if (typeof app.blood_pct === "number") statsBits.push(app.blood_pct.toFixed(1) + "% Blood");
+      var statsTxt = statsBits.length ? (" (" + statsBits.join(", ") + ")") : "";
+      copyText(copyPost, app.name + " is on BloodBank" + rankBit + statsTxt + ". " + showcaseUrl);
+    });
+    shareBar.appendChild(copyLink);
+    shareBar.appendChild(copyPost);
+    body.appendChild(shareBar);
 
     var badgeSec = el("div");
     badgeSec.appendChild(el("h3", { class: "bs-drawer-section-title" }, "Embed badge (README)"));
@@ -922,7 +987,8 @@
       swLight.setAttribute("aria-pressed", t === "light" ? "true" : "false");
       var origin = siteOrigin();
       var imgUrl = origin + "/badge/apps/" + app.id + suffix + ".svg";
-      badgePre.textContent = "[![" + app.name + " on BloodBank](" + imgUrl + ")](" + origin + "/)";
+      var linkUrl = origin + "/?app=" + encodeURIComponent(app.id);
+      badgePre.textContent = "[![" + app.name + " on BloodBank](" + imgUrl + ")](" + linkUrl + ")";
     }
     swDark.addEventListener("click", function () { updateAppBadge("dark"); });
     swLight.addEventListener("click", function () { updateAppBadge("light"); });
@@ -939,7 +1005,8 @@
     copyHtml.addEventListener("click", function () {
       var suffix = badgeTheme === "light" ? "-light" : "";
       var origin = siteOrigin();
-      var html = '<a href="' + origin + '/"><img src="' + origin + '/badge/apps/' + app.id + suffix + '.svg" alt="' + app.name + ' on BloodBank" width="328" height="56"></a>';
+      var linkUrl = origin + "/?app=" + encodeURIComponent(app.id);
+      var html = '<a href="' + linkUrl + '"><img src="' + origin + '/badge/apps/' + app.id + suffix + '.svg" alt="' + app.name + ' on BloodBank" width="328" height="56"></a>';
       copyText(copyHtml, html);
     });
     badgeActions.appendChild(copyMd);
@@ -1003,6 +1070,8 @@
     featDet.appendChild(fdb);
     body.appendChild(featDet);
 
+    state.openAppId = app.id;
+    syncUrl();
     back.hidden = false;
     setScrollLock(true);
     requestAnimationFrame(function () { back.classList.add("is-open"); });
@@ -1011,6 +1080,8 @@
   function closeInspector() {
     var back = document.getElementById("drawer-backdrop");
     if (back.hidden) return;
+    state.openAppId = "";
+    syncUrl();
     back.classList.remove("is-open");
     if (drawerCloseTimer) window.clearTimeout(drawerCloseTimer);
     drawerCloseTimer = window.setTimeout(function () {
@@ -1040,6 +1111,7 @@
     if (state.need.length) p.set("need", state.need.join(","));
     if (state.officialOnly) p.set("official", "1");
     if (state.guiOnly) p.set("gui", "1");
+    if (state.openAppId) p.set("app", state.openAppId);
     var qs = p.toString();
     try { window.history.replaceState(null, "", qs ? ("?" + qs) : window.location.pathname); } catch (_) {}
   }
@@ -1053,6 +1125,7 @@
       state.need = p.get("need") ? p.get("need").split(",").filter(Boolean) : [];
       state.officialOnly = p.get("official") === "1";
       state.guiOnly = p.get("gui") === "1";
+      state.initialApp = p.get("app") || "";
       document.getElementById("search-input").value = state.query;
       document.getElementById("official-only").checked = state.officialOnly;
       document.getElementById("gui-only").checked = state.guiOnly;
@@ -1101,7 +1174,12 @@
 
     rows.forEach(function (row) {
       var app = row.app;
-      var card = el("article", { class: "bs-card" });
+      var cardCls = "bs-card";
+      if (!isMonorepoSubpath(app) && app.category_rank && app.stars > 0) {
+        if (app.category_rank === 1) cardCls += " is-first-rank";
+        else if (app.category_rank <= 3) cardCls += " is-top-rank";
+      }
+      var card = el("article", { class: cardCls });
       var head = el("div", { class: "bs-card-head" });
       var left = el("div", { class: "bs-app-head-left" });
       left.appendChild(makeAppIcon(app, "bs-app-icon"));
@@ -1122,6 +1200,7 @@
         badges.appendChild(el("span", { class: r.relation === "direct" ? "bs-badge bs-badge-direct" : "bs-badge bs-badge-partial" }, r.id));
       });
       app.features.slice(0, 2).forEach(function (f) { badges.appendChild(el("span", { class: "bs-badge bs-badge-info" }, f)); });
+      if (app.latest_release_tag) badges.appendChild(el("span", { class: "bs-badge bs-badge-info" }, app.latest_release_tag));
       var extra = Math.max(0, app.features.length - 2) + Math.max(0, app.replaces.length - 2);
       if (extra > 0) badges.appendChild(el("span", { class: "bs-badge" }, "+" + extra));
       if (row.missingClaim) badges.appendChild(el("span", { class: "bs-badge" }, "unknown"));
@@ -1129,7 +1208,10 @@
       card.appendChild(makeBloodMeter(app));
 
       var foot = el("div", { class: "bs-card-foot" });
-      foot.appendChild(el("span", null, isMonorepoSubpath(app) ? (app.license || "MIT") + " · monorepo" : (app.license || "—") + " · " + app.stars.toLocaleString() + " ★"));
+      var footText = isMonorepoSubpath(app)
+        ? ((app.license || "MIT") + " · monorepo")
+        : ((app.license || "—") + " · " + app.stars.toLocaleString() + " ★" + (typeof app.stars_delta_7d === "number" && app.stars_delta_7d > 0 ? " (+" + app.stars_delta_7d + ")" : ""));
+      foot.appendChild(el("span", { class: "bs-card-meta-num" }, footText));
       var actions = el("div", { class: "bs-card-actions" });
       var insBtn = el("button", { type: "button", class: "bs-btn" }, "Inspect");
       insBtn.addEventListener("click", function () { openInspector(app); });
@@ -1271,6 +1353,99 @@
     }).catch(function () { pre.textContent = "Failed to load."; });
   }
 
+  function renderRadar() {
+    var list = document.getElementById("radar-list");
+    var cap = document.getElementById("radar-caption");
+    var note = document.getElementById("radar-note");
+    var moreBtn = document.getElementById("radar-more");
+    if (!list || !cap) return;
+    list.textContent = "";
+    var all = state.discovered || [];
+    if (note && state.discoveredSnapshot) {
+      note.textContent = "Snapshot " + state.discoveredSnapshot + " · " + all.length + " unlisted repos. Unreviewed until promoted.";
+    }
+    var q = state.radarQuery.trim().toLowerCase();
+    var rows = all.filter(function (item) {
+      if (state.radarTab === "package" && !item.has_package_blood) return false;
+      if (state.radarTab === "corroborated" && (!item.sources || item.sources.length < 2)) return false;
+      if (state.radarTab === "official" && !item.official) return false;
+      if (!q) return true;
+      var hay = [
+        item.repo || "",
+        item.subpath || "",
+        item.description || "",
+        (item.topics || []).join(" ")
+      ].join(" ").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+    rows.sort(function (a, b) {
+      if (state.radarSort === "blood_pct") {
+        var pa = (a.blood_stats && typeof a.blood_stats.blood_pct === "number") ? a.blood_stats.blood_pct : -1;
+        var pb = (b.blood_stats && typeof b.blood_stats.blood_pct === "number") ? b.blood_stats.blood_pct : -1;
+        if (pb !== pa) return pb - pa;
+      } else if (state.radarSort === "pushed_at") {
+        var da = a.pushed_at || "";
+        var db = b.pushed_at || "";
+        if (db !== da) return db < da ? -1 : 1;
+      }
+      return (b.stars || 0) - (a.stars || 0);
+    });
+    var total = rows.length;
+    var shown = rows.slice(0, state.radarLimit);
+    if (!shown.length) {
+      list.appendChild(el("div", { class: "bs-rank-empty" }, "No unreviewed repositories match this filter."));
+      cap.textContent = "0 of " + all.length + " discovered";
+      if (moreBtn) moreBtn.hidden = true;
+      return;
+    }
+    shown.forEach(function (item) {
+      var rawUrl = item.repository || "";
+      var safeUrl = rawUrl.indexOf("https://github.com/") === 0
+        ? (item.subpath ? rawUrl + "/tree/HEAD/" + item.subpath : rawUrl)
+        : "#radar";
+      var row = el("a", {
+        class: "bs-radar-row",
+        href: safeUrl,
+        target: "_blank",
+        rel: "noopener noreferrer"
+      });
+      var main = el("div", { class: "bs-rank-main" });
+      var title = el("div", { class: "bs-rank-title" });
+      title.appendChild(el("span", null, item.subpath ? (item.repo + "#" + item.subpath) : item.repo));
+      title.appendChild(el("span", { class: "bs-badge bs-badge-unreviewed" }, "unreviewed"));
+      if (item.has_package_blood) title.appendChild(el("span", { class: "bs-badge bs-badge-info" }, "package.blood"));
+      if (item.license) title.appendChild(el("span", { class: "bs-badge bs-badge-info" }, item.license));
+      if (item.sources && item.sources.length >= 2) {
+        title.appendChild(el("span", { class: "bs-badge bs-badge-partial" }, item.sources.length + " sources"));
+      }
+      main.appendChild(title);
+      if (item.description) main.appendChild(el("span", { class: "bs-radar-desc" }, item.description));
+      var meta = [];
+      if (item.pushed_at) meta.push("pushed " + item.pushed_at);
+      if (item.sources && item.sources.length) meta.push(item.sources.slice(0, 2).join(", "));
+      main.appendChild(el("span", { class: "bs-rank-meta" }, meta.join(" · ")));
+      row.appendChild(main);
+
+      var side = el("div", { class: "bs-radar-side" });
+      side.appendChild(el("span", { class: "bs-rank-score" }, (item.stars || 0).toLocaleString() + " ★"));
+      if (item.blood_stats && typeof item.blood_stats.blood_pct === "number") {
+        side.appendChild(el("span", { class: "bs-rank-meta" }, item.blood_stats.blood_pct.toFixed(1) + "% Blood"));
+      }
+      row.appendChild(side);
+      list.appendChild(row);
+    });
+    cap.textContent = "Showing " + shown.length + " of " + total + " unreviewed · no install authority";
+    if (moreBtn) {
+      if (total > shown.length) {
+        var rem = Math.min(24, total - shown.length);
+        moreBtn.textContent = "Show more (+" + rem + ")";
+        moreBtn.hidden = false;
+      } else {
+        moreBtn.hidden = true;
+      }
+    }
+  }
+
   function bindTabs() {
     Array.prototype.forEach.call(document.querySelectorAll("[data-rank]"), function (btn) {
       btn.addEventListener("click", function () {
@@ -1285,6 +1460,15 @@
         state.activeChart = btn.getAttribute("data-chart");
         Array.prototype.forEach.call(btn.parentElement.querySelectorAll("[data-chart]"), function (b) { b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
         renderChart();
+        moveIndicator(btn.parentElement);
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-radar]"), function (btn) {
+      btn.addEventListener("click", function () {
+        state.radarTab = btn.getAttribute("data-radar");
+        state.radarLimit = 12;
+        Array.prototype.forEach.call(btn.parentElement.querySelectorAll("[data-radar]"), function (b) { b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
+        renderRadar();
         moveIndicator(btn.parentElement);
       });
     });
@@ -1343,6 +1527,18 @@
       ev.target.value = "";
       syncDropdown(ev.target);
     });
+    var radarSearch = document.getElementById("radar-search");
+    if (radarSearch) {
+      radarSearch.addEventListener("input", function (ev) { state.radarQuery = ev.target.value; state.radarLimit = 12; renderRadar(); });
+    }
+    var radarSort = document.getElementById("radar-sort");
+    if (radarSort) {
+      radarSort.addEventListener("change", function (ev) { state.radarSort = ev.target.value; state.radarLimit = 12; renderRadar(); });
+    }
+    var radarMore = document.getElementById("radar-more");
+    if (radarMore) {
+      radarMore.addEventListener("click", function () { state.radarLimit += 24; renderRadar(); });
+    }
     document.getElementById("search-input").addEventListener("input", function (ev) { state.query = ev.target.value; syncUrl(); renderCatalog(); });
     document.getElementById("sort-select").addEventListener("change", function (ev) { state.sort = ev.target.value; renderCatalog(); });
     document.getElementById("category-select").addEventListener("change", function (ev) { state.category = ev.target.value; syncUrl(); renderCatalog(); });
@@ -1390,7 +1586,7 @@
     initTheme();
     initInkCanvas();
     restoreUrl();
-    ["category-select", "sort-select", "sim-preset", "data-select"].forEach(function (id) {
+    ["category-select", "sort-select", "radar-sort", "sim-preset", "data-select"].forEach(function (id) {
       enhanceSelect(document.getElementById(id));
     });
     bindTabs();
@@ -1408,7 +1604,8 @@
       fetch("./api/v1/categories.json").then(function (r) { return r.json(); }),
       fetch("./api/v1/orgs.json").then(function (r) { return r.json(); }),
       fetch("./api/v1/rankings.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/history.json").then(function (r) { return r.json(); })
+      fetch("./api/v1/history.json").then(function (r) { return r.json(); }),
+      fetch("./api/v1/discovered.json").then(function (r) { return r.json(); }).catch(function () { return { snapshot: "", items: [] }; })
     ]).then(function (res) {
       state.snapshot = res[0].snapshot || "";
       state.apps = res[0].items || [];
@@ -1418,14 +1615,21 @@
       state.orgs = res[4].items || [];
       state.rankings = res[5] || null;
       state.history = res[6] || null;
+      state.discoveredSnapshot = (res[7] && res[7].snapshot) || "";
+      state.discovered = (res[7] && res[7].items) || [];
       renderKpis();
       renderRankings();
+      renderRadar();
       renderChart();
       renderTransfuseSim();
       renderFilterControls();
       renderCatalog();
       renderCompare();
       refreshAllIndicators();
+      if (state.initialApp) {
+        var target = state.apps.find(function (a) { return a.id === state.initialApp; });
+        if (target) openInspector(target);
+      }
     }).catch(function () {
       document.getElementById("result-count").textContent = "Unavailable";
     });

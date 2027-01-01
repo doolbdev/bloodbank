@@ -51,6 +51,7 @@
           <div class="bs-nav-links">
             <a href="#rankings">rankings</a>
             <a href="#catalog">apps</a>
+            <a href="#radar">radar</a>
             <a href="#pulse">stats</a>
             <a href="#transfuse">replace</a>
             <a href="#effects">how it works</a>
@@ -171,6 +172,40 @@
               <span id="unknown-note" class="bs-rail-note"></span>
             </div>
             <div id="apps-grid" class="bs-grid"></div>
+          </div>
+        </section>
+
+        <section id="radar" class="bs-band" aria-label="Auto-discovered unreviewed Blood projects">
+          <aside class="bs-rail">
+            <h2>radar</h2>
+            <p id="radar-note">Auto-discovered every 12h from upstream lists and GitHub topics. Unreviewed until promoted.</p>
+          </aside>
+          <div class="bs-body">
+            <div class="bs-tabs" role="tablist" data-tab-group="radar">
+              <button type="button" class="bs-tab" role="tab" aria-selected="true" data-radar="all">all</button>
+              <button type="button" class="bs-tab" role="tab" aria-selected="false" data-radar="package">package.blood</button>
+              <button type="button" class="bs-tab" role="tab" aria-selected="false" data-radar="corroborated">multi-source</button>
+              <button type="button" class="bs-tab" role="tab" aria-selected="false" data-radar="official">official</button>
+              <span class="bs-tab-indicator" aria-hidden="true"></span>
+            </div>
+            <div class="bs-panel">
+              <div class="bs-search-shell">
+                <input id="radar-search" class="bs-search-input" type="search" placeholder="Filter discovered repos (name, topic, description)..." autocomplete="off" aria-label="Filter discovered Blood projects">
+                <select id="radar-sort" class="bs-dd-native" aria-label="Sort discovered projects">
+                  <option value="stars">GitHub stars</option>
+                  <option value="blood_pct">Blood %</option>
+                  <option value="pushed_at">Recently updated</option>
+                </select>
+              </div>
+              <div id="radar-list" class="bs-rank-list" aria-live="polite"></div>
+              <div class="bs-row-between">
+                <span id="radar-caption" class="bs-rail-note">Loading radar...</span>
+                <div class="bs-badges">
+                  <button id="radar-more" type="button" class="bs-btn" hidden>Show more</button>
+                  <a class="bs-rail-note" href="./api/v1/discovered.json">discovered.json</a>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -318,6 +353,7 @@
               <a class="bs-btn" href="./llms.txt">llms.txt</a>
               <a class="bs-btn" href="./api/v1/index.json">index.json</a>
               <a class="bs-btn" href="./api/v1/apps.json">apps.json</a>
+              <a class="bs-btn" href="./api/v1/discovered.json">discovered.json</a>
               <a class="bs-btn" href="./api/v1/rankings.json">rankings.json</a>
               <a class="bs-btn" href="./api/v1/history.json">history.json</a>
               <a class="bs-btn" href="./api/v1/orgs.json">orgs.json</a>
@@ -331,6 +367,7 @@
               <select id="data-select" class="bs-dd-native" aria-label="Preview endpoint">
                 <option value="./llms.txt">llms.txt</option>
                 <option value="./api/v1/index.json">api/v1/index.json</option>
+                <option value="./api/v1/discovered.json">api/v1/discovered.json</option>
                 <option value="./api/v1/rankings.json">api/v1/rankings.json</option>
                 <option value="./api/v1/history.json">api/v1/history.json</option>
                 <option value="./api/v1/orgs.json">api/v1/orgs.json</option>
