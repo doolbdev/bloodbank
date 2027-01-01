@@ -9,7 +9,7 @@ pub fn is_destructive_cmd(cmd: str) -> bool {
 
 /// Commands that BloodBank refuses to shadow because shells or install verification depend on them.
 pub fn is_protected_cmd(cmd: str) -> bool {
-    cmd == "bloodbank" || cmd == "sh" || cmd == "sudo" || cmd == "curl" || cmd == "sha256sum"
+    cmd == "bloodbank" || cmd == "sh" || cmd == "sudo" || cmd == "curl" || cmd == "sha256sum" || cmd == "shasum"
 }
 
 priv fn has_ctl(s: str) -> bool {

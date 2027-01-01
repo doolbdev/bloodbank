@@ -56,7 +56,7 @@ run_catalog_and_install_tests() {
 
   test -x "$BB_HOME/apps/bgrep/bgrep"
   test -L "$BB_HOME/bin/bgrep"
-  test "$(stat -c '%a' "$BB_HOME/receipts/bgrep.json")" = "600"
+  test "$(file_mode "$BB_HOME/receipts/bgrep.json")" = "600"
   test -z "$(ls -A "$BB_HOME/staging")"
   test "$("$BB_HOME/bin/bgrep" hi)" = "mock-bgrep-v1:hi"
 

@@ -45,6 +45,7 @@ test "path containment and destructive/protected command guards" {
 
     assert is_protected_cmd("curl")
     assert is_protected_cmd("sha256sum")
+    assert is_protected_cmd("shasum")
     assert is_protected_cmd("bloodbank")
     assert !is_protected_cmd("jq")
 }

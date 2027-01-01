@@ -1,6 +1,22 @@
 #!/usr/bin/env bash
 # Shared fixtures and assertions for isolated BloodBank CLI end-to-end tests.
 
+file_sha256() {
+  if command -v sha256sum >/dev/null 2>&1; then
+    sha256sum "$1" | awk '{print $1}'
+  else
+    shasum -a 256 "$1" | awk '{print $1}'
+  fi
+}
+
+file_mode() {
+  if stat -c '%a' "$1" >/dev/null 2>&1; then
+    stat -c '%a' "$1"
+  else
+    stat -f '%Lp' "$1"
+  fi
+}
+
 setup_e2e_env() {
   ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
   BIN="${BLOODBANK_BIN:-$ROOT/build/bloodbank}"
@@ -20,9 +36,9 @@ setup_e2e_env() {
   printf '#!/bin/sh\necho "mock-tools:$*"\n' > "$TMP/payload-tools.sh"
   chmod 644 "$TMP/payload-v1.sh" "$TMP/payload-v2.sh" "$TMP/payload-tools.sh"
 
-  SHA_V1="$(sha256sum "$TMP/payload-v1.sh" | awk '{print $1}')"
-  SHA_V2="$(sha256sum "$TMP/payload-v2.sh" | awk '{print $1}')"
-  SHA_TOOLS="$(sha256sum "$TMP/payload-tools.sh" | awk '{print $1}')"
+  SHA_V1="$(file_sha256 "$TMP/payload-v1.sh")"
+  SHA_V2="$(file_sha256 "$TMP/payload-v2.sh")"
+  SHA_TOOLS="$(file_sha256 "$TMP/payload-tools.sh")"
   ZERO_SHA="0000000000000000000000000000000000000000000000000000000000000000"
 
   cat > "$BAD_DATA/security.json" <<EOF
