@@ -971,9 +971,17 @@
     var badgeSec = el("div", { class: "bs-embed-sec" });
     badgeSec.appendChild(el("h3", { class: "bs-drawer-section-title" }, "Embeds (README, auto-updated every 12h)"));
     var badgeTheme = document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
-    var embedKinds = [{ id: "card", label: "Featured card", dir: "apps", w: 328, h: 56 }];
+    var embedKinds = [
+      { id: "card", label: "Featured card", dir: "apps", w: 328, h: 56 },
+      { id: "specimen", label: "Specimen", dir: "specimen", w: 520, h: 168 },
+      { id: "ticket", label: "Label ticket", dir: "ticket", w: 360, h: 108 }
+    ];
     if (!isMonorepoSubpath(app) && state.history && state.history.standalone_repos && state.history.standalone_repos[app.repo_key]) {
+      embedKinds.push({ id: "pulse", label: "CRT pulse", dir: "pulse", w: 560, h: 212 });
       embedKinds.push({ id: "stars", label: "Star history", dir: "stars", w: 560, h: 200 });
+    }
+    if (typeof app.blood_pct === "number") {
+      embedKinds.push({ id: "vial", label: "Blood vial", dir: "vial", w: 292, h: 86 });
     }
     embedKinds.push({ id: "pill", label: "Compact pill", dir: "pill", w: 180, h: 20 });
     if (typeof app.blood_pct === "number") {
@@ -1001,7 +1009,7 @@
       var rel = "./badge/" + activeEmbed.dir + "/" + app.id + suffix + ".svg";
       badgeImg.setAttribute("src", rel);
       badgeImg.setAttribute("alt", app.name + " " + activeEmbed.label + " on BloodBank");
-      if (activeEmbed.id === "stars") {
+      if (activeEmbed.id === "stars" || activeEmbed.id === "pulse" || activeEmbed.id === "specimen" || activeEmbed.id === "ticket" || activeEmbed.id === "vial") {
         badgeImg.setAttribute("width", String(activeEmbed.w));
         badgeImg.removeAttribute("height");
       } else {

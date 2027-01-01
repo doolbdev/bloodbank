@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="108" viewBox="0 0 360 108" role="img" aria-label="bmd blood bank label card">
+  <title>bmd blood bank label card</title>
+  <path d="M10 1H350Q359 1 359 10V44A10 10 0 0 0 359 64V98Q359 107 350 107H10Q1 107 1 98V64A10 10 0 0 0 1 44V10Q1 1 10 1Z" fill="#0A0A0A" stroke="#343230" stroke-width="1.5"/>
+  <line x1="270" y1="10" x2="270" y2="98" stroke="#343230" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="22" y="25" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" font-weight="700" letter-spacing="0.09em">BLOODBANK · BB-7FBE</text>
+  <text x="22" y="53" fill="#F2F2F2" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="21" font-weight="800">bmd</text>
+  <text x="22" y="75" fill="#D1BC8C" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" font-weight="700">MONOREPO · 100% BLOOD</text>
+  <rect x="22" y="84" width="94" height="15" rx="2" fill="#DC1F3A"/>
+  <text x="69.0" y="94.5" text-anchor="middle" fill="#F5F7FA" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8.5" font-weight="800">VERIFIED ORG</text>
+<rect x="282.0" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="287.0" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="292.0" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="297.0" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="303.2" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="309.4" y="20" width="1.6" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="314.0" y="20" width="1.6" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="318.6" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="323.6" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="329.8" y="20" width="1.6" height="44" fill="#F2F2F2" fill-opacity="0.82"/><rect x="334.4" y="20" width="3.2" height="44" fill="#F2F2F2" fill-opacity="0.82"/>
+  <text x="311" y="79" text-anchor="middle" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8">MIT</text>
+  <text x="311" y="94" text-anchor="middle" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="7.2">12H LIVE</text>
+</svg>

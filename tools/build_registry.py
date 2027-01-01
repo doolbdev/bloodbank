@@ -14,6 +14,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render_embeds as embeds  # noqa: E402
+import render_sheet_embeds as sheet_embeds  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_DIR = ROOT / "registry"
@@ -29,6 +30,10 @@ BADGE_APPS_DIR = BADGE_DIR / "apps"
 BADGE_PILL_DIR = BADGE_DIR / "pill"
 BADGE_PURITY_DIR = BADGE_DIR / "purity"
 BADGE_STARS_DIR = BADGE_DIR / "stars"
+BADGE_SPECIMEN_DIR = BADGE_DIR / "specimen"
+BADGE_PULSE_DIR = BADGE_DIR / "pulse"
+BADGE_VIAL_DIR = BADGE_DIR / "vial"
+BADGE_TICKET_DIR = BADGE_DIR / "ticket"
 
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{0,63}$")
 HTTPS_GH_RE = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)$")
@@ -1009,6 +1014,25 @@ def build_outputs(
             outputs[BADGE_PURITY_DIR / f"{app['id']}-light.svg"] = (
                 embeds.render_purity_pill(app, BADGE_PALETTES["light"])
             )
+        outputs[BADGE_SPECIMEN_DIR / f"{app['id']}.svg"] = (
+            sheet_embeds.render_specimen_svg(app, BADGE_PALETTES["dark"])
+        )
+        outputs[BADGE_SPECIMEN_DIR / f"{app['id']}-light.svg"] = (
+            sheet_embeds.render_specimen_svg(app, BADGE_PALETTES["light"])
+        )
+        outputs[BADGE_TICKET_DIR / f"{app['id']}.svg"] = sheet_embeds.render_ticket_svg(
+            app, BADGE_PALETTES["dark"]
+        )
+        outputs[BADGE_TICKET_DIR / f"{app['id']}-light.svg"] = (
+            sheet_embeds.render_ticket_svg(app, BADGE_PALETTES["light"])
+        )
+        if isinstance(app.get("blood_pct"), (int, float)):
+            outputs[BADGE_VIAL_DIR / f"{app['id']}.svg"] = sheet_embeds.render_vial_svg(
+                app, BADGE_PALETTES["dark"]
+            )
+            outputs[BADGE_VIAL_DIR / f"{app['id']}-light.svg"] = (
+                sheet_embeds.render_vial_svg(app, BADGE_PALETTES["light"])
+            )
         if not app["is_monorepo_subpath"] and app["repo_key"] in standalone_series:
             series = standalone_series[app["repo_key"]]
             outputs[BADGE_STARS_DIR / f"{app['id']}.svg"] = (
@@ -1018,6 +1042,16 @@ def build_outputs(
             )
             outputs[BADGE_STARS_DIR / f"{app['id']}-light.svg"] = (
                 embeds.render_star_history_svg(
+                    app, history_dates, series, BADGE_PALETTES["light"]
+                )
+            )
+            outputs[BADGE_PULSE_DIR / f"{app['id']}.svg"] = (
+                sheet_embeds.render_pulse_scope_svg(
+                    app, history_dates, series, BADGE_PALETTES["dark"]
+                )
+            )
+            outputs[BADGE_PULSE_DIR / f"{app['id']}-light.svg"] = (
+                sheet_embeds.render_pulse_scope_svg(
                     app, history_dates, series, BADGE_PALETTES["light"]
                 )
             )

@@ -37,7 +37,7 @@ jobs:
           fi
       - name: Sanity-check SVGs under site/icons and site/badge
         run: |
-          if grep -rniE '<script|foreignObject|javascript:|on[a-z]+=' site/icons/*.svg site/badge.svg site/badge/*.svg site/badge/apps/*.svg site/badge/pill/*.svg site/badge/purity/*.svg site/badge/stars/*.svg site/catalog-chart.svg; then
+          if grep -rniE '<script|foreignObject|javascript:|on[a-z]+=' site/icons/*.svg site/badge.svg site/badge/*.svg site/badge/apps/*.svg site/badge/pill/*.svg site/badge/purity/*.svg site/badge/stars/*.svg site/badge/specimen/*.svg site/badge/pulse/*.svg site/badge/vial/*.svg site/badge/ticket/*.svg site/catalog-chart.svg; then
             echo "Unsafe SVG construct found"
             exit 1
           fi
