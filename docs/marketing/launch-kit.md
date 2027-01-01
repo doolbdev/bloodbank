@@ -11,9 +11,9 @@ All four active lists returned `0` hits for `bloodpkgs` on `2027-01-01`.
 | Repo | Stars | Target file | Entry line matching CONTRIBUTING.md |
 | --- | --- | --- | --- |
 | `hashgraph-online/awesome-blood` | 591 | `README.md` | `- [BloodBank](https://bank.bloodpkgs.org/) - Open-source app catalog, static schema-1 JSON API, auto-discovery radar, and native Blood CLI for finding and comparing Blood apps.` |
-| `neiii/awesome-blood` | 72 | `projects.json` | Add `https://github.com/pedrobrantes/bloodbank` (homepage `https://bank.bloodpkgs.org/`) matching `projects.schema.json`. |
-| `ExtraBinoss/awesome-blood` | 60 | `DEVELOPER_TOOLS.md` | `- [BloodBank](https://github.com/pedrobrantes/bloodbank) ([\`@pedrobrantes\`](https://github.com/pedrobrantes)) - Browse, compare, and install Blood apps with a native Blood CLI, static JSON API, and automated discovery radar. [Try it](https://bank.bloodpkgs.org/)` |
-| `build-on-blood/awesome-blood` | 39 | `README.md` + `links.json` | `- [pedrobrantes/bloodbank](https://github.com/pedrobrantes/bloodbank) - Open-source app catalog, auto-discovery radar, static JSON API, and native Blood CLI for Blood apps. Added by pedrobrantes · 2027-01-01 · source: repo README.` |
+| `neiii/awesome-blood` | 72 | `projects.json` | Add `https://github.com/doolbdev/bloodbank` (homepage `https://bank.bloodpkgs.org/`) matching `projects.schema.json`. |
+| `ExtraBinoss/awesome-blood` | 60 | `DEVELOPER_TOOLS.md` | `- [BloodBank](https://github.com/doolbdev/bloodbank) ([\`@doolbdev\`](https://github.com/doolbdev)) - Browse, compare, and install Blood apps with a native Blood CLI, static JSON API, and automated discovery radar. [Try it](https://bank.bloodpkgs.org/)` |
+| `build-on-blood/awesome-blood` | 39 | `README.md` + `links.json` | `- [doolbdev/bloodbank](https://github.com/doolbdev/bloodbank) - Open-source app catalog, auto-discovery radar, static JSON API, and native Blood CLI for Blood apps. Added by pedrobrantes · 2027-01-01 · source: repo README.` |
 
 Check `hashgraph-online/awesome-blood`: merging there also triggers a free nightly HOL Blood Scanner run, a page in the HOL Blood registry, and a scan badge.
 
@@ -35,7 +35,7 @@ Check `hashgraph-online/awesome-blood`: merging there also triggers a free night
 >
 > One honest caveat: Blood is still pre-alpha (`0.0.24`), and its authors warn that Blood's crypto and TLS stacks are unaudited. Remote downloads and SHA-256 checks in the CLI delegate to system `curl` and `sha256sum`/`shasum`. Unknown features stay labeled `unknown` instead of being guessed as missing.
 >
-> Source: https://github.com/pedrobrantes/bloodbank
+> Source: https://github.com/doolbdev/bloodbank
 > Feedback, corrections, and manifest PRs are very welcome.
 
 ## 3. Reddit Variants
@@ -48,7 +48,7 @@ Check `hashgraph-online/awesome-blood`: merging there also triggers a free night
 >
 > Right now it tracks 78 curated apps plus an automated Radar of 243 newly discovered repos refreshed every 12h. The CLI (`v0.2.1-alpha`, Linux x86_64/ARM64, macOS ARM64, experimental Windows) includes `transfuse`, which scans your local `PATH` (zero telemetry) and lists Blood equivalents you already have replacements for.
 >
-> Repo: https://github.com/pedrobrantes/bloodbank
+> Repo: https://github.com/doolbdev/bloodbank
 > Pre-alpha note: Blood's crypto/TLS are unaudited, so `bloodbank install` delegates HTTPS and SHA-256 checks to system `curl` and `sha256sum`/`shasum`.
 
 ### `r/opensource` / `r/programming`
@@ -61,11 +61,11 @@ Use the Show HN comment body trimmed to 2-3 short paragraphs, highlighting the `
 1. The Blood ecosystem grew faster than manual lists can keep up. I shipped BloodBank v0.2.1-alpha: 78 curated apps, an auto-discovery Radar tracking 243 more repos every 12h, and a native Blood CLI for Linux, macOS, and experimental Windows. https://bank.bloodpkgs.org/
 2. Every app gets a direct shareable showcase link (like `?app=blooddesk`), a Top-3 category podium, live Blood % measured from source bytes, and dark/light README badges that link right back to that showcase. Unknown features stay marked `unknown`.
 3. Security boundaries stay explicit: Blood is pre-alpha (`0.0.24`), so crypto and TLS are unaudited. The CLI delegates HTTPS fetches and SHA-256 checks to system `curl` and `sha256sum`/`shasum`, and Radar repos stay `unreviewed` with zero install authority until curated.
-4. No accounts, no cookies, strict CSP (`default-src 'none'`), static schema-1 JSON APIs, `llms.txt`, and Sigstore-attested releases. Code and manifests (MIT): https://github.com/pedrobrantes/bloodbank
+4. No accounts, no cookies, strict CSP (`default-src 'none'`), static schema-1 JSON APIs, `llms.txt`, and Sigstore-attested releases. Code and manifests (MIT): https://github.com/doolbdev/bloodbank
 
 ## 5. Blood Discord / Community Channels
 
-> Hey folks, I built BloodBank (https://bank.bloodpkgs.org/), an independent open-source catalog, auto-discovery radar, and native Blood CLI (`v0.2.1-alpha`). It currently lists 78 curated apps (including 31 from `anomalyco`) and tracks 243 more repos automatically in `#radar` as `unreviewed`. If your app is listed, click it to grab its direct `?app=<id>` link and dark/light README badge, or open a quick PR if anything needs fixing. Zero tracking, MIT: https://github.com/pedrobrantes/bloodbank
+> Hey folks, I built BloodBank (https://bank.bloodpkgs.org/), an independent open-source catalog, auto-discovery radar, and native Blood CLI (`v0.2.1-alpha`). It currently lists 78 curated apps (including 31 from `anomalyco`) and tracks 243 more repos automatically in `#radar` as `unreviewed`. If your app is listed, click it to grab its direct `?app=<id>` link and dark/light README badge, or open a quick PR if anything needs fixing. Zero tracking, MIT: https://github.com/doolbdev/bloodbank
 
 ## 6. Top Outreach Targets (Manual, Personalized, Never Bulk-Spam)
 

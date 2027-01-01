@@ -39,6 +39,7 @@ AWESOME_REPOS = (
 SEARCH_TOPICS = ("blood-lang", "blood-language", "anomalyco-blood", "bloodlang")
 SKIP_REPOS = {
     "anomalyco/blood",
+    "doolbdev/bloodbank",
     "pedrobrantes/bloodbank",
     "grisetio/blood-nix",
     "infinitytmbots/packages.blood",

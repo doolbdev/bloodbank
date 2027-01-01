@@ -30,7 +30,7 @@ Prioridade:
 >
 > Aviso importante: Blood ainda esta em pre-alpha (`0.0.24`) e a criptografia/TLS nativos nao sao auditados. No CLI, downloads HTTPS e verificacao SHA-256 sao delegados ao `curl` e `sha256sum`/`shasum` do sistema.
 >
-> Repositorio (MIT): https://github.com/pedrobrantes/bloodbank
+> Repositorio (MIT): https://github.com/doolbdev/bloodbank
 
 ## 3. Show HN, Reddit, X/Bluesky e Discord
 

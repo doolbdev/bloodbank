@@ -7,14 +7,14 @@ BloodBank publishes the static `site/` directory to **two hosts**, keeping `bank
 | Host | URL | Security Headers | Role |
 | --- | --- | --- | --- |
 | Cloudflare Pages (`bloodbank-api`) | `https://bloodbank-api.pages.dev/` + **`https://bank.bloodpkgs.org/`** | Full HTTP headers via `site/_headers` | Primary production domain (`infinitytmbots/packages.blood#15`) |
-| GitHub Pages | `https://pedrobrantes.github.io/bloodbank/` | `<meta>` CSP in `site/index.html` | Redundant mirror (no `site/CNAME`!) |
+| GitHub Pages | `https://doolbdev.github.io/bloodbank/` | `<meta>` CSP in `site/index.html` | Redundant mirror (no `site/CNAME`!) |
 
 Important: **do not** add a `site/CNAME` file pointing to `bank.bloodpkgs.org`, because that domain belongs to Cloudflare Pages and GitHub Pages would conflict or fail TLS issuance.
 
 ## 1. Push Public Repository
 
 ```sh
-gh repo create pedrobrantes/bloodbank --public --source=. --remote=origin --push
+gh repo create doolbdev/bloodbank --public --source=. --remote=origin --push
 ```
 
 After pushing:
@@ -26,7 +26,7 @@ After pushing:
 
 ## 2. Connect Cloudflare Pages
 
-1. In Cloudflare Dashboard -> **Workers & Pages -> Create -> Pages -> Connect to Git**, select `pedrobrantes/bloodbank`.
+1. In Cloudflare Dashboard -> **Workers & Pages -> Create -> Pages -> Connect to Git**, select `doolbdev/bloodbank`.
 2. Build settings:
    - Framework preset: `None`
    - Build command: *(empty)*

@@ -6,9 +6,9 @@ Estruturado a partir de `~/projects/marketing/templates/campaign-brief.md` (`Tra
 
 ## 1. Produto e Posicionamento
 
-- **Projeto / repo**: BloodBank (`pedrobrantes/bloodbank`)
+- **Projeto / repo**: BloodBank (`doolbdev/bloodbank`)
 - **URL principal**: `https://bank.bloodpkgs.org/` (Cloudflare Pages via `infinitytmbots/packages.blood`)
-- **URL espelho**: `https://pedrobrantes.github.io/bloodbank/` (GitHub Pages)
+- **URL espelho**: `https://doolbdev.github.io/bloodbank/` (GitHub Pages)
 - **Proposta de valor em uma frase**: Descubra, compare e inspecione apps escritos em Blood sem rastreamento, com claims honestos (`unknown`), APIs JSON estaticas e CLI nativo rapido em Blood.
 - **Regiao e idioma**: `GLOBAL (EN / USD)` com documentacao pareada em `PT-BR`
 - **Trilha principal**: `saas_plg` (catalogo dev open source + CLI PLG)

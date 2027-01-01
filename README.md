@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pedrobrantes/bloodbank/actions/workflows/ci.yml"><img src="https://github.com/pedrobrantes/bloodbank/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/pedrobrantes/bloodbank/actions/workflows/pages.yml"><img src="https://github.com/pedrobrantes/bloodbank/actions/workflows/pages.yml/badge.svg" alt="GitHub Pages"></a>
-  <a href="https://github.com/pedrobrantes/bloodbank/releases"><img src="https://img.shields.io/github/v/release/pedrobrantes/bloodbank?include_prereleases&style=flat&labelColor=0A0A0A&color=DC1F3A" alt="Release"></a>
+  <a href="https://github.com/doolbdev/bloodbank/actions/workflows/ci.yml"><img src="https://github.com/doolbdev/bloodbank/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/doolbdev/bloodbank/actions/workflows/pages.yml"><img src="https://github.com/doolbdev/bloodbank/actions/workflows/pages.yml/badge.svg" alt="GitHub Pages"></a>
+  <a href="https://github.com/doolbdev/bloodbank/releases"><img src="https://img.shields.io/github/v/release/doolbdev/bloodbank?include_prereleases&style=flat&labelColor=0A0A0A&color=DC1F3A" alt="Release"></a>
   <a href="https://bank.bloodpkgs.org/"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fbank.bloodpkgs.org%2Fbadge%2Fapps.json&style=flat&labelColor=0A0A0A&color=DC1F3A" alt="Verified Blood Apps"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-v0.0.24_pre--alpha-D1BC8C?style=flat&labelColor=0A0A0A" alt="Blood v0.0.24"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-F2F2F2?style=flat&labelColor=0A0A0A" alt="MIT License"></a>
@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://bank.bloodpkgs.org/">Live (bank.bloodpkgs.org)</a> ·
-  <a href="https://pedrobrantes.github.io/bloodbank/">Mirror (GitHub Pages)</a> ·
+  <a href="https://doolbdev.github.io/bloodbank/">Mirror (GitHub Pages)</a> ·
   <a href="https://bank.bloodpkgs.org/llms.txt">llms.txt</a> ·
   <a href="./README.pt-BR.md">Portugues (BR)</a>
 </p>
@@ -54,7 +54,7 @@ flowchart LR
 ## Live Hosting
 
 - Primary (Cloudflare Pages `bloodbank-api`, full HTTP security headers via `site/_headers`): `https://bank.bloodpkgs.org/` (`https://bloodbank-api.pages.dev/`, custom domain via merged `infinitytmbots/packages.blood#15`)
-- Mirror (GitHub Pages, relative paths + `<meta>` CSP): `https://pedrobrantes.github.io/bloodbank/`
+- Mirror (GitHub Pages, relative paths + `<meta>` CSP): `https://doolbdev.github.io/bloodbank/`
 - Deployment runbook: [docs/DEPLOY.md](./docs/DEPLOY.md)
 
 ## Repository Layout
