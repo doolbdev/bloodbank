@@ -735,6 +735,23 @@ def enrich_rankings(
         ],
         key=lambda a: (-a["stars_delta_30d"], -a["stars"], a["id"]),
     )
+    current_year_prefix = f"{ref_date.year}-"
+    current_year_apps = [
+        a for a in standalone if a["repo_created_at"].startswith(current_year_prefix)
+    ]
+    if len(current_year_apps) >= 3:
+        window_year = ref_date.year
+    else:
+        years = sorted(
+            {
+                int(a["repo_created_at"][:4])
+                for a in standalone
+                if len(a["repo_created_at"]) >= 4 and a["repo_created_at"][:4].isdigit()
+            },
+            reverse=True,
+        )
+        window_year = years[0] if years else ref_date.year
+    year_prefix = f"{window_year}-"
     top_year = sorted(
         [a for a in standalone if a["repo_created_at"].startswith(year_prefix)],
         key=lambda a: (-a["stars"], a["id"]),
@@ -746,7 +763,7 @@ def enrich_rankings(
 
     return {
         "history_days": len(history),
-        "window_year": ref_date.year,
+        "window_year": window_year,
         "new_this_week": [compact(a) for a in new_week[:12]],
         "new_this_month": [compact(a) for a in new_month[:20]],
         "rising_week": {

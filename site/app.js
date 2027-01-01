@@ -583,6 +583,10 @@
     if (note) {
       note.textContent = "Synced " + (r.metrics_snapshot || r.snapshot) + " · " + r.history_days + "d history. Monorepo sub-apps stay unranked.";
     }
+    var yearTab = document.querySelector('[data-rank="year"]');
+    if (yearTab && r.window_year) {
+      yearTab.textContent = "top " + r.window_year;
+    }
     var appMap = {};
     state.apps.forEach(function (a) { appMap[a.id] = a; });
 
