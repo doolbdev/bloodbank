@@ -1007,13 +1007,13 @@ body.is-locked {
 [data-cable="pure"] .bs-call-spark { stroke: var(--bs-good); }
 [data-cable].is-fault .bs-pen { stroke: var(--bs-accent); }
 .bs-fx-left, .bs-fx-right { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; }
-.bs-fx-left { gap: 28px; }
+.bs-fx-left { gap: 38px; }
 .bs-fx-right { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; justify-items: center; width: 100%; }
 .bs-fx-device { display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .bs-fx-art { display: block; width: 120px; height: 108px; }
 .bs-fx-art-fn { width: 152px; height: 92px; }
 .bs-fx-art-pure { width: 132px; height: 56px; }
-.bs-fx-cap { font-size: 11.5px; color: var(--bs-ink-2); text-align: center; white-space: nowrap; }
+.bs-fx-cap { position: relative; z-index: 1; padding: 0 5px; border-radius: 3px; background: var(--bs-surface); font-size: 11.5px; color: var(--bs-ink-2); text-align: center; white-space: nowrap; }
 
 /* Floating Compare Bar */
 .bs-compare-bar {
