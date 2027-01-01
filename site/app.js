@@ -968,38 +968,70 @@
     shareBar.appendChild(copyPost);
     body.appendChild(shareBar);
 
-    var badgeSec = el("div");
-    badgeSec.appendChild(el("h3", { class: "bs-drawer-section-title" }, "Embed badge (README)"));
+    var badgeSec = el("div", { class: "bs-embed-sec" });
+    badgeSec.appendChild(el("h3", { class: "bs-drawer-section-title" }, "Embeds (README, auto-updated every 12h)"));
     var badgeTheme = document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+    var embedKinds = [{ id: "card", label: "Featured card", dir: "apps", w: 328, h: 56 }];
+    if (!isMonorepoSubpath(app) && state.history && state.history.standalone_repos && state.history.standalone_repos[app.repo_key]) {
+      embedKinds.push({ id: "stars", label: "Star history", dir: "stars", w: 560, h: 200 });
+    }
+    embedKinds.push({ id: "pill", label: "Compact pill", dir: "pill", w: 180, h: 20 });
+    if (typeof app.blood_pct === "number") {
+      embedKinds.push({ id: "purity", label: "Blood %", dir: "purity", w: 120, h: 20 });
+    }
+    var activeEmbed = embedKinds[0];
+
+    var kindRow = el("div", { class: "bs-chip-group" });
+    var kindBtns = [];
     var badgeBox = el("div", { class: "bs-badge-preview" });
     var badgeImg = el("img", {
       class: "bs-badge-img",
       src: "./badge/apps/" + app.id + (badgeTheme === "light" ? "-light" : "") + ".svg",
-      alt: app.name + " on BloodBank badge",
-      width: "328",
-      height: "56"
+      alt: app.name + " on BloodBank"
     });
     var sw = el("div", { class: "bs-badge-switch" });
     var swDark = el("button", { type: "button", class: "bs-chip", "aria-pressed": badgeTheme === "dark" ? "true" : "false" }, "dark");
     var swLight = el("button", { type: "button", class: "bs-chip", "aria-pressed": badgeTheme === "light" ? "true" : "false" }, "light");
     var badgePre = el("pre", { class: "bs-source" });
-    function updateAppBadge(t) {
+
+    function updateAppBadge(t, kindObj) {
       badgeTheme = t;
+      if (kindObj) activeEmbed = kindObj;
       var suffix = t === "light" ? "-light" : "";
-      badgeImg.setAttribute("src", "./badge/apps/" + app.id + suffix + ".svg");
+      var rel = "./badge/" + activeEmbed.dir + "/" + app.id + suffix + ".svg";
+      badgeImg.setAttribute("src", rel);
+      badgeImg.setAttribute("alt", app.name + " " + activeEmbed.label + " on BloodBank");
+      if (activeEmbed.id === "stars") {
+        badgeImg.setAttribute("width", String(activeEmbed.w));
+        badgeImg.removeAttribute("height");
+      } else {
+        badgeImg.removeAttribute("width");
+        badgeImg.setAttribute("height", String(activeEmbed.h));
+      }
       swDark.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
       swLight.setAttribute("aria-pressed", t === "light" ? "true" : "false");
+      kindBtns.forEach(function (pair) {
+        pair[0].setAttribute("aria-pressed", pair[1].id === activeEmbed.id ? "true" : "false");
+      });
       var origin = siteOrigin();
-      var imgUrl = origin + "/badge/apps/" + app.id + suffix + ".svg";
+      var imgUrl = origin + "/badge/" + activeEmbed.dir + "/" + app.id + suffix + ".svg";
       var linkUrl = origin + "/?app=" + encodeURIComponent(app.id);
       badgePre.textContent = "[![" + app.name + " on BloodBank](" + imgUrl + ")](" + linkUrl + ")";
     }
+
+    embedKinds.forEach(function (k) {
+      var kb = el("button", { type: "button", class: "bs-chip", "aria-pressed": k.id === activeEmbed.id ? "true" : "false" }, k.label);
+      kb.addEventListener("click", function () { updateAppBadge(badgeTheme, k); });
+      kindBtns.push([kb, k]);
+      kindRow.appendChild(kb);
+    });
     swDark.addEventListener("click", function () { updateAppBadge("dark"); });
     swLight.addEventListener("click", function () { updateAppBadge("light"); });
     sw.appendChild(swDark);
     sw.appendChild(swLight);
     badgeBox.appendChild(badgeImg);
     badgeBox.appendChild(sw);
+    badgeSec.appendChild(kindRow);
     badgeSec.appendChild(badgeBox);
     badgeSec.appendChild(badgePre);
     var badgeActions = el("div", { class: "bs-badges" });
@@ -1010,13 +1042,14 @@
       var suffix = badgeTheme === "light" ? "-light" : "";
       var origin = siteOrigin();
       var linkUrl = origin + "/?app=" + encodeURIComponent(app.id);
-      var html = '<a href="' + linkUrl + '"><img src="' + origin + '/badge/apps/' + app.id + suffix + '.svg" alt="' + app.name + ' on BloodBank" width="328" height="56"></a>';
+      var imgUrl = origin + "/badge/" + activeEmbed.dir + "/" + app.id + suffix + ".svg";
+      var html = '<a href="' + linkUrl + '"><img src="' + imgUrl + '" alt="' + app.name + ' on BloodBank"></a>';
       copyText(copyHtml, html);
     });
     badgeActions.appendChild(copyMd);
     badgeActions.appendChild(copyHtml);
     badgeSec.appendChild(badgeActions);
-    updateAppBadge(badgeTheme);
+    updateAppBadge(badgeTheme, activeEmbed);
     body.appendChild(badgeSec);
 
     if (app.replaces.length) {

@@ -12,6 +12,9 @@ import tomllib
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import render_embeds as embeds  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_DIR = ROOT / "registry"
 APPS_DIR = REGISTRY_DIR / "apps"
@@ -23,6 +26,9 @@ SITE_DIR = ROOT / "site"
 API_DIR = SITE_DIR / "api" / "v1"
 BADGE_DIR = SITE_DIR / "badge"
 BADGE_APPS_DIR = BADGE_DIR / "apps"
+BADGE_PILL_DIR = BADGE_DIR / "pill"
+BADGE_PURITY_DIR = BADGE_DIR / "purity"
+BADGE_STARS_DIR = BADGE_DIR / "stars"
 
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{0,63}$")
 HTTPS_GH_RE = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)$")
@@ -990,6 +996,31 @@ def build_outputs(
         outputs[BADGE_APPS_DIR / f"{app['id']}-light.svg"] = render_app_badge(
             app, "light"
         )
+        outputs[BADGE_PILL_DIR / f"{app['id']}.svg"] = embeds.render_compact_pill(
+            app, BADGE_PALETTES["dark"]
+        )
+        outputs[BADGE_PILL_DIR / f"{app['id']}-light.svg"] = embeds.render_compact_pill(
+            app, BADGE_PALETTES["light"]
+        )
+        if isinstance(app.get("blood_pct"), (int, float)):
+            outputs[BADGE_PURITY_DIR / f"{app['id']}.svg"] = embeds.render_purity_pill(
+                app, BADGE_PALETTES["dark"]
+            )
+            outputs[BADGE_PURITY_DIR / f"{app['id']}-light.svg"] = (
+                embeds.render_purity_pill(app, BADGE_PALETTES["light"])
+            )
+        if not app["is_monorepo_subpath"] and app["repo_key"] in standalone_series:
+            series = standalone_series[app["repo_key"]]
+            outputs[BADGE_STARS_DIR / f"{app['id']}.svg"] = (
+                embeds.render_star_history_svg(
+                    app, history_dates, series, BADGE_PALETTES["dark"]
+                )
+            )
+            outputs[BADGE_STARS_DIR / f"{app['id']}-light.svg"] = (
+                embeds.render_star_history_svg(
+                    app, history_dates, series, BADGE_PALETTES["light"]
+                )
+            )
 
     return outputs
 
