@@ -76,11 +76,45 @@
 
   var PLATFORM_LIST = [
     ["linux", "Linux"],
-    ["macos", "macOS"],
     ["windows", "Windows"],
+    ["macos", "macOS"],
     ["android", "Android"],
     ["ios", "iOS"]
   ];
+
+  /* Pure monochrome 16x16 currentColor icons (strict CSP safe, zero external requests). */
+  var OS_ICON_PATHS = {
+    linux: [
+      "M8 1.5c-1.5 0-2.5 1.2-2.5 2.9 0 1-.2 1.7-.9 2.7-.8 1.2-1.4 2.5-1.1 3.9.2.9.9 1.6 1.7 1.8-.3.3-.6.6-.5 1 .1.5.8.7 1.7.7.6 0 1.1-.1 1.6-.4.5.3 1 .4 1.6.4.9 0 1.6-.2 1.7-.7.1-.4-.2-.7-.5-1 .8-.2 1.5-.9 1.7-1.8.3-1.4-.3-2.7-1.1-3.9-.7-1-.9-1.7-.9-2.7C10.5 2.7 9.5 1.5 8 1.5Zm-.8 2.6a.45.45 0 1 1 0 .9.45.45 0 0 1 0-.9Zm1.6 0a.45.45 0 1 1 0 .9.45.45 0 0 1 0-.9ZM8 5.2c.5 0 1 .2 1 .5s-.5.5-1 .5-1-.2-1-.5.5-.5 1-.5Zm0 1.9c1.1 0 2 1.3 2 3.1 0 1.5-.8 2.6-2 2.6s-2-1.1-2-2.6c0-1.8.9-3.1 2-3.1Z"
+    ],
+    windows: [
+      "M1.5 2.8 7.3 2v5.4H1.5V2.8Zm6.6-.9L14.5 1v6.4H8.1V1.9ZM1.5 8.2h5.8v5.4l-5.8-.8V8.2Zm6.6 0h6.4v6.4l-6.4-.9V8.2Z"
+    ],
+    macos: [
+      "M10.7 1.5c.1 1-.3 1.9-.9 2.5-.6.7-1.5 1.2-2.4 1.1-.1-1 .3-1.9.9-2.5.6-.6 1.6-1.1 2.4-1.1ZM12.8 11.4c-.3.7-.7 1.4-1.2 2-.6.8-1.2 1.5-2.1 1.5-.8 0-1.1-.5-2.1-.5s-1.3.5-2.1.5c-.9 0-1.5-.8-2.1-1.6-1.2-1.7-1.8-4.7-.7-6.6.6-1 1.6-1.6 2.7-1.6.8 0 1.6.5 2.1.5.5 0 1.5-.6 2.5-.5.4 0 1.6.2 2.4 1.3-.1.1-1.4.8-1.4 2.5 0 2 1.7 2.6 2 2.5Z"
+    ],
+    android: [
+      "M4.7 3.2 3.6 1.5a.4.4 0 0 1 .7-.4l1.1 1.7a5 5 0 0 1 5.2 0l1.1-1.7a.4.4 0 1 1 .7.4l-1.1 1.7A4.6 4.6 0 0 1 13.5 7h-11a4.6 4.6 0 0 1 2.2-3.8ZM6 4.7a.55.55 0 1 0 0 1.1.55.55 0 0 0 0-1.1Zm4 0a.55.55 0 1 0 0 1.1.55.55 0 0 0 0-1.1ZM2.5 7.9h11v4.2a1.4 1.4 0 0 1-1.4 1.4H11V15a.8.8 0 0 1-1.6 0v-1.5H6.6V15A.8.8 0 0 1 5 15v-1.5H3.9a1.4 1.4 0 0 1-1.4-1.4V7.9Z"
+    ],
+    ios: [
+      "M4.8 1.5h6.4a1.7 1.7 0 0 1 1.7 1.7v9.6a1.7 1.7 0 0 1-1.7 1.7H4.8a1.7 1.7 0 0 1-1.7-1.7V3.2a1.7 1.7 0 0 1 1.7-1.7Zm0 1.3a.4.4 0 0 0-.4.4v9.6c0 .2.2.4.4.4h6.4c.2 0 .4-.2.4-.4V3.2a.4.4 0 0 0-.4-.4H4.8Zm2 1.1h2.4a.4.4 0 0 1 0 .8H6.8a.4.4 0 0 1 0-.8Zm0 7.7h2.4a.4.4 0 0 1 0 .8H6.8a.4.4 0 0 1 0-.8Z"
+    ]
+  };
+
+  function makeOsIcon(id) {
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("class", "bs-os-icon");
+    svg.setAttribute("viewBox", "0 0 16 16");
+    svg.setAttribute("aria-hidden", "true");
+    (OS_ICON_PATHS[id] || []).forEach(function (d) {
+      var p = document.createElementNS(ns, "path");
+      p.setAttribute("d", d);
+      if (id === "linux") p.setAttribute("fill-rule", "evenodd");
+      svg.appendChild(p);
+    });
+    return svg;
+  }
 
   var state = {
     apps: [],
@@ -1250,7 +1284,16 @@
       if (extra > 0) badges.appendChild(el("span", { class: "bs-badge" }, "+" + extra));
       if (row.missingClaim) badges.appendChild(el("span", { class: "bs-badge" }, "unknown"));
       card.appendChild(badges);
-      card.appendChild(makeBloodMeter(app));
+      var meterRow = el("div", { class: "bs-row-between" });
+      meterRow.appendChild(makeBloodMeter(app));
+      if (app.platforms && app.platforms.length) {
+        var osRow = el("span", { class: "bs-os-row", title: "Platforms: " + app.platforms.join(", ") });
+        app.platforms.forEach(function (pid) {
+          if (OS_ICON_PATHS[pid]) osRow.appendChild(makeOsIcon(pid));
+        });
+        meterRow.appendChild(osRow);
+      }
+      card.appendChild(meterRow);
 
       var foot = el("div", { class: "bs-card-foot" });
       var footText = isMonorepoSubpath(app)
@@ -1290,17 +1333,24 @@
     var platWrap = document.getElementById("platform-chips");
     if (platWrap) {
       platWrap.textContent = "";
-      var allBtn = el("button", { type: "button", class: "bs-chip", "aria-pressed": !state.platform ? "true" : "false" }, "All");
-      allBtn.addEventListener("click", function () {
-        state.platform = "";
-        syncUrl(); renderFilterControls(); renderCatalog();
-      });
-      platWrap.appendChild(allBtn);
+      platWrap.className = "bs-platform-switch";
+      var labelNode = platWrap.parentElement ? platWrap.parentElement.querySelector(".bs-rail-label") : null;
+      if (labelNode) {
+        var activePair = PLATFORM_LIST.find(function (pair) { return pair[0] === state.platform; });
+        labelNode.textContent = activePair ? ("platform · " + activePair[1]) : "platform · all";
+      }
       PLATFORM_LIST.forEach(function (pair) {
         var pid = pair[0];
         var label = pair[1];
         var cnt = state.apps.filter(function (a) { return (a.platforms || []).indexOf(pid) !== -1; }).length;
-        var pbtn = el("button", { type: "button", class: "bs-chip", "aria-pressed": state.platform === pid ? "true" : "false" }, label + " (" + cnt + ")");
+        var pbtn = el("button", {
+          type: "button",
+          "aria-pressed": state.platform === pid ? "true" : "false",
+          "aria-label": label + " (" + cnt + " apps)",
+          title: label + " (" + cnt + ")"
+        });
+        pbtn.appendChild(makeOsIcon(pid));
+        pbtn.appendChild(el("span", null, String(cnt)));
         pbtn.addEventListener("click", function () {
           state.platform = state.platform === pid ? "" : pid;
           syncUrl(); renderFilterControls(); renderCatalog();

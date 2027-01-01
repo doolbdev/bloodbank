@@ -824,7 +824,7 @@ body.is-locked {
 .bs-badge-img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
 .bs-badge-switch { display: inline-flex; gap: 4px; }
 
-/* Platform filter group, Blood % meter, and Star History chart */
+/* Platform filter 5-way monochrome icon switch + Blood % meter + Star History chart */
 .bs-rail-group { display: flex; flex-direction: column; gap: 6px; }
 .bs-rail-label {
   font-size: 11px;
@@ -833,6 +833,43 @@ body.is-locked {
   letter-spacing: 0.06em;
   color: var(--bs-ink-3);
 }
+.bs-platform-switch {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border: 1px solid var(--bs-rule-soft);
+  border-radius: 5px;
+  background: var(--bs-surface);
+  overflow: hidden;
+}
+.bs-platform-switch button {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 8px 2px 6px;
+  border: 0;
+  border-right: 1px solid var(--bs-rule-soft);
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--bs-ink-3);
+  font: 600 9.5px/1 var(--bs-mono);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: color 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
+}
+.bs-platform-switch button:last-child { border-right: 0; }
+.bs-platform-switch button:hover { color: var(--bs-ink-1); background: var(--bs-surface-2); }
+.bs-platform-switch button[aria-pressed="true"] {
+  color: var(--bs-ink-1);
+  background: var(--bs-surface-2);
+  border-bottom-color: var(--bs-accent);
+}
+.bs-platform-switch button[aria-pressed="true"] .bs-os-icon { color: var(--bs-accent-text); }
+.bs-os-icon { width: 15px; height: 15px; display: block; flex: none; fill: currentColor; }
+.bs-os-row { display: inline-flex; align-items: center; gap: 5px; color: var(--bs-ink-3); }
+.bs-os-row .bs-os-icon { width: 12px; height: 12px; opacity: 0.9; }
 .bs-blood-meter {
   display: flex;
   align-items: center;
