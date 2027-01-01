@@ -10,7 +10,7 @@
     "incumbents": 42,
     "features": 15,
     "categories": 9,
-    "verified_orgs": 1
+    "verified_orgs": 2
   },
   "endpoints": {
     "bootstrap": "./api/v1/bootstrap.json",

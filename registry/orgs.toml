@@ -15,3 +15,14 @@ kind = "language-creator"
 verified_source = "github-org-blood-lang-2026-12-27"
 verified_at = "2026-12-27"
 verification_method = "Official creator organization of the Blood language (https://github.com/anomalyco/blood)."
+
+[[org]]
+id = "doolbdev"
+name = "doolb"
+github = "doolbdev"
+url = "https://github.com/doolbdev"
+verified = true
+kind = "community-org"
+verified_source = "well-known-bank-bloodpkgs-org-2027-01-01"
+verified_at = "2027-01-01"
+verification_method = "Hosts BloodBank itself (https://github.com/doolbdev/bloodbank) with public ownership record at https://bank.bloodpkgs.org/.well-known/bloodbank.txt."
