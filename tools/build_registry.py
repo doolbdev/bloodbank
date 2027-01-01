@@ -864,7 +864,27 @@ def build_outputs(
         "monorepo_repos": monorepo_series,
     }
 
+    bootstrap_payload = {
+        "schema": 1,
+        "snapshot": snapshot,
+        "metrics_snapshot": metrics_snapshot,
+        "apps": apps,
+        "incumbents": inc_out,
+        "features": feat_out,
+        "categories": cats_out,
+        "orgs": orgs,
+        "rankings": {
+            "schema": 1,
+            "snapshot": snapshot,
+            "metrics_snapshot": metrics_snapshot,
+            **rankings,
+        },
+        "history": history_payload,
+    }
     outputs: dict[Path, str] = {
+        API_DIR / "bootstrap.json": json.dumps(
+            bootstrap_payload, ensure_ascii=False, separators=(",", ":")
+        ),
         API_DIR / "apps.json": dump({"schema": 1, "snapshot": snapshot, "items": apps}),
         API_DIR / "incumbents.json": dump(
             {"schema": 1, "snapshot": snapshot, "items": inc_out}
@@ -922,6 +942,7 @@ def build_outputs(
                     "verified_orgs": sum(1 for o in orgs if o["verified"]),
                 },
                 "endpoints": {
+                    "bootstrap": "./api/v1/bootstrap.json",
                     "apps": "./api/v1/apps.json",
                     "discovered": "./api/v1/discovered.json",
                     "incumbents": "./api/v1/incumbents.json",

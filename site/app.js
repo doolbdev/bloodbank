@@ -19,7 +19,7 @@
     pure: {
       fnLabel: "search_apps",
       caps: { pure: true, env: false, fs: false, stdio: false, fault: false },
-      caption: "pkg/core/search.blood — zero host authority",
+      caption: "pkg/core/search.blood (zero host authority)",
       raw: "pub fn search_apps(apps: Vec<AppEntry>, query: SearchQuery) -> Vec<SearchResult>",
       lines: [
         [["tk-k", "pub fn"], ["", " "], ["tk-f", "search_apps"], ["tk-p", "("], ["", "apps, query"], ["tk-p", ") -> "], ["tk-t", "Vec<SearchResult>"], ["tk-p", " {"]],
@@ -31,7 +31,7 @@
     json: {
       fnLabel: "decode_apps_json",
       caps: { pure: true, env: false, fs: false, stdio: false, fault: false },
-      caption: "pkg/core/catalog_json.blood — pure parser",
+      caption: "pkg/core/catalog_json.blood (pure parser)",
       raw: "pub fn decode_apps_json(bytes: [u8]) -> Vec<AppEntry> fails { std.json.Bad }",
       lines: [
         [["tk-k", "pub fn"], ["", " "], ["tk-f", "decode_apps_json"], ["tk-p", "("], ["", "bytes: "], ["tk-t", "[u8]"], ["tk-p", ") "], ["tk-k", "fails"], ["", " "], ["tk-p", "{"], ["", " std.json."], ["tk-t", "Bad"], ["", " "], ["tk-p", "} {"]],
@@ -42,7 +42,7 @@
     cli: {
       fnLabel: "cmd_transfuse",
       caps: { pure: false, env: true, fs: true, stdio: true, fault: false },
-      caption: "apps/bloodbank/main.blood — local scan only",
+      caption: "apps/bloodbank/main.blood (local scan only)",
       raw: "priv fn cmd_transfuse() -> u8 needs { std.sys.Env, std.sys.Fs, std.sys.Stdio }",
       lines: [
         [["tk-k", "priv fn"], ["", " "], ["tk-f", "cmd_transfuse"], ["tk-p", "() "], ["tk-k", "needs"], ["", " "], ["tk-p", "{"], ["", " "], ["tk-t", "Env"], ["tk-p", ", "], ["tk-t", "Fs"], ["tk-p", ", "], ["tk-t", "Stdio"], ["", " "], ["tk-p", "} {"]],
@@ -952,7 +952,7 @@
     var copyPost = el("button", { type: "button", class: "bs-copy-btn" }, "Copy launch post");
     copyPost.addEventListener("click", function () {
       var rankBit = (!isMonorepoSubpath(app) && app.category_rank && app.category_rank <= 3)
-        ? (" — #" + app.category_rank + " in " + app.category)
+        ? (" (#" + app.category_rank + " in " + app.category + ")")
         : "";
       var statsBits = [];
       if (!isMonorepoSubpath(app) && app.stars > 0) statsBits.push(app.stars.toLocaleString() + " GitHub stars");
@@ -1582,7 +1582,32 @@
     Object.keys(map).forEach(function (id) { var node = document.getElementById(id); if (node) io.observe(node); });
   }
 
+  function loadRadarDeferred() {
+    fetch("./api/v1/discovered.json")
+      .then(function (r) { return r.json(); })
+      .then(function (doc) {
+        state.discoveredSnapshot = (doc && doc.snapshot) || "";
+        state.discovered = (doc && doc.items) || [];
+        renderRadar();
+      })
+      .catch(function () {
+        var cap = document.getElementById("radar-caption");
+        if (cap) cap.textContent = "Radar unavailable.";
+      });
+  }
+
+  function scheduleSecondaryData() {
+    var run = function () {
+      loadRadarDeferred();
+      loadDataPreview("./llms.txt");
+    };
+    if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 1200 });
+    else window.setTimeout(run, 120);
+  }
+
   function boot() {
+    // Kick off the single minified bootstrap payload before canvas/DOM setup so data arrives ASAP.
+    var bootReq = fetch("./api/v1/bootstrap.json").then(function (r) { return r.json(); });
     initTheme();
     initInkCanvas();
     restoreUrl();
@@ -1594,32 +1619,19 @@
     initScrollSpy();
     initEffectsStage();
     renderEffectsDeck();
-    loadDataPreview("./llms.txt");
     refreshAllIndicators();
 
-    Promise.all([
-      fetch("./api/v1/apps.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/incumbents.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/features.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/categories.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/orgs.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/rankings.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/history.json").then(function (r) { return r.json(); }),
-      fetch("./api/v1/discovered.json").then(function (r) { return r.json(); }).catch(function () { return { snapshot: "", items: [] }; })
-    ]).then(function (res) {
-      state.snapshot = res[0].snapshot || "";
-      state.apps = res[0].items || [];
-      state.incumbents = res[1].items || [];
-      state.features = res[2].items || [];
-      state.categories = res[3].items || [];
-      state.orgs = res[4].items || [];
-      state.rankings = res[5] || null;
-      state.history = res[6] || null;
-      state.discoveredSnapshot = (res[7] && res[7].snapshot) || "";
-      state.discovered = (res[7] && res[7].items) || [];
+    bootReq.then(function (doc) {
+      state.snapshot = doc.snapshot || "";
+      state.apps = doc.apps || [];
+      state.incumbents = doc.incumbents || [];
+      state.features = doc.features || [];
+      state.categories = doc.categories || [];
+      state.orgs = doc.orgs || [];
+      state.rankings = doc.rankings || null;
+      state.history = doc.history || null;
       renderKpis();
       renderRankings();
-      renderRadar();
       renderChart();
       renderTransfuseSim();
       renderFilterControls();
@@ -1630,8 +1642,10 @@
         var target = state.apps.find(function (a) { return a.id === state.initialApp; });
         if (target) openInspector(target);
       }
+      scheduleSecondaryData();
     }).catch(function () {
       document.getElementById("result-count").textContent = "Unavailable";
+      scheduleSecondaryData();
     });
   }
 

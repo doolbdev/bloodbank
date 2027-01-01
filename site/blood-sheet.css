@@ -799,6 +799,8 @@ body.is-locked {
   border-radius: 4px;
   color: var(--bs-ink-1);
   text-decoration: none;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 74px;
   transition: border-color 0.14s ease, transform 0.14s ease;
 }
 .bs-radar-row:hover { border-color: var(--bs-accent); border-style: solid; transform: translateX(2px); }
@@ -897,6 +899,8 @@ body.is-locked {
   background: var(--bs-surface);
   border: 1px solid var(--bs-rule-soft);
   border-radius: 4px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 210px;
   transition: border-color 0.16s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease;
 }
 .bs-card.is-top-rank { border-top: 2px solid var(--bs-warn); }

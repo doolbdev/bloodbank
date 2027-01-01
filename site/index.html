@@ -5,20 +5,21 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#0A0A0A">
-  <title>BLOOD [BANK] — Blood Apps Catalog</title>
+  <title>BLOOD [BANK]: Blood Apps Catalog</title>
   <meta name="description" content="Open catalog of apps written in Blood, with static JSON APIs and llms.txt for agents.">
   <link rel="canonical" href="https://bank.bloodpkgs.org/">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="BLOOD [BANK] — Blood Apps Catalog">
+  <meta property="og:title" content="BLOOD [BANK]: Blood Apps Catalog">
   <meta property="og:description" content="Open catalog of apps written in Blood, with static JSON APIs and llms.txt for agents.">
   <meta property="og:url" content="https://bank.bloodpkgs.org/">
   <meta property="og:image" content="https://bank.bloodpkgs.org/card.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BLOOD [BANK] — Blood Apps Catalog">
+  <meta name="twitter:title" content="BLOOD [BANK]: Blood Apps Catalog">
   <meta name="twitter:description" content="Open catalog of apps written in Blood, with static JSON APIs and llms.txt for agents.">
   <meta name="twitter:image" content="https://bank.bloodpkgs.org/card.png">
   <script src="./theme.js"></script>
+  <link rel="preload" href="./api/v1/bootstrap.json" as="fetch" crossorigin="anonymous">
   <link rel="stylesheet" href="./blood-sheet.css">
 </head>
 <body>
@@ -470,7 +471,7 @@
     </section>
   </div>
 
-  <script src="./blood-sheet-fx.js"></script>
-  <script src="./app.js"></script>
+  <script src="./blood-sheet-fx.js" defer></script>
+  <script src="./app.js" defer></script>
 </body>
 </html>

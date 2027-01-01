@@ -13,6 +13,7 @@
     "verified_orgs": 1
   },
   "endpoints": {
+    "bootstrap": "./api/v1/bootstrap.json",
     "apps": "./api/v1/apps.json",
     "discovered": "./api/v1/discovered.json",
     "incumbents": "./api/v1/incumbents.json",
