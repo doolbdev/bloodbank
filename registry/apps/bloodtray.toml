@@ -1,0 +1,15 @@
+id = "bloodtray"
+name = "BloodTray"
+repository = "https://github.com/PranshuBasak/BloodTray"
+homepage = "https://bloodtray.pranshubasak.site"
+category = "desktop"
+kind = "application"
+description = "103 small tools for images, video, audio, text, the screen and the phone behind one icon in the Windows tray."
+license = "MIT"
+stars = 0
+official = false
+gui = true
+platforms = ["windows"]
+features = ["gui"]
+verified_source = "github-PranshuBasak-BloodTray-2026-12-31"
+verified_at = "2026-12-31"
