@@ -23,6 +23,39 @@
       "verified_source": "well-known-bank-bloodpkgs-org-2027-01-01",
       "verified_at": "2027-01-01",
       "verification_method": "Hosts BloodBank itself (https://github.com/doolbdev/bloodbank) with public ownership record at https://bank.bloodpkgs.org/.well-known/bloodbank.txt."
+    },
+    {
+      "id": "bikinmotion",
+      "name": "bikinmotion",
+      "github": "bikinmotion",
+      "url": "https://github.com/bikinmotion",
+      "verified": false,
+      "kind": "community-org",
+      "verified_source": "",
+      "verified_at": "",
+      "verification_method": "Pending ownership proof (GitHub Verified Domain, PR from org owner, or /.well-known/bloodbank.txt on bikinmotion.id)."
+    },
+    {
+      "id": "context-dot-dev",
+      "name": "Context.dev",
+      "github": "context-dot-dev",
+      "url": "https://github.com/context-dot-dev",
+      "verified": false,
+      "kind": "community-org",
+      "verified_source": "",
+      "verified_at": "",
+      "verification_method": "Pending ownership proof (GitHub Verified Domain, PR from org owner, or /.well-known/bloodbank.txt on context.dev)."
+    },
+    {
+      "id": "ogentoai",
+      "name": "ogentoai",
+      "github": "ogentoai",
+      "url": "https://github.com/ogentoai",
+      "verified": false,
+      "kind": "community-org",
+      "verified_source": "",
+      "verified_at": "",
+      "verification_method": "Pending ownership proof (GitHub Verified Domain or PR from org owner)."
     }
   ]
 }

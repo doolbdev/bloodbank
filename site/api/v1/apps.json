@@ -74,10 +74,10 @@
       "official": false,
       "org": {
         "id": "context-dot-dev",
-        "name": "context-dot-dev",
+        "name": "Context.dev",
         "url": "https://github.com/context-dot-dev",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "gui": false,
       "binaries": [],
@@ -382,7 +382,7 @@
         "name": "bikinmotion",
         "url": "https://github.com/bikinmotion",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "gui": false,
       "binaries": [],
@@ -430,7 +430,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "gui": false,
       "binaries": [],
@@ -1525,7 +1525,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "gui": false,
       "binaries": [],

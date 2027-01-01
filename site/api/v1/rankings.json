@@ -18,7 +18,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
@@ -58,7 +58,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
@@ -260,7 +260,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
@@ -300,7 +300,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
@@ -691,10 +691,10 @@
       "is_monorepo_subpath": false,
       "org": {
         "id": "context-dot-dev",
-        "name": "context-dot-dev",
+        "name": "Context.dev",
         "url": "https://github.com/context-dot-dev",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2026-12-26",
       "repo_created_at": "2026-12-25",
@@ -816,7 +816,7 @@
         "name": "bikinmotion",
         "url": "https://github.com/bikinmotion",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2026-12-26",
       "repo_created_at": "2026-12-26",
@@ -836,7 +836,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
@@ -995,10 +995,10 @@
       "is_monorepo_subpath": false,
       "org": {
         "id": "context-dot-dev",
-        "name": "context-dot-dev",
+        "name": "Context.dev",
         "url": "https://github.com/context-dot-dev",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2026-12-26",
       "repo_created_at": "2026-12-25",
@@ -1120,7 +1120,7 @@
         "name": "bikinmotion",
         "url": "https://github.com/bikinmotion",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2026-12-26",
       "repo_created_at": "2026-12-26",
@@ -1140,7 +1140,7 @@
         "name": "ogentoai",
         "url": "https://github.com/ogentoai",
         "verified": false,
-        "kind": "community"
+        "kind": "community-org"
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
