@@ -1,0 +1,6 @@
+# Repositories explicitly excluded from automated BloodBank discovery (registry/discovered.json).
+# Each entry uses `repo = "owner/name"`, optional `subpath = "apps/example"`, and a concise `reason`.
+# Example:
+# [[ignore]]
+# repo = "example/not-a-blood-app"
+# reason = "Contains only docs or unrelated test fixtures."

@@ -18,6 +18,7 @@ APPS_DIR = REGISTRY_DIR / "apps"
 ORGS_PATH = REGISTRY_DIR / "orgs.toml"
 METRICS_PATH = REGISTRY_DIR / "metrics.json"
 HISTORY_DIR = REGISTRY_DIR / "history"
+DISCOVERED_PATH = REGISTRY_DIR / "discovered.json"
 SITE_DIR = ROOT / "site"
 API_DIR = SITE_DIR / "api" / "v1"
 BADGE_DIR = SITE_DIR / "badge"
@@ -771,6 +772,17 @@ def enrich_rankings(
     }
 
 
+def load_discovered() -> tuple[str, list[dict], list[str]]:
+    if not DISCOVERED_PATH.exists():
+        return "", [], []
+    data = json.loads(DISCOVERED_PATH.read_text(encoding="utf-8"))
+    if data.get("schema") != 1 or not isinstance(data.get("items"), list):
+        return "", [], ["discovered.json: expected schema=1 and items list"]
+    snapshot = str(data.get("snapshot") or "").strip()
+    items = [item for item in data["items"] if isinstance(item, dict)]
+    return snapshot, items, []
+
+
 def build_outputs(
     apps: list[dict],
     incumbents: list[dict],
@@ -779,7 +791,10 @@ def build_outputs(
     security: dict,
     metrics_snapshot: str,
     history: list[tuple[dt.date, dict[str, int]]],
+    discovered_snapshot: str = "",
+    discovered: list[dict] | None = None,
 ) -> dict[Path, str]:
+    discovered = discovered or []
     dates = [a["verified_at"] for a in apps if a["verified_at"]]
     if metrics_snapshot:
         dates.append(metrics_snapshot)
@@ -873,14 +888,34 @@ def build_outputs(
         API_DIR / "security.json": dump(
             {"schema": 1, "snapshot": snapshot, "policy": policy}
         ),
+        API_DIR / "discovered.json": dump(
+            {
+                "schema": 1,
+                "snapshot": discovered_snapshot or snapshot,
+                "review_status": "unreviewed",
+                "note": "Auto-discovered Blood repositories awaiting manual promotion into registry/apps/*.toml. No install authority or verified seal.",
+                "counts": {
+                    "discovered": len(discovered),
+                    "official_unlisted": sum(
+                        1 for d in discovered if d.get("official")
+                    ),
+                    "community_unlisted": sum(
+                        1 for d in discovered if not d.get("official")
+                    ),
+                },
+                "items": discovered,
+            }
+        ),
         API_DIR / "index.json": dump(
             {
                 "schema": 1,
                 "snapshot": snapshot,
                 "metrics_snapshot": metrics_snapshot,
+                "discovered_snapshot": discovered_snapshot,
                 "history_days": len(history),
                 "counts": {
                     "apps": len(apps),
+                    "discovered": len(discovered),
                     "incumbents": len(incumbents),
                     "features": len(features),
                     "categories": len(cats_out),
@@ -888,6 +923,7 @@ def build_outputs(
                 },
                 "endpoints": {
                     "apps": "./api/v1/apps.json",
+                    "discovered": "./api/v1/discovered.json",
                     "incumbents": "./api/v1/incumbents.json",
                     "features": "./api/v1/features.json",
                     "categories": "./api/v1/categories.json",
@@ -938,6 +974,7 @@ def main() -> int:
     orgs, orgs_by_id, org_err = validate_orgs()
     metrics_snapshot, metrics_repos = load_metrics()
     history = load_history()
+    discovered_snapshot, discovered, disc_err = load_discovered()
 
     incumbents, inc_err = validate_incumbents(
         load_toml(REGISTRY_DIR / "incumbents.toml")
@@ -966,14 +1003,22 @@ def main() -> int:
     apps, app_err = validate_apps(
         inc_ids, feat_ids, blocked_ids, orgs_by_id, metrics_repos
     )
-    errors = org_err + inc_err + feat_err + app_err
+    errors = org_err + inc_err + feat_err + app_err + disc_err
     if errors:
         for err in errors:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
 
     outputs = build_outputs(
-        apps, incumbents, features, orgs, security, metrics_snapshot, history
+        apps,
+        incumbents,
+        features,
+        orgs,
+        security,
+        metrics_snapshot,
+        history,
+        discovered_snapshot,
+        discovered,
     )
     if args.write:
         for path, content in outputs.items():
