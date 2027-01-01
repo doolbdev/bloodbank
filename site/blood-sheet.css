@@ -317,6 +317,7 @@ body.is-locked {
   max-width: 52ch;
   margin: 0;
   font-size: clamp(16px, 1.8vw, 19px);
+  line-height: 1.7;
   color: var(--bs-ink-1);
 }
 
@@ -330,6 +331,8 @@ body.is-locked {
   padding: 0 0.4ch;
   color: var(--bs-stamp-fg);
   font-weight: 700;
+  line-height: 1.22;
+  vertical-align: 0.04em;
   letter-spacing: 0.02em;
   text-transform: uppercase;
   font-size: 0.88em;
@@ -341,7 +344,7 @@ body.is-locked {
   content: "";
   position: absolute;
   z-index: -1;
-  inset: -1px 0;
+  inset: 0.06em 0;
   border-radius: 3px;
   background: var(--bs-accent);
   filter: var(--bs-stamp-ink, url(#bs-stamp-ink));
