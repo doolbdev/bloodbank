@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "snapshot": "2026-12-31",
-  "metrics_snapshot": "2026-12-31",
-  "history_days": 5,
+  "snapshot": "2027-01-01",
+  "metrics_snapshot": "2027-01-01",
+  "history_days": 6,
   "counts": {
     "apps": 50,
     "incumbents": 42,

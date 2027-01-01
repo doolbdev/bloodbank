@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2026-12-31",
+  "snapshot": "2027-01-01",
   "policy": {
     "blood_pre_alpha_warning": "Blood is early pre-alpha. Upstream explicitly warns that Blood's crypto and TLS packages are unaudited and not ready for production.",
     "checksum_requirement": "System curl (--proto '=https' --tlsv1.2) + sha256sum required for verified remote installs.",
