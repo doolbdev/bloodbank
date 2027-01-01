@@ -246,16 +246,21 @@ jobs:
           $bin = Join-Path $PWD "dist\$env:ASSET"
           blood build bloodbank.main --release -o $bin
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          & $bin version | Tee-Object -Variable verOut
-          if ($LASTEXITCODE -ne 0 -or -not ($verOut -match 'bloodbank')) { throw 'version smoke test failed' }
-          & $bin list --verified | Tee-Object -Variable listOut | Select-Object -Last 3
-          if ($LASTEXITCODE -ne 0 -or -not ($listOut -match '23 apps listed')) { throw 'list smoke test failed' }
-          & $bin info bgrep | Tee-Object -Variable infoOut | Select-Object -First 5
-          if ($LASTEXITCODE -ne 0 -or -not ($infoOut -match 'Anomaly \(verified\)')) { throw 'info smoke test failed' }
-          & $bin search grep | Select-Object -First 5
-          if ($LASTEXITCODE -ne 0) { throw 'search smoke test failed' }
-          & $bin compare bgrep leech | Select-Object -First 5
-          if ($LASTEXITCODE -ne 0) { throw 'compare smoke test failed' }
+          $verOut = (& $bin version) -join "`n"
+          if ($LASTEXITCODE -ne 0 -or $verOut -notmatch 'bloodbank') { throw "version smoke test failed (exit=$LASTEXITCODE): $verOut" }
+          Write-Host $verOut
+          $listOut = (& $bin list --verified) -join "`n"
+          if ($LASTEXITCODE -ne 0 -or $listOut -notmatch '23 apps listed') { throw "list smoke test failed (exit=$LASTEXITCODE)" }
+          $listOut -split "`n" | Select-Object -Last 3
+          $infoOut = (& $bin info bgrep) -join "`n"
+          if ($LASTEXITCODE -ne 0 -or $infoOut -notmatch 'Anomaly \(verified\)') { throw "info smoke test failed (exit=$LASTEXITCODE): $infoOut" }
+          $infoOut -split "`n" | Select-Object -First 5
+          $searchOut = (& $bin search grep) -join "`n"
+          if ($LASTEXITCODE -ne 0 -or $searchOut -notmatch 'bgrep') { throw "search smoke test failed (exit=$LASTEXITCODE)" }
+          $searchOut -split "`n" | Select-Object -First 5
+          $cmpOut = (& $bin compare bgrep leech) -join "`n"
+          if ($LASTEXITCODE -ne 0 -or $cmpOut -notmatch 'Anomaly \(verified\)') { throw "compare smoke test failed (exit=$LASTEXITCODE)" }
+          $cmpOut -split "`n" | Select-Object -First 5
 
       - name: Upload built binary artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
