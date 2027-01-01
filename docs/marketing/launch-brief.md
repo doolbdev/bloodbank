@@ -22,7 +22,7 @@ Structured from `~/projects/marketing/templates/campaign-brief.md` (`Track 2: sa
 ## 3. Funnel & Stack Selected (OSS-First, Privacy-Strict)
 
 - **Catalog runtime**: Strictly zero tracking, zero cookies, zero third-party scripts (`default-src 'none'`).
-- **External attribution**: Track campaign links externally via `~/projects/marketing/workers/lead-webhook/` (`/r/:slug`) or UTMs in README/social/digest links only — never embed trackers inside `bank.bloodpkgs.org`.
+- **External attribution**: Track campaign links externally via `~/projects/marketing/workers/lead-webhook/` (`/r/:slug`) or UTMs in README/social/digest links only. Never embed trackers inside `bank.bloodpkgs.org`.
 - **Analytics**: Cloudflare Pages built-in aggregate metrics (cookie-free) + GitHub repo traffic (stars, clones, PRs, Issues).
 - **Email / Digest**: Optional `This Week in Blood` via `listmonk` + `resend` free tier once 25+ opt-in subscribers exist.
 - **Activation ("Aha") event**:

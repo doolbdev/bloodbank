@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="BloodBank — Open catalog of apps written in Blood">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="BloodBank: Open catalog of apps written in Blood">
   <rect width="1200" height="630" fill="#0A0A0A"/>
   <g stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1">
     <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200"/>
@@ -10,6 +10,6 @@
   <rect x="614" y="182" width="388" height="130" rx="8" fill="#DC1F3A"/>
   <text x="808" y="286" text-anchor="middle" fill="#0A0A0A" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="112" font-weight="700" letter-spacing="8">BANK</text>
   <text x="96" y="410" fill="#F2F2F2" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="36">Open app catalog and CLI for Blood.</text>
-  <text x="96" y="468" fill="#A8A195" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="25">50 verified apps · 42 replaced tools · static JSON API · llms.txt</text>
+  <text x="96" y="468" fill="#A8A195" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="25">78 curated apps · 243 in radar · 42 replaced tools · static JSON API</text>
   <text x="96" y="540" fill="#D1BC8C" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="22">bank.bloodpkgs.org · zero tracking · strict CSP · MIT</text>
 </svg>

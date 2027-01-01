@@ -22,7 +22,7 @@ Estruturado a partir de `~/projects/marketing/templates/campaign-brief.md` (`Tra
 ## 3. Funil e Stack (OSS-First, Privacidade Estrita)
 
 - **Runtime do catalogo**: zero tracking, zero cookies e zero scripts de terceiros (`default-src 'none'`).
-- **Atribuicao externa**: medir links de divulgacao fora do site via `~/projects/marketing/workers/lead-webhook/` (`/r/:slug`) ou UTMs apenas em posts/README — nunca embutir rastreadores em `bank.bloodpkgs.org`.
+- **Atribuicao externa**: medir links de divulgacao fora do site via `~/projects/marketing/workers/lead-webhook/` (`/r/:slug`) ou UTMs apenas em posts/README. Nunca embutir rastreadores em `bank.bloodpkgs.org`.
 - **Analytics**: metricas agregadas sem cookies da Cloudflare Pages + trafego do GitHub (stars, clones, PRs, Issues).
 - **Email / Digest**: `This Week in Blood` opcional via `listmonk` + `resend` free quando houver 25+ inscritos opt-in.
 - **Evento de ativacao ("Aha")**:
