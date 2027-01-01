@@ -1,0 +1,12 @@
+id = "crypt"
+name = "crypt"
+repository = "https://github.com/anomalyco/crypt"
+category = "server"
+kind = "application"
+description = "A local-first mail client: a server on each of your machines, any app as a window onto it."
+license = "MIT"
+stars = 363
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

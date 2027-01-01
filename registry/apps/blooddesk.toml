@@ -1,0 +1,12 @@
+id = "blooddesk"
+name = "blooddesk"
+repository = "https://github.com/Dafenxz0/blooddesk"
+category = "desktop"
+kind = "application"
+description = "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer."
+license = "MIT"
+stars = 1099
+official = false
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

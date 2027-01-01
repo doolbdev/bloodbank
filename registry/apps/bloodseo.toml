@@ -1,0 +1,13 @@
+id = "bloodseo"
+name = "bloodseo"
+repository = "https://github.com/ogentoai/bloodseo"
+homepage = "https://ogentoai.github.io/bloodseo/"
+category = "data"
+kind = "application"
+description = "The open source alternative to Semrush and Ahrefs: one program, a 3 MB download, for you and your AI agent. OpenSEO, rebuilt in Blood."
+license = "MIT"
+stars = 103
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

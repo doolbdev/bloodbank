@@ -1,0 +1,12 @@
+id = "bloodshot"
+name = "bloodshot"
+repository = "https://github.com/anomalyco/bloodshot"
+category = "desktop"
+kind = "application"
+description = "A code-first film studio written in Blood"
+license = "MIT"
+stars = 9073
+official = true
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

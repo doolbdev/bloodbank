@@ -4,19 +4,19 @@
   "items": [
     {
       "id": "ai",
-      "apps": 2
-    },
-    {
-      "id": "data",
       "apps": 6
     },
     {
+      "id": "data",
+      "apps": 10
+    },
+    {
       "id": "desktop",
-      "apps": 5
+      "apps": 10
     },
     {
       "id": "development",
-      "apps": 9
+      "apps": 16
     },
     {
       "id": "learning",
@@ -24,11 +24,11 @@
     },
     {
       "id": "library",
-      "apps": 2
+      "apps": 3
     },
     {
       "id": "server",
-      "apps": 2
+      "apps": 6
     },
     {
       "id": "system",
@@ -36,7 +36,7 @@
     },
     {
       "id": "terminal",
-      "apps": 16
+      "apps": 19
     }
   ]
 }

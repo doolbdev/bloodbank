@@ -1,0 +1,13 @@
+id = "bloodstat"
+name = "bloodstat"
+repository = "https://github.com/ogentoai/bloodstat"
+homepage = "https://ogentoai.github.io/bloodstat/"
+category = "data"
+kind = "application"
+description = "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood."
+license = "MIT"
+stars = 424
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

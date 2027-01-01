@@ -1,0 +1,12 @@
+id = "whisper.blood"
+name = "whisper.blood"
+repository = "https://github.com/Heman10x-NGU/whisper.blood"
+category = "ai"
+kind = "tool"
+description = "Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access."
+license = "MIT"
+stars = 295
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

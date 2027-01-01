@@ -1,0 +1,13 @@
+id = "transfuse"
+name = "transfuse"
+repository = "https://github.com/s-kris/transfuse"
+homepage = "https://transfuseapp.com"
+category = "development"
+kind = "application"
+description = "A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood."
+license = "MIT"
+stars = 822
+official = false
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

@@ -1,0 +1,13 @@
+id = "bone-native"
+name = "bone-native"
+repository = "https://github.com/tuancookiez-hub/bone-native"
+homepage = "https://tuancookiez-hub.github.io/bone-native/"
+category = "development"
+kind = "framework"
+description = "iPhone and Android apps in pure Blood. No Swift, Java, Kotlin or JavaScript files."
+license = "MIT"
+stars = 116
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

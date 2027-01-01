@@ -1,0 +1,13 @@
+id = "blood-office"
+name = "Blood-Office"
+repository = "https://github.com/saboorsarem/Blood-Office"
+homepage = "https://saboorsarem.com"
+category = "desktop"
+kind = "application"
+description = "Native desktop office suite — Writer, Calc and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown and native JSON on a GPU-accelerated UI. Windows, Linux and macOS."
+license = "MIT"
+stars = 183
+official = false
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

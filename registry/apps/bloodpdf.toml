@@ -1,0 +1,13 @@
+id = "bloodpdf"
+name = "bloodpdf"
+repository = "https://github.com/ilyasakin/bloodpdf"
+homepage = "https://ilyasakin.dev/bloodpdf/"
+category = "data"
+kind = "tool"
+description = "Fast, deterministic, SSRF-impossible HTML/CSS-to-PDF engine (0-import Wasm + CLI, JS/Python/.NET). Chrome 159 parity (0.9998 SSIM), PDF/A-2/3 (Factur-X/ZUGFeRD), PDF/UA-1."
+license = "MIT"
+stars = 277
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

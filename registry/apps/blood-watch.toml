@@ -1,0 +1,13 @@
+id = "blood-watch"
+name = "blood-watch"
+repository = "https://github.com/anomalyco/blood-watch"
+homepage = "https://blood-watch.kit-langton.workers.dev"
+category = "server"
+kind = "application"
+description = "Track public Blood repositories on GitHub. Written in Blood."
+license = "MIT"
+stars = 52
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

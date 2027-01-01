@@ -1,0 +1,12 @@
+id = "bloodytube"
+name = "bloodytube"
+repository = "https://github.com/harshabuddala/bloodytube"
+category = "desktop"
+kind = "application"
+description = "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood."
+license = "MIT"
+stars = 335
+official = false
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

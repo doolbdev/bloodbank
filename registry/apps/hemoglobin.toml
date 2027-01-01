@@ -1,0 +1,13 @@
+id = "hemoglobin"
+name = "Hemoglobin"
+repository = "https://github.com/G-man3207/Hemoglobin"
+homepage = "https://hemoglobin.io"
+category = "desktop"
+kind = "application"
+description = "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first."
+license = "GPL-3.0"
+stars = 258
+official = false
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

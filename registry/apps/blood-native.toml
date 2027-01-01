@@ -1,0 +1,12 @@
+id = "blood-native"
+name = "blood-native"
+repository = "https://github.com/erkamyaman/blood-native"
+category = "development"
+kind = "framework"
+description = "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native."
+license = "MIT"
+stars = 792
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

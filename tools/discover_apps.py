@@ -314,11 +314,19 @@ def promote_entry(args: argparse.Namespace) -> int:
         lines.append(f'subpath = "{toml_escape(subpath)}"')
     if record.get("homepage"):
         lines.append(f'homepage = "{toml_escape(record["homepage"])}"')
+    desc = (
+        str(record.get("description") or name)
+        .strip()
+        .replace("\r", " ")
+        .replace("\n", " ")
+    )
+    if len(desc) > 240:
+        desc = desc[:237].rstrip() + "..."
     lines.extend(
         [
             f'category = "{args.category}"',
             f'kind = "{args.kind}"',
-            f'description = "{toml_escape(record.get("description") or name)}"',
+            f'description = "{toml_escape(desc)}"',
             f'license = "{toml_escape(record.get("license") or "")}"',
             f"stars = {int(record.get('stars') or 0)}",
             f"official = {'true' if record.get('official') else 'false'}",

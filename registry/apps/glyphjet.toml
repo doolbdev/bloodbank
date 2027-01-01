@@ -1,0 +1,12 @@
+id = "glyphjet"
+name = "GlyphJet"
+repository = "https://github.com/mshojaei77/GlyphJet"
+category = "data"
+kind = "tool"
+description = "High-performance native PDF extraction in Blood. Multilingual Unicode, intelligent font recovery, precise layout and tables, and source-faithful reconstruction."
+license = "MIT"
+stars = 138
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

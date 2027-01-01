@@ -1,0 +1,12 @@
+id = "retina"
+name = "retina"
+repository = "https://github.com/BenGFly/retina"
+category = "ai"
+kind = "tool"
+description = "A GPU path tracer written in Blood, built for AI agents that make films"
+license = "MIT"
+stars = 120
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

@@ -1,0 +1,12 @@
+id = "marrow"
+name = "marrow"
+repository = "https://github.com/codepawl/marrow"
+category = "ai"
+kind = "framework"
+description = "ML training and inference framework in Blood"
+license = "MIT"
+stars = 102
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

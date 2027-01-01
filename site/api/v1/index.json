@@ -5,7 +5,7 @@
   "discovered_snapshot": "2027-01-01",
   "history_days": 6,
   "counts": {
-    "apps": 50,
+    "apps": 78,
     "discovered": 243,
     "incumbents": 42,
     "features": 15,

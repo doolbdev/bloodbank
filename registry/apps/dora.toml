@@ -1,0 +1,13 @@
+id = "dora"
+name = "dora"
+repository = "https://github.com/butttons/dora"
+homepage = "https://dora-cli.dev"
+category = "terminal"
+kind = "tool"
+description = "CLI built for AI agents to help navigate codebases better. An alternative to grep/find/glob"
+license = "MIT"
+stars = 125
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

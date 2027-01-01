@@ -1,0 +1,13 @@
+id = "blood-scanner"
+name = "blood-scanner"
+repository = "https://github.com/hashgraph-online/blood-scanner"
+homepage = "https://hol.org/blood-lang"
+category = "development"
+kind = "tool"
+description = "Security scanner and linter for Blood (blood-lang). Static analysis checks projects for supply chain risks: committed secrets, unpinned deps, native code, and unsafe workflows, emitting a trust score and SARIF report."
+license = "Apache-2.0"
+stars = 299
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

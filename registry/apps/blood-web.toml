@@ -1,0 +1,12 @@
+id = "blood-web"
+name = "blood-web"
+repository = "https://github.com/anomalyco/blood-web"
+category = "server"
+kind = "framework"
+description = "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)"
+license = "MIT"
+stars = 590
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

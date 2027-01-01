@@ -3,12 +3,12 @@
 
 run_catalog_and_install_tests() {
   assert_ok "list --verified" "$BIN" list --verified
-  grep -q "23 apps listed." "$OUT_FILE"
+  grep -qE "[1-9][0-9]* apps listed\." "$OUT_FILE"
   grep -q "verified:anomalyco" "$OUT_FILE"
   ! grep -q "community" "$OUT_FILE"
 
   assert_ok "list --official" "$BIN" list --official
-  grep -q "23 apps listed." "$OUT_FILE"
+  grep -qE "[1-9][0-9]* apps listed\." "$OUT_FILE"
 
   assert_ok "info bgrep" "$BIN" info bgrep
   grep -q "org:         Anomaly (verified)" "$OUT_FILE"

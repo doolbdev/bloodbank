@@ -1,0 +1,14 @@
+id = "bdev"
+name = "bdev"
+repository = "https://github.com/anomalyco/blood"
+subpath = "apps/bdev"
+homepage = "https://blood-lang.org"
+category = "development"
+kind = "tool"
+description = "Pure-Blood developer utility replacing ad-hoc shell and PowerShell scripts for building, verifying, benchmarking, and releasing the Blood repository on Linux, macOS, and Windows."
+license = "MIT"
+stars = 0
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

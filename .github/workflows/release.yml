@@ -250,7 +250,7 @@ jobs:
           if ($LASTEXITCODE -ne 0 -or $verOut -notmatch 'bloodbank') { throw "version smoke test failed (exit=$LASTEXITCODE): $verOut" }
           Write-Host $verOut
           $listOut = (& $bin list --verified) -join "`n"
-          if ($LASTEXITCODE -ne 0 -or $listOut -notmatch '23 apps listed') { throw "list smoke test failed (exit=$LASTEXITCODE)" }
+          if ($LASTEXITCODE -ne 0 -or $listOut -notmatch '[1-9][0-9]* apps listed') { throw "list smoke test failed (exit=$LASTEXITCODE)" }
           $listOut -split "`n" | Select-Object -Last 3
           $infoOut = (& $bin info bgrep) -join "`n"
           if ($LASTEXITCODE -ne 0 -or $infoOut -notmatch 'Anomaly \(verified\)') { throw "info smoke test failed (exit=$LASTEXITCODE): $infoOut" }

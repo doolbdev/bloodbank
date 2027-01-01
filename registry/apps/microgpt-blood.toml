@@ -1,0 +1,12 @@
+id = "microgpt-blood"
+name = "microgpt-blood"
+repository = "https://github.com/vixhal-baraiya/microgpt-blood"
+category = "ai"
+kind = "application"
+description = "The most atomic way to train and inference a GPT in pure, dependency-free Blood"
+license = "MIT"
+stars = 150
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

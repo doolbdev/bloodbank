@@ -1,0 +1,12 @@
+id = "bloodana"
+name = "bloodana"
+repository = "https://github.com/grotadmorv/bloodana"
+category = "server"
+kind = "application"
+description = "Grafana, rebuilt in Blood. Dashboards, PromQL and alerts in one 11 MB program: 500 people on a 1 GB server, where Grafana runs out of memory."
+license = "MIT"
+stars = 102
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

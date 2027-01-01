@@ -1,0 +1,12 @@
+id = "blood-craft-anything"
+name = "blood-craft-anything"
+repository = "https://github.com/forgoneops/blood-craft-anything"
+category = "development"
+kind = "tool"
+description = "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)"
+license = "Apache-2.0"
+stars = 202
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

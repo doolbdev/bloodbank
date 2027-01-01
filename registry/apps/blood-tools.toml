@@ -1,0 +1,14 @@
+id = "blood-tools"
+name = "blood-tools"
+repository = "https://github.com/anomalyco/blood"
+subpath = "apps/blood-tools"
+homepage = "https://blood-lang.org"
+category = "terminal"
+kind = "tool"
+description = "Adoption switcher for the Blood CLI suite (14 commands across 12 pure-Blood binaries). Installs native pure-Blood PATH shims or interactive shell aliases with automatic fallback."
+license = "MIT"
+stars = 0
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

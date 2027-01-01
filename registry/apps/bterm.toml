@@ -1,0 +1,14 @@
+id = "bterm"
+name = "bterm"
+repository = "https://github.com/anomalyco/blood"
+subpath = "apps/bterm"
+homepage = "https://blood-lang.org"
+category = "terminal"
+kind = "application"
+description = "Standalone interactive terminal application hosting pkg/ui/terminal in native pkg/ui windows with multi-window, multi-tab, and resizable split-pane layouts, TOML hot-reload, and Ghostty import."
+license = "MIT"
+stars = 0
+official = true
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

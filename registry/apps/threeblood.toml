@@ -1,0 +1,12 @@
+id = "threeblood"
+name = "threeblood"
+repository = "https://github.com/ThreeNativeHQ/threeblood"
+category = "library"
+kind = "library"
+description = "The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android."
+license = "MIT"
+stars = 211
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"
