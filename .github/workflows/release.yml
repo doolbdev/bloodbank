@@ -6,89 +6,341 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Version tag (e.g. v0.2.0-alpha)"
-        required: true
+        description: "Version tag (e.g. v0.2.1-alpha; leave blank for dry-run)"
+        required: false
+        default: ""
+      publish:
+        description: "Create a draft GitHub Release after required builds pass"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
 
 env:
   BLOOD_VERSION: "0.0.24"
-  BLOOD_SHA256: "e17a873659d8efbc8b772a50fdfda5d4caa34918f03d69b7bbc519028aceda94"
 
 jobs:
-  linux-x86_64:
-    name: Build portable Linux x86_64 binary
+  preflight:
+    name: Validate registry, boundaries, and release version
     runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.meta.outputs.tag }}
+      should_publish: ${{ steps.meta.outputs.should_publish }}
     steps:
-      - uses: actions/checkout@v7
-      - name: Ensure Clang 16+ is available
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check registry and Blood security boundaries
+        run: |
+          python3 tools/build_registry.py --check
+          bash tools/check_blood_boundaries.sh
+      - name: Resolve tag and enforce version consistency
+        id: meta
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_PUBLISH: ${{ inputs.publish }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          if [[ "$EVENT_NAME" == "push" ]]; then
+            TAG="$REF_NAME"
+            SHOULD_PUBLISH="true"
+          else
+            TAG="$INPUT_TAG"
+            SHOULD_PUBLISH="${INPUT_PUBLISH:-false}"
+            if [[ -z "$TAG" ]]; then
+              TAG="dry-run"
+            fi
+          fi
+          if [[ "$SHOULD_PUBLISH" == "true" ]]; then
+            if ! [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+              echo "ERROR: Invalid release tag '$TAG' (expected vX.Y.Z or vX.Y.Z-pre)" >&2
+              exit 1
+            fi
+            VER="${TAG#v}"
+            PKG_VER="$(sed -nE 's/^[[:space:]]*version:[[:space:]]*"([^"]+)".*/\1/p' apps/bloodbank/package.blood | head -n 1)"
+            FLAKE_VER="$(sed -nE 's/^[[:space:]]*version[[:space:]]*=[[:space:]]*"([^"]+)";.*/\1/p' flake.nix | head -n 1)"
+            CLI_VER="$(sed -nE 's/.*write_line\("bloodbank ([^ ]+) \(Blood registry schema 1\)"\).*/\1/p' apps/bloodbank/main.blood | head -n 1)"
+            echo "tag=$TAG version=$VER pkg=$PKG_VER flake=$FLAKE_VER cli=$CLI_VER"
+            if [[ "$VER" != "$PKG_VER" || "$VER" != "$FLAKE_VER" || "$VER" != "$CLI_VER" ]]; then
+              echo "ERROR: Version mismatch across tag, package.blood, flake.nix, and main.blood" >&2
+              exit 1
+            fi
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "should_publish=$SHOULD_PUBLISH" >> "$GITHUB_OUTPUT"
+
+  build:
+    name: Build (${{ matrix.target }})
+    needs: preflight
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: linux-x86_64
+            runner: ubuntu-24.04
+            os: linux
+            elf_machine: "X86-64"
+            archive: blood-0.0.24-linux-x86_64.tar.gz
+            sha256: e17a873659d8efbc8b772a50fdfda5d4caa34918f03d69b7bbc519028aceda94
+            asset: bloodbank-linux-x86_64
+            experimental: false
+          - target: linux-arm64
+            runner: ubuntu-24.04-arm
+            os: linux
+            elf_machine: "AArch64"
+            archive: blood-0.0.24-linux-arm64.tar.gz
+            sha256: 668b100fa33ad18a6ecd06977bf758c0c24eccdcdf2ea8f813d37d83c7f483d9
+            asset: bloodbank-linux-arm64
+            experimental: false
+          - target: macos-arm64
+            runner: macos-15
+            os: macos
+            elf_machine: "arm64"
+            archive: blood-0.0.24-macos-arm64.tar.gz
+            sha256: 092cfc0b1a1b47b59e237d0ccf419a0c39ccc57e2f88b348fea947490574fac7
+            asset: bloodbank-macos-arm64
+            experimental: false
+          - target: windows-x86_64
+            runner: windows-latest
+            os: windows
+            elf_machine: "PE32+"
+            archive: blood-0.0.24-windows-x86_64.zip
+            sha256: 4ccd1918b849cb54553112a2b00e8241a4e9b2b5f195dd6adef20937a86e1ab2
+            asset: bloodbank-windows-x86_64.exe
+            experimental: true
+    env:
+      TARGET: ${{ matrix.target }}
+      TARGET_OS: ${{ matrix.os }}
+      ELF_MACHINE: ${{ matrix.elf_machine }}
+      BLOOD_ARCHIVE: ${{ matrix.archive }}
+      BLOOD_SHA256: ${{ matrix.sha256 }}
+      ASSET: ${{ matrix.asset }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Ensure Clang 16+ is available (Unix)
+        if: matrix.os != 'windows'
+        shell: bash
         run: |
           if ! command -v clang >/dev/null 2>&1; then
             sudo apt-get update && sudo apt-get install -y --no-install-recommends clang lld
           fi
           clang --version | head -n 1
-      - name: Download and verify official Blood toolchain
+
+      - name: Download and verify official Blood toolchain (Unix)
+        if: matrix.os != 'windows'
+        shell: bash
         run: |
-          ARCHIVE="$RUNNER_TEMP/blood-${BLOOD_VERSION}-linux-x86_64.tar.gz"
-          URL="https://github.com/anomalyco/blood/releases/download/v${BLOOD_VERSION}/blood-${BLOOD_VERSION}-linux-x86_64.tar.gz"
+          ARCHIVE="$RUNNER_TEMP/$BLOOD_ARCHIVE"
+          URL="https://github.com/anomalyco/blood/releases/download/v${BLOOD_VERSION}/${BLOOD_ARCHIVE}"
           curl --proto '=https' --proto-redir '=https' --tlsv1.2 \
             --fail --silent --show-error --location --output "$ARCHIVE" -- "$URL"
-          echo "${BLOOD_SHA256}  ${ARCHIVE}" | sha256sum -c -
+          if command -v sha256sum >/dev/null 2>&1; then
+            echo "${BLOOD_SHA256}  ${ARCHIVE}" | sha256sum -c -
+          else
+            echo "${BLOOD_SHA256}  ${ARCHIVE}" | shasum -a 256 -c -
+          fi
           mkdir -p "$RUNNER_TEMP/blood-tc"
           tar -xzf "$ARCHIVE" -C "$RUNNER_TEMP/blood-tc"
           BLOOD_BIN="$(find "$RUNNER_TEMP/blood-tc" -maxdepth 4 -type f -name blood -perm -u+x | head -n 1)"
           test -n "$BLOOD_BIN"
           echo "$(dirname "$BLOOD_BIN")" >> "$GITHUB_PATH"
           "$BLOOD_BIN" --version
-      - name: Check, lint, test, and build release binary
+
+      - name: Check, lint, test, and build release binary (Unix)
+        if: matrix.os != 'windows'
+        shell: bash
         run: |
-          bash tools/check_blood_boundaries.sh
-          BLOOD_CC="$(command -v clang)" blood check --all-errors
-          BLOOD_CC="$(command -v clang)" blood lint
-          BLOOD_CC="$(command -v clang)" blood test
+          export BLOOD_CC="$(command -v clang)"
+          blood check --all-errors
+          blood lint
+          blood test
           mkdir -p dist
-          BLOOD_CC="$(command -v clang)" blood build bloodbank.main --release -o dist/bloodbank-linux-x86_64
-          chmod +x dist/bloodbank-linux-x86_64
-      - name: Verify portability and run CLI E2E smoke test
+          blood build bloodbank.main --release -o "dist/$ASSET"
+          chmod +x "dist/$ASSET"
+
+      - name: Verify ELF portability and run CLI E2E (Linux)
+        if: matrix.os == 'linux'
+        shell: bash
         run: |
-          INTERP="$(readelf -p .interp dist/bloodbank-linux-x86_64 | awk '/\[/{print $NF}')"
+          BIN="dist/$ASSET"
+          readelf -h "$BIN" | grep -q "$ELF_MACHINE"
+          INTERP="$(readelf -p .interp "$BIN" | awk '/\[/{print $NF}')"
           echo "PT_INTERP=$INTERP"
           test -n "$INTERP"
           ! echo "$INTERP" | grep -q '/nix/store/'
-          ldd dist/bloodbank-linux-x86_64
-          ! ldd dist/bloodbank-linux-x86_64 | grep -qE 'not found|/nix/store/'
-          readelf --version-info dist/bloodbank-linux-x86_64 | grep -oE 'GLIBC_[0-9.]+' | sort -Vu | tail -n 5 || true
-          BLOODBANK_BIN="$PWD/dist/bloodbank-linux-x86_64" bash tests/run_cli_e2e.sh
-          (cd dist && sha256sum bloodbank-linux-x86_64 > SHA256SUMS)
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v7
+          ldd "$BIN"
+          ! ldd "$BIN" | grep -qE 'not found|/nix/store/'
+          readelf --version-info "$BIN" | grep -oE 'GLIBC_[0-9.]+' | sort -Vu | tail -n 5 || true
+          BLOODBANK_BIN="$PWD/$BIN" bash tests/run_cli_e2e.sh
+
+      - name: Verify Mach-O portability and run CLI E2E (macOS)
+        if: matrix.os == 'macos'
+        shell: bash
+        run: |
+          BIN="dist/$ASSET"
+          ARCHS="$(lipo -archs "$BIN")"
+          echo "ARCHS=$ARCHS"
+          test "$ARCHS" = "$ELF_MACHINE"
+          otool -L "$BIN"
+          if otool -L "$BIN" | tail -n +2 | awk 'NF{print $1}' | grep -vqE '^(/usr/lib/|/System/Library/|@rpath/)'; then
+            echo "ERROR: Unexpected non-system dynamic library dependency" >&2
+            exit 1
+          fi
+          codesign --verify --verbose=2 "$BIN" || codesign --force --sign - "$BIN"
+          BLOODBANK_BIN="$PWD/$BIN" bash tests/run_cli_e2e.sh
+
+      - name: Download and verify official Blood toolchain (Windows experimental)
+        if: matrix.os == 'windows'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if (-not (Get-Command clang -ErrorAction SilentlyContinue) -and (Test-Path 'C:\Program Files\LLVM\bin\clang.exe')) {
+            'C:\Program Files\LLVM\bin' | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+            $env:Path = "C:\Program Files\LLVM\bin;$env:Path"
+          }
+          if (Get-Command clang -ErrorAction SilentlyContinue) {
+            clang --version | Select-Object -First 1
+          }
+          $archive = Join-Path $env:RUNNER_TEMP $env:BLOOD_ARCHIVE
+          $url = "https://github.com/anomalyco/blood/releases/download/v$env:BLOOD_VERSION/$env:BLOOD_ARCHIVE"
+          curl.exe --proto '=https' --proto-redir '=https' --tlsv1.2 --fail --silent --show-error --location --output $archive '--' $url
+          $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash.ToLowerInvariant()
+          if ($actual -ne $env:BLOOD_SHA256) {
+            throw "SHA-256 mismatch: expected $env:BLOOD_SHA256, got $actual"
+          }
+          $tcDir = Join-Path $env:RUNNER_TEMP 'blood-tc'
+          Expand-Archive -LiteralPath $archive -DestinationPath $tcDir -Force
+          $bloodExe = Get-ChildItem -Path $tcDir -Filter 'blood.exe' -Recurse -Depth 4 | Select-Object -First 1
+          if (-not $bloodExe) { throw 'blood.exe not found in archive' }
+          $bloodExe.DirectoryName | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+          & $bloodExe.FullName --version
+
+      - name: Check, lint, test, build, and smoke-test binary (Windows experimental)
+        if: matrix.os == 'windows'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $clang = Get-Command clang -ErrorAction SilentlyContinue
+          if ($clang) { $env:BLOOD_CC = $clang.Source }
+          blood check --all-errors
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          blood lint
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          blood test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          $bin = Join-Path $PWD "dist\$env:ASSET"
+          blood build bloodbank.main --release -o $bin
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & $bin version | Tee-Object -Variable verOut
+          if ($LASTEXITCODE -ne 0 -or -not ($verOut -match 'bloodbank')) { throw 'version smoke test failed' }
+          & $bin list --verified | Tee-Object -Variable listOut | Select-Object -Last 3
+          if ($LASTEXITCODE -ne 0 -or -not ($listOut -match '23 apps listed')) { throw 'list smoke test failed' }
+          & $bin info bgrep | Tee-Object -Variable infoOut | Select-Object -First 5
+          if ($LASTEXITCODE -ne 0 -or -not ($infoOut -match 'Anomaly \(verified\)')) { throw 'info smoke test failed' }
+          & $bin search grep | Select-Object -First 5
+          if ($LASTEXITCODE -ne 0) { throw 'search smoke test failed' }
+          & $bin compare bgrep leech | Select-Object -First 5
+          if ($LASTEXITCODE -ne 0) { throw 'compare smoke test failed' }
+
+      - name: Upload built binary artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: bloodbank-linux-x86_64
-          path: dist/
+          name: bloodbank-${{ matrix.target }}
+          path: dist/${{ matrix.asset }}
+          if-no-files-found: error
+          retention-days: 7
 
   publish:
-    name: Draft GitHub Release
-    needs: linux-x86_64
+    name: Attest and draft GitHub Release
+    needs: [preflight, build]
+    if: needs.preflight.outputs.should_publish == 'true'
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
     steps:
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: bloodbank-linux-x86_64
+          pattern: bloodbank-*
           path: dist/
-      - name: Create draft release with SHA256SUMS
+          merge-multiple: true
+
+      - name: Verify required artifacts and generate SHA256SUMS
+        run: |
+          for required in bloodbank-linux-x86_64 bloodbank-linux-arm64 bloodbank-macos-arm64; do
+            test -s "dist/$required" || { echo "ERROR: missing required asset dist/$required" >&2; exit 1; }
+          done
+          (
+            cd dist
+            LC_ALL=C sha256sum bloodbank-* > SHA256SUMS
+            sha256sum -c SHA256SUMS
+          )
+          ls -lh dist/
+
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: dist/*
+
+      - name: Create draft release with assets and verification instructions
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ inputs.tag || github.ref_name }}
+          TAG: ${{ needs.preflight.outputs.tag }}
           REPO: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
+          {
+            echo "### Prebuilt Binaries (Blood ${BLOOD_VERSION} toolchain)"
+            echo ""
+            echo "| Platform | Asset | Tier |"
+            echo "| --- | --- | --- |"
+            if test -s dist/bloodbank-linux-x86_64; then echo "| Linux x86_64 (glibc) | \`bloodbank-linux-x86_64\` | Supported (E2E verified) |"; fi
+            if test -s dist/bloodbank-linux-arm64; then echo "| Linux ARM64 (glibc) | \`bloodbank-linux-arm64\` | Supported (E2E verified) |"; fi
+            if test -s dist/bloodbank-macos-arm64; then echo "| macOS 15+ Apple Silicon | \`bloodbank-macos-arm64\` | Supported (E2E verified) |"; fi
+            if test -s dist/bloodbank-windows-x86_64.exe; then echo "| Windows x86_64 | \`bloodbank-windows-x86_64.exe\` | Experimental (catalog smoke-tested; POSIX install/shims unsupported) |"; fi
+            echo ""
+            echo "### Verify Downloads"
+            echo ""
+            echo '```sh'
+            echo "sha256sum -c --ignore-missing SHA256SUMS   # or: shasum -a 256 -c --ignore-missing SHA256SUMS"
+            echo "gh attestation verify bloodbank-linux-x86_64 --repo ${REPO}"
+            echo '```'
+            echo ""
+            echo "> Early pre-alpha: Blood crypto/TLS is unaudited. \`bloodbank install\` delegates HTTPS fetches and SHA-256 verification to system \`curl\` and \`sha256sum\`/\`shasum\`."
+          } > release-notes.md
+
+          ASSETS=(dist/SHA256SUMS)
+          for f in dist/bloodbank-*; do
+            ASSETS+=("$f")
+          done
           EXTRA_FLAGS=()
+          if [[ "$EVENT_NAME" == "push" ]]; then
+            EXTRA_FLAGS+=(--verify-tag)
+          fi
           if [[ "$TAG" == *-* ]]; then
             EXTRA_FLAGS+=(--prerelease)
           fi
-          gh release create "$TAG" dist/bloodbank-linux-x86_64 dist/SHA256SUMS \
+          gh release create "$TAG" "${ASSETS[@]}" \
             --repo "$REPO" \
             --draft \
             "${EXTRA_FLAGS[@]}" \
             --generate-notes \
+            --notes "$(cat release-notes.md)" \
             --title "BloodBank $TAG"
