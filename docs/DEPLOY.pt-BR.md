@@ -49,11 +49,11 @@ Rode `npm run check && npm test` com Node 24 e abra o PR. Apos o merge, confira 
 Crie a tag apos revisar as mudancas:
 
 ```sh
-git tag -a v0.2.0-alpha -m "BloodBank v0.2.0-alpha"
-git push origin v0.2.0-alpha
+git tag -a v0.2.1-alpha -m "BloodBank v0.2.1-alpha"
+git push origin v0.2.1-alpha
 ```
 
-`.github/workflows/release.yml` compila um binario portatil `bloodbank-linux-x86_64` em `ubuntu-24.04` com o tarball oficial Blood `0.0.24` verificado por SHA-256, valida `readelf`/`ldd` (sem dependencia de `/nix/store/`), roda `tests/run_cli_e2e.sh`, gera `SHA256SUMS` e cria um **rascunho** de Release no GitHub para revisao antes de publicar (`flake.nix` continua atendendo usuarios Nix).
+`.github/workflows/release.yml` roda preflight (registry, fronteiras de seguranca e consistencia tag/versao), compila binarios portateis para `linux-x86_64` (`ubuntu-24.04`), `linux-arm64` (`ubuntu-24.04-arm`), `macos-arm64` (`macos-15`) e `windows-x86_64` experimental (`windows-latest`) com arquivos oficiais Blood `0.0.24` verificados por SHA-256, executa checks de portabilidade e testes E2E/smoke por SO, gera `SHA256SUMS` unificado, anexa atestacoes de proveniencia (`actions/attest-build-provenance`) e abre um **rascunho** de Release no GitHub (`--verify-tag`) para revisao antes de publicar (`flake.nix` continua atendendo usuarios Nix). Use `workflow_dispatch` com `publish: false` para testar a matriz antes de criar a tag.
 
 ## 5. Checklist de Pre-Divulgacao
 

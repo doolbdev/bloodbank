@@ -49,11 +49,11 @@ Run their checks (`npm run check && npm test`) with Node 24, then open the PR. A
 Tag a release after merging audited changes:
 
 ```sh
-git tag -a v0.2.0-alpha -m "BloodBank v0.2.0-alpha"
-git push origin v0.2.0-alpha
+git tag -a v0.2.1-alpha -m "BloodBank v0.2.1-alpha"
+git push origin v0.2.1-alpha
 ```
 
-`.github/workflows/release.yml` builds a portable `bloodbank-linux-x86_64` binary on `ubuntu-24.04` using the SHA-256-pinned official Blood `0.0.24` tarball, checks `readelf`/`ldd` (no `/nix/store/` dependency), runs `tests/run_cli_e2e.sh`, generates `SHA256SUMS`, and opens a **draft** GitHub Release for manual review before publishing (`flake.nix` continues serving Nix users).
+`.github/workflows/release.yml` runs a preflight (registry, boundaries, tag/version consistency), builds portable binaries for `linux-x86_64` (`ubuntu-24.04`), `linux-arm64` (`ubuntu-24.04-arm`), `macos-arm64` (`macos-15`), and experimental `windows-x86_64` (`windows-latest`) using SHA-256-pinned official Blood `0.0.24` archives, runs per-OS portability and CLI E2E/smoke checks, generates combined `SHA256SUMS`, attaches GitHub build provenance attestations (`actions/attest-build-provenance`), and opens a **draft** GitHub Release (`--verify-tag`) for manual review before publishing (`flake.nix` continues serving Nix users). Use `workflow_dispatch` with `publish: false` to dry-run the matrix before tagging.
 
 ## 5. Pre-Announcement Asset Check
 

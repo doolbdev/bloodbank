@@ -4,6 +4,19 @@ Versao em ingles: [CHANGELOG.md](./CHANGELOG.md)
 
 Todas as mudancas relevantes do BloodBank sao documentadas aqui seguindo Keep a Changelog e Conventional Commits.
 
+## [0.2.1-alpha] - 2027-01-01
+
+### Adicionado
+
+- Workflow de release multi-arquitetura (`.github/workflows/release.yml`) para `linux-x86_64`, `linux-arm64`, `macos-arm64` e `windows-x86_64` (experimental) usando toolchains oficiais Blood `0.0.24` verificados por SHA-256.
+- Hardening de CI/CD: GitHub Actions pinadas por SHA (`persist-credentials: false`), permissoes minimas por job, controle de concorrencia, preflight de consistencia tag/versao, modo dry-run via `workflow_dispatch`, validacao de portabilidade por SO (`readelf`/`ldd`, `lipo`/`otool`/`codesign`), `SHA256SUMS` unificado e atestacao Sigstore (`actions/attest-build-provenance`).
+- Fallback para `shasum -a 256` no `bloodbank install` quando `sha256sum` nao estiver disponivel (macOS padrao) e protecao de `shasum` em `is_protected_cmd`.
+- Helpers portateis `file_sha256` / `file_mode` em `tests/e2e_helpers.sh` para rodar os testes E2E em Linux e macOS.
+
+### Corrigido
+
+- Tratamento de pipe de stdout fechado (`IoKind.BrokenPipe`) via `std.sys.Stdio.write_out_no_sigpipe`, eliminando saida `141` (`SIGPIPE`) ao usar pipe com `head` e similares.
+
 ## [0.2.0-alpha] - 2026-12-28
 
 ### Adicionado

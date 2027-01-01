@@ -336,7 +336,7 @@ pub fn dispatch(args: Vec<str>) -> u8 needs { std.sys.Env, std.sys.Fs, std.sys.S
             0
         },
         "version" => {
-            write_line("bloodbank 0.2.0-alpha (Blood registry schema 1)")?
+            write_line("bloodbank 0.2.1-alpha (Blood registry schema 1)")?
             0
         },
         "list" => cmd_list(args)?,

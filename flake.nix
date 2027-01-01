@@ -19,7 +19,7 @@
     packages = forAllSystems (system: {
       default = blood-nix.lib.${system}.buildBloodPackage {
         pname = "bloodbank";
-        version = "0.2.0-alpha";
+        version = "0.2.1-alpha";
         src = ./.;
         entry = "bloodbank.main";
         binName = "bloodbank";
