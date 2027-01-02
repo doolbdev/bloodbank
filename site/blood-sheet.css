@@ -317,7 +317,7 @@ body.is-locked {
   max-width: 52ch;
   margin: 0;
   font-size: clamp(16px, 1.8vw, 19px);
-  line-height: 1.7;
+  line-height: 1.85;
   color: var(--bs-ink-1);
 }
 
@@ -328,14 +328,14 @@ body.is-locked {
   position: relative;
   z-index: 0;
   display: inline-block;
-  padding: 0 0.4ch;
+  padding: 0 0.38ch;
   color: var(--bs-stamp-fg);
   font-weight: 700;
-  line-height: 1.22;
-  vertical-align: 0.04em;
+  line-height: 1.16;
+  vertical-align: 0;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  font-size: 0.88em;
+  font-size: 0.86em;
   white-space: nowrap;
   isolation: isolate;
 }
@@ -344,8 +344,8 @@ body.is-locked {
   content: "";
   position: absolute;
   z-index: -1;
-  inset: 0.06em 0;
-  border-radius: 3px;
+  inset: 0.12em 0;
+  border-radius: 2px;
   background: var(--bs-accent);
   filter: var(--bs-stamp-ink, url(#bs-stamp-ink));
 }
