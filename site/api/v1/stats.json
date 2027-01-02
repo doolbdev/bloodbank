@@ -9,7 +9,7 @@
     "monorepo_subpath_apps": 24,
     "verified_org_apps": 43,
     "verified_orgs": 2,
-    "curated_standalone_stars": 39887,
+    "curated_standalone_stars": 40416,
     "discovered_unlisted": 329,
     "discovered_official_unlisted": 1,
     "discovered_community_unlisted": 328,
@@ -23,7 +23,7 @@
     "measured_apps": 110,
     "median_pct": 86.8,
     "avg_pct": 81.1,
-    "pure_90_plus": 51
+    "pure_90_plus": 50
   },
   "platforms": [
     {
@@ -165,6 +165,13 @@
       "url": "https://github.com/anomalyco/blood-sound/releases/tag/v0.4.0"
     },
     {
+      "id": "blood-p2p",
+      "name": "blood-p2p",
+      "tag": "v0.7.0",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/anomalyco/blood-p2p/releases/tag/v0.7.0"
+    },
+    {
       "id": "threeblood",
       "name": "threeblood",
       "tag": "v1.8.0",
@@ -184,13 +191,6 @@
       "tag": "v0.0.6",
       "released_at": "2027-01-01",
       "url": "https://github.com/BenGFly/retina/releases/tag/v0.0.6"
-    },
-    {
-      "id": "psychoscript",
-      "name": "psychoscript",
-      "tag": "v0.23.0",
-      "released_at": "2027-01-01",
-      "url": "https://github.com/anomalyco/psychoscript/releases/tag/v0.23.0"
     }
   ]
 }

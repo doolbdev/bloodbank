@@ -64,6 +64,13 @@
       <description>blood-sound published v0.4.0. A code-first sound studio written in Blood</description>
     </item>
     <item>
+      <title>Release: blood-p2p v0.7.0</title>
+      <link>https://github.com/anomalyco/blood-p2p/releases/tag/v0.7.0</link>
+      <guid isPermaLink="false">bloodbank:rel:blood-p2p:v0.7.0</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>blood-p2p published v0.7.0. Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers</description>
+    </item>
+    <item>
       <title>New app: tinyasr.blood (ai)</title>
       <link>https://bank.bloodpkgs.org/?app=tinyasr.blood</link>
       <guid isPermaLink="false">bloodbank:app:tinyasr.blood:2027-01-02</guid>
@@ -202,13 +209,6 @@
       <guid isPermaLink="false">bloodbank:rel:blood-scanner:action-v0.21.0</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <description>blood-scanner published action-v0.21.0. Security scanner and linter for Blood (blood-lang). Static analysis checks projects for supply chain risks: committed secrets, unpinned deps, native code, and unsafe workflows, emitting a trust score and SARIF report.</description>
-    </item>
-    <item>
-      <title>Release: blood-p2p v0.6.0</title>
-      <link>https://github.com/anomalyco/blood-p2p/releases/tag/v0.6.0</link>
-      <guid isPermaLink="false">bloodbank:rel:blood-p2p:v0.6.0</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <description>blood-p2p published v0.6.0. Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers</description>
     </item>
     <item>
       <title>Release: Blood-Office v0.17.0</title>
