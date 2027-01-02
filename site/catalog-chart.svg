@@ -6,7 +6,7 @@
   </defs>
   <rect width="780" height="403" rx="6" fill="#0A0A0A" stroke="#343230" stroke-width="1.5"/>
   <text x="32" y="38" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700">CATALOG SNAPSHOT (2027-01-02)</text>
-  <text x="32" y="62" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5">111 curated · 43 verified org · 329 radar · 42 replaced tools</text>
+  <text x="32" y="62" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5">111 curated · 43 verified org · 330 radar · 42 replaced tools</text>
   <line x1="32" y1="76" x2="748" y2="76" stroke="#343230" stroke-width="1"/>
   <text x="32" y="107" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">desktop</text>
   <rect x="176" y="95" width="488" height="15" rx="2" fill="url(#void)"/>
