@@ -254,7 +254,25 @@ body.is-locked {
   border-bottom-color: var(--bs-accent);
 }
 
-.bs-theme-switch { display: inline-flex; align-items: center; gap: 12px; }
+.bs-topbar-controls { display: inline-flex; align-items: center; gap: 14px; }
+.bs-theme-switch { display: inline-flex; align-items: center; gap: 8px; }
+.bs-rocker-canvas { display: block; width: 44px; height: 22px; flex: none; cursor: pointer; }
+.bs-sfx-btn {
+  appearance: none;
+  padding: 2px 7px;
+  border: 1px solid var(--bs-rule-soft);
+  border-radius: 3px;
+  background: var(--bs-surface);
+  color: var(--bs-ink-3);
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.14s ease, color 0.14s ease;
+}
+.bs-sfx-btn:hover { border-color: var(--bs-accent); color: var(--bs-ink-1); }
+.bs-sfx-btn[aria-pressed="true"] { border-color: var(--bs-accent); color: var(--bs-ink-1); }
 .bs-theme-switch button {
   appearance: none;
   padding: 2px 0;
@@ -631,6 +649,16 @@ body.is-locked {
 .bs-chart-val { text-align: right; color: var(--bs-accent-text); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .bs-ratio-bar { display: flex; height: 12px; width: 100%; border-radius: 2px; background: var(--bs-subtle); border: 1px solid var(--bs-rule-soft); overflow: hidden; }
+.bs-sim-dial-wrap { display: flex; justify-content: center; padding: 4px 0 2px; }
+.bs-sim-dial { display: block; width: 104px; height: 104px; cursor: grab; border-radius: 50%; }
+.bs-sim-dial:active { cursor: grabbing; }
+.bs-sim-gauge-row { display: grid; grid-template-columns: minmax(0, 1fr) 132px; gap: 14px; align-items: center; }
+.bs-sim-meter { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.bs-sim-gauge { display: block; width: 132px; height: 74px; }
+.bs-fx-art.is-clickable { cursor: pointer; border-radius: 6px; transition: filter 0.14s ease; }
+.bs-fx-art.is-clickable:hover { filter: brightness(1.08); }
+.bs-vial-slot { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 56px; flex: none; }
+.bs-vial-canvas { display: block; width: 52px; height: 56px; cursor: pointer; border-radius: 4px; }
 .bs-ratio-direct { background: var(--bs-good); height: 100%; transition: width 0.35s ease; }
 .bs-ratio-partial { background: var(--bs-warn); height: 100%; transition: width 0.35s ease; }
 
@@ -1238,7 +1266,9 @@ body.is-locked {
 }
 
 @media (max-width: 640px) {
-  .bs-search-shell, .bs-data-controls, .bs-meta-grid { grid-template-columns: minmax(0, 1fr); }
+  .bs-topbar-controls { gap: 10px; }
+  .bs-search-shell, .bs-data-controls, .bs-meta-grid, .bs-sim-gauge-row { grid-template-columns: minmax(0, 1fr); }
+  .bs-sim-gauge { justify-self: start; }
   .bs-chart-row { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; }
   .bs-chart-track { grid-column: 1 / -1; }
   .bs-fx-stage { grid-template-columns: minmax(0, 1fr); gap: 28px; min-height: 0; }

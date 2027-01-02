@@ -14,6 +14,14 @@
   };
 
   var effectsStage = null;
+  var themeRocker = null;
+  var transfuseRig = null;
+  var activeVial = null;
+  var sealStatusTimer = 0;
+
+  function disposeActiveVial() {
+    if (activeVial) { activeVial.dispose(); activeVial = null; }
+  }
 
   var EFFECTS_DECK = {
     pure: {
@@ -411,8 +419,27 @@
     });
     try { localStorage.setItem(THEME_KEY, name); } catch (_) {}
     refreshIconsForTheme(name);
+    if (themeRocker) themeRocker.setTheme(name);
     if (effectsStage) effectsStage.refreshTheme();
+    if (transfuseRig) transfuseRig.refreshTheme();
+    if (activeVial) activeVial.refreshTheme();
     if (state.inkStir) state.inkStir(0.9);
+  }
+
+  function initSfxToggle() {
+    var btn = document.getElementById("sfx-toggle");
+    if (!btn || !window.BloodSFX) return;
+    function sync() {
+      var on = window.BloodSFX.isEnabled();
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.textContent = on ? "sfx: on" : "sfx: off";
+    }
+    sync();
+    btn.addEventListener("click", function () {
+      var on = window.BloodSFX.toggle();
+      sync();
+      if (on) window.BloodSFX.snap();
+    });
   }
 
   function initTheme() {
@@ -422,8 +449,21 @@
       if (raw === "light" || raw === "dark") saved = raw;
     } catch (_) {}
     applyTheme(saved);
+    if (window.BloodRocker) {
+      themeRocker = window.BloodRocker.mount(document.getElementById("theme-rocker"), saved);
+      var rockerEl = document.getElementById("theme-rocker");
+      if (rockerEl) {
+        rockerEl.addEventListener("click", function () {
+          applyTheme(currentTheme() === "dark" ? "light" : "dark");
+          if (window.BloodSFX) window.BloodSFX.snap();
+        });
+      }
+    }
     Array.prototype.forEach.call(document.querySelectorAll("[data-set-theme]"), function (btn) {
-      btn.addEventListener("click", function () { applyTheme(btn.getAttribute("data-set-theme")); });
+      btn.addEventListener("click", function () {
+        applyTheme(btn.getAttribute("data-set-theme"));
+        if (window.BloodSFX) window.BloodSFX.snap();
+      });
     });
   }
 
@@ -907,6 +947,31 @@
     document.getElementById("sim-ratio-label").textContent = total ? Math.round((direct / total) * 100) + "% direct" : "";
     document.getElementById("sim-bar-direct").style.width = total ? (direct / total) * 100 + "%" : "0%";
     document.getElementById("sim-bar-partial").style.width = total ? (partial / total) * 100 + "%" : "0%";
+    if (transfuseRig) transfuseRig.setRatio(direct, total);
+  }
+
+  function initTransfuseRig() {
+    if (!window.BloodTransfuseRig) return;
+    transfuseRig = window.BloodTransfuseRig.mount(
+      document.getElementById("sim-dial-canvas"),
+      document.getElementById("sim-gauge-canvas"),
+      {
+        onPreset: function (key) {
+          if (Object.prototype.hasOwnProperty.call(SIM_PRESETS, key)) {
+            state.simSelected = SIM_PRESETS[key].slice();
+            renderTransfuseSim();
+          }
+        }
+      }
+    );
+  }
+
+  function bindKeyActivate(node, fn) {
+    if (!node) return;
+    node.addEventListener("click", fn);
+    node.addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); fn(); }
+    });
   }
 
   function initEffectsStage() {
@@ -914,12 +979,48 @@
     var stage = document.getElementById("fx-stage");
     var wires = document.getElementById("fx-wires");
     if (!stage || !wires) return;
+    var pureEl = document.getElementById("fx-pure-canvas");
+    var envEl = document.getElementById("fx-env-canvas");
+    var fsEl = document.getElementById("fx-fs-canvas");
+    var stdioEl = document.getElementById("fx-stdio-canvas");
     effectsStage = window.BloodSheetFX.createEffectsStage(stage, wires, {
       fnChip: document.getElementById("fx-fn-canvas"),
-      shield: document.getElementById("fx-pure-canvas"),
-      dial: document.getElementById("fx-env-canvas"),
-      drive: document.getElementById("fx-fs-canvas"),
-      scope: document.getElementById("fx-stdio-canvas")
+      shield: pureEl,
+      dial: envEl,
+      drive: fsEl,
+      scope: stdioEl
+    });
+
+    bindKeyActivate(pureEl, function () {
+      if (effectsStage && effectsStage.rattlePure) effectsStage.rattlePure();
+      if (window.BloodSFX) window.BloodSFX.lock();
+      var cap = document.getElementById("wire-caption");
+      if (cap) {
+        cap.textContent = "Locked seal: caps: [] (zero host capabilities, refuses to open)";
+        if (sealStatusTimer) window.clearTimeout(sealStatusTimer);
+        sealStatusTimer = window.setTimeout(function () {
+          sealStatusTimer = 0;
+          if (EFFECTS_DECK[state.activeFx]) cap.textContent = EFFECTS_DECK[state.activeFx].caption;
+        }, 1600);
+      }
+    });
+
+    [["env", envEl], ["fs", fsEl], ["stdio", stdioEl]].forEach(function (pair) {
+      bindKeyActivate(pair[1], function () {
+        if (window.BloodSFX) window.BloodSFX.pulse();
+        if (state.activeFx !== "cli" && state.activeFx !== "guard") {
+          state.activeFx = "cli";
+          var tabGroup = document.querySelector('[data-tab-group="effects"]');
+          if (tabGroup) {
+            Array.prototype.forEach.call(tabGroup.querySelectorAll("[data-fx]"), function (b) {
+              b.setAttribute("aria-selected", b.getAttribute("data-fx") === "cli" ? "true" : "false");
+            });
+            moveIndicator(tabGroup);
+          }
+          renderEffectsDeck();
+        }
+        if (effectsStage && effectsStage.pulseCable) effectsStage.pulseCable(pair[0]);
+      });
     });
   }
 
@@ -947,12 +1048,24 @@
 
   function openInspector(app) {
     if (drawerCloseTimer) { window.clearTimeout(drawerCloseTimer); drawerCloseTimer = 0; }
+    disposeActiveVial();
     var back = document.getElementById("drawer-backdrop");
     var body = document.getElementById("drawer-body");
     var iconSlot = document.getElementById("drawer-icon");
+    var vialCanvas = null;
+    if (window.BloodVial) {
+      var vialLabel = typeof app.blood_pct === "number"
+        ? "Blood purity specimen vial: " + app.blood_pct.toFixed(1) + "%"
+        : "Blood purity specimen vial: unmeasured";
+      vialCanvas = el("canvas", { class: "bs-vial-canvas", role: "img", "aria-label": vialLabel });
+    }
     if (iconSlot) {
       iconSlot.textContent = "";
-      iconSlot.appendChild(makeAppIcon(app, "bs-drawer-icon"));
+      if (!APP_ICONS[app.id] && vialCanvas) {
+        iconSlot.appendChild(vialCanvas);
+      } else {
+        iconSlot.appendChild(makeAppIcon(app, "bs-drawer-icon"));
+      }
     }
     document.getElementById("drawer-title").textContent = app.name;
     var sub = document.getElementById("drawer-sub");
@@ -993,11 +1106,21 @@
       meta.appendChild(box);
     });
     body.appendChild(meta);
-    if (typeof app.blood_pct === "number") {
+    if (typeof app.blood_pct === "number" || (APP_ICONS[app.id] && vialCanvas)) {
       var bRow = el("div", { class: "bs-row-between" });
-      bRow.appendChild(makeBloodMeter(app));
-      bRow.appendChild(el("span", { class: "bs-rail-note" }, "Measured by source bytes (GitHub tree)"));
+      var bLeft = el("div", { class: "bs-badges" });
+      if (APP_ICONS[app.id] && vialCanvas) {
+        var vWrap = el("span", { class: "bs-vial-slot" });
+        vWrap.appendChild(vialCanvas);
+        bLeft.appendChild(vWrap);
+      }
+      bLeft.appendChild(makeBloodMeter(app));
+      bRow.appendChild(bLeft);
+      bRow.appendChild(el("span", { class: "bs-rail-note" }, typeof app.blood_pct === "number" ? "Measured by source bytes (GitHub tree)" : "Uncalibrated (no source byte measurement)"));
       body.appendChild(bRow);
+    }
+    if (vialCanvas && window.BloodVial) {
+      activeVial = window.BloodVial.mount(vialCanvas, app.blood_pct);
     }
 
     var shSec = el("div");
@@ -1198,6 +1321,7 @@
   function closeInspector() {
     var back = document.getElementById("drawer-backdrop");
     if (back.hidden) return;
+    disposeActiveVial();
     state.openAppId = "";
     syncUrl();
     back.classList.remove("is-open");
@@ -1656,6 +1780,8 @@
       var k = ev.target.value;
       if (k && Object.prototype.hasOwnProperty.call(SIM_PRESETS, k)) {
         state.simSelected = SIM_PRESETS[k].slice();
+        if (transfuseRig) transfuseRig.setPreset(k);
+        if (window.BloodSFX) window.BloodSFX.detent();
         renderTransfuseSim();
       }
       ev.target.value = "";
@@ -1743,6 +1869,7 @@
     // Kick off the single minified bootstrap payload before canvas/DOM setup so data arrives ASAP.
     var bootReq = fetch("./api/v1/bootstrap.json").then(function (r) { return r.json(); });
     initTheme();
+    initSfxToggle();
     initInkCanvas();
     restoreUrl();
     ["category-select", "sort-select", "radar-sort", "sim-preset", "data-select"].forEach(function (id) {
@@ -1751,6 +1878,7 @@
     bindTabs();
     bindControls();
     initScrollSpy();
+    initTransfuseRig();
     initEffectsStage();
     renderEffectsDeck();
     refreshAllIndicators();

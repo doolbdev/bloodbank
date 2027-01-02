@@ -21,7 +21,7 @@
   <meta name="twitter:image" content="https://bank.bloodpkgs.org/card.png">
   <script src="./theme.js"></script>
   <link rel="preload" href="./api/v1/bootstrap.json" as="fetch" crossorigin="anonymous">
-  <link rel="stylesheet" href="./blood-sheet.css?v=20270102">
+  <link rel="stylesheet" href="./blood-sheet.css?v=20270102-2">
 </head>
 <body>
   <div class="blood-root">
@@ -60,9 +60,13 @@
             <a href="#agents">for agents</a>
             <a href="#support">submit</a>
           </div>
-          <div class="bs-theme-switch" role="group" aria-label="Theme">
-            <button type="button" data-set-theme="dark" aria-pressed="true">dark</button>
-            <button type="button" data-set-theme="light" aria-pressed="false">light</button>
+          <div class="bs-topbar-controls">
+            <div class="bs-theme-switch" role="group" aria-label="Theme">
+              <button type="button" data-set-theme="dark" aria-pressed="true">dark</button>
+              <canvas id="theme-rocker" class="bs-rocker-canvas" aria-hidden="true"></canvas>
+              <button type="button" data-set-theme="light" aria-pressed="false">light</button>
+            </div>
+            <button id="sfx-toggle" type="button" class="bs-sfx-btn" aria-pressed="false">sfx: off</button>
           </div>
         </nav>
       </div>
@@ -245,6 +249,9 @@
           <aside class="bs-rail">
             <h2>replace tools</h2>
             <p>Pick tools you use to find Blood equivalents.</p>
+            <div class="bs-sim-dial-wrap">
+              <canvas id="sim-dial-canvas" class="bs-sim-dial" role="slider" tabindex="0" aria-label="Tool preset dial" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" aria-valuetext="off"></canvas>
+            </div>
             <select id="sim-preset" class="bs-dd-native" aria-label="Select tool preset">
               <option value="">Choose a preset...</option>
               <option value="unix">Unix core</option>
@@ -256,15 +263,18 @@
           <div class="bs-body">
             <div class="bs-panel">
               <div id="sim-chips" class="bs-chip-group" aria-label="Toggle tools"></div>
-              <div>
-                <div class="bs-row-between">
-                  <span id="sim-summary">Select tools above.</span>
-                  <span id="sim-ratio-label" class="bs-rail-note"></span>
+              <div class="bs-sim-gauge-row">
+                <div class="bs-sim-meter">
+                  <div class="bs-row-between">
+                    <span id="sim-summary">Select tools above.</span>
+                    <span id="sim-ratio-label" class="bs-rail-note"></span>
+                  </div>
+                  <div class="bs-ratio-bar" aria-hidden="true">
+                    <div id="sim-bar-direct" class="bs-ratio-direct"></div>
+                    <div id="sim-bar-partial" class="bs-ratio-partial"></div>
+                  </div>
                 </div>
-                <div class="bs-ratio-bar" aria-hidden="true">
-                  <div id="sim-bar-direct" class="bs-ratio-direct"></div>
-                  <div id="sim-bar-partial" class="bs-ratio-partial"></div>
-                </div>
+                <canvas id="sim-gauge-canvas" class="bs-sim-gauge" role="img" aria-label="Direct replacement ratio gauge"></canvas>
               </div>
               <div id="sim-results" class="bs-badges"></div>
             </div>
@@ -322,21 +332,21 @@
                     <canvas id="fx-fn-canvas" class="bs-fx-art bs-fx-art-fn" aria-hidden="true"></canvas>
                   </div>
                   <div class="bs-fx-device">
-                    <canvas id="fx-pure-canvas" class="bs-fx-art bs-fx-art-pure" aria-hidden="true"></canvas>
+                    <canvas id="fx-pure-canvas" class="bs-fx-art bs-fx-art-pure is-clickable" role="button" tabindex="0" aria-label="Test locked pure core seal"></canvas>
                     <span class="bs-fx-cap">caps: []</span>
                   </div>
                 </div>
                 <div class="bs-fx-right">
                   <div class="bs-fx-device">
-                    <canvas id="fx-env-canvas" class="bs-fx-art" aria-hidden="true"></canvas>
+                    <canvas id="fx-env-canvas" class="bs-fx-art is-clickable" role="button" tabindex="0" aria-label="Inspect std.sys.Env capability"></canvas>
                     <span class="bs-fx-cap">std.sys.Env</span>
                   </div>
                   <div class="bs-fx-device">
-                    <canvas id="fx-fs-canvas" class="bs-fx-art" aria-hidden="true"></canvas>
+                    <canvas id="fx-fs-canvas" class="bs-fx-art is-clickable" role="button" tabindex="0" aria-label="Inspect std.sys.Fs capability"></canvas>
                     <span class="bs-fx-cap">std.sys.Fs (8 MiB)</span>
                   </div>
                   <div class="bs-fx-device">
-                    <canvas id="fx-stdio-canvas" class="bs-fx-art" aria-hidden="true"></canvas>
+                    <canvas id="fx-stdio-canvas" class="bs-fx-art is-clickable" role="button" tabindex="0" aria-label="Inspect std.sys.Stdio capability"></canvas>
                     <span class="bs-fx-cap">std.sys.Stdio</span>
                   </div>
                 </div>
@@ -483,6 +493,10 @@
   </div>
 
   <script src="./blood-sheet-fx.js" defer></script>
+  <script src="./blood-sfx.js" defer></script>
+  <script src="./blood-rocker.js" defer></script>
+  <script src="./blood-transfuse-rig.js" defer></script>
+  <script src="./blood-vial.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

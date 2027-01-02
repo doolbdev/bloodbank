@@ -20,18 +20,18 @@ jobs:
       - name: Check manifests and generated outputs
         run: python3 tools/build_registry.py --check
       - name: Check web script syntax
-        run: node --check site/theme.js && node --check site/blood-sheet-fx.js && node --check site/app.js
+        run: node --check site/theme.js && node --check site/blood-sheet-fx.js && node --check site/blood-sfx.js && node --check site/blood-rocker.js && node --check site/blood-transfuse-rig.js && node --check site/blood-vial.js && node --check site/app.js
       - name: Enforce Blood pre-alpha boundaries and shell syntax
         run: bash tools/check_blood_boundaries.sh
       - name: Enforce strict CSP (no inline style attributes)
         run: |
-          if grep -rnE 'style=|style[[:space:]]*:' site/index.html site/app.js site/blood-sheet-fx.js site/theme.js; then
+          if grep -rnE 'style=|style[[:space:]]*:' site/index.html site/app.js site/blood-sheet-fx.js site/blood-sfx.js site/blood-rocker.js site/blood-transfuse-rig.js site/blood-vial.js site/theme.js; then
             echo "Inline style attribute/property found — breaks style-src 'self'"
             exit 1
           fi
       - name: Enforce strict Blood palette (no off-theme green/amber)
         run: |
-          if grep -rniE '#4ADE80|#FBBF24|#86EFAC|#FDE68A|#15803D|#A16207' site/blood-sheet.css site/blood-sheet-fx.js; then
+          if grep -rniE '#4ADE80|#FBBF24|#86EFAC|#FDE68A|#15803D|#A16207' site/blood-sheet.css site/blood-sheet-fx.js site/blood-rocker.js site/blood-transfuse-rig.js site/blood-vial.js; then
             echo "Off-theme color found — keep monochrome + crimson + parchment"
             exit 1
           fi
