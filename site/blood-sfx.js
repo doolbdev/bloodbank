@@ -20,7 +20,7 @@
         if (!AudioCtor) return null;
         ctx = new AudioCtor({ latencyHint: "interactive" });
         master = ctx.createGain();
-        master.gain.value = 0.24;
+        master.gain.value = 0.55;
         master.connect(ctx.destination);
       }
       if (ctx.state === "suspended" && typeof ctx.resume === "function") {
@@ -95,10 +95,10 @@
     isEnabled: function () { return enabled; },
     setEnabled: setEnabled,
     toggle: function () { return setEnabled(!enabled); },
-    snap: function () { burst(1900, 3.2, 0.45, 0.024, "bandpass"); tone(420, 150, 0.14, 0.028, "triangle"); },
-    detent: function () { burst(2600, 5.5, 0.28, 0.016, "bandpass"); tone(980, 620, 0.07, 0.018, "sine"); },
-    lock: function () { tone(1420, 910, 0.14, 0.045, "square"); tone(680, 410, 0.18, 0.055, "triangle"); burst(3400, 6.0, 0.22, 0.022, "highpass"); },
-    thud: function () { tone(145, 58, 0.34, 0.075, "sine"); burst(320, 1.4, 0.22, 0.042, "lowpass"); },
-    pulse: function () { burst(1450, 4.0, 0.24, 0.02, "bandpass"); tone(760, 520, 0.09, 0.024, "sine"); }
+    snap: function () { burst(1750, 2.2, 0.72, 0.042, "bandpass"); tone(460, 140, 0.34, 0.055, "triangle"); },
+    detent: function () { burst(2400, 3.8, 0.52, 0.028, "bandpass"); tone(1040, 560, 0.22, 0.036, "triangle"); },
+    lock: function () { tone(1380, 820, 0.32, 0.075, "square"); tone(620, 340, 0.34, 0.09, "triangle"); burst(3000, 4.5, 0.36, 0.036, "highpass"); },
+    thud: function () { tone(165, 52, 0.62, 0.11, "sine"); burst(340, 1.2, 0.40, 0.065, "lowpass"); },
+    pulse: function () { burst(1500, 3.0, 0.48, 0.034, "bandpass"); tone(820, 480, 0.24, 0.042, "sine"); }
   };
 })(window);

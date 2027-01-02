@@ -14,7 +14,7 @@
 
     var theme = initialTheme === "light" ? "light" : "dark";
     var target = theme === "light" ? 1 : -1;
-    var sp = fx.makeSpring(target, 0.26, 0.22);
+    var sp = fx.makeSpring(target, 0.30, 0.34);
 
     function draw() {
       var pal = fx.palette(theme);
@@ -58,10 +58,9 @@
 
     var clock = fx.simClock(canvas, function (dt) {
       var reduced = fx.reducedMotion();
-      var prev = sp.x;
       sp.step(target, dt, reduced);
       draw();
-      return !reduced && sp.x !== prev;
+      return !reduced && sp.x !== target;
     });
 
     draw();

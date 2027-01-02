@@ -82,12 +82,11 @@
 
     var clock = fx.simClock(canvas, function (dt) {
       var reduced = fx.reducedMotion();
-      var l0 = levelSp.x, s0 = sloshSp.x;
       levelSp.step(pct, dt, reduced);
       sloshSp.step(sloshTarget, dt, reduced);
       if (Math.abs(sloshSp.x - sloshTarget) < 0.08 && sloshTarget !== 0) sloshTarget = 0;
       draw();
-      return !reduced && (levelSp.x !== l0 || sloshSp.x !== s0 || sloshTarget !== 0);
+      return !reduced && (levelSp.x !== pct || sloshSp.x !== sloshTarget || sloshTarget !== 0);
     });
 
     function nudge(withSound) {

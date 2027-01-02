@@ -163,13 +163,13 @@
 
     var clock = fx.simClock(dialCanvas, function (dt) {
       var reduced = fx.reducedMotion();
-      var d0 = dialSp.x, n0 = needleSp.x;
+      var targetDial = STOP_ANGLES[idx];
       var targetAng = total > 0 ? -1.18 + 2.36 * (direct / total) : -1.18;
-      dialSp.step(STOP_ANGLES[idx], dt, reduced);
+      dialSp.step(targetDial, dt, reduced);
       needleSp.step(targetAng, dt, reduced);
       drawDial();
       drawGauge();
-      return !reduced && (dialSp.x !== d0 || needleSp.x !== n0);
+      return !reduced && (dialSp.x !== targetDial || needleSp.x !== targetAng);
     });
 
     buildDialPlate();

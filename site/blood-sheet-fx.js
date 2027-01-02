@@ -848,13 +848,14 @@
 
     function step(dt) {
       var reduced = reducedMotion();
-      var p0 = sp.pure.x, e0 = sp.env.x, f0 = sp.fs.x, s0 = sp.stdio.x, n0 = sp.needle.x, r0 = sp.armR.x, rt0 = sp.rattle.x;
-      sp.pure.step(mode.pure ? 1 : 0, dt, reduced);
-      sp.env.step(mode.env ? 1 : 0, dt, reduced);
-      sp.fs.step(mode.fs ? 1 : 0, dt, reduced);
-      sp.stdio.step(mode.stdio ? 1 : 0, dt, reduced);
-      sp.needle.step(mode.env ? 1.15 : -1.05, dt, reduced);
-      sp.armR.step(mode.fs ? 23 : 36, dt, reduced);
+      var pT = mode.pure ? 1 : 0, eT = mode.env ? 1 : 0, fT = mode.fs ? 1 : 0, sT = mode.stdio ? 1 : 0;
+      var nT = mode.env ? 1.15 : -1.05, rT = mode.fs ? 23 : 36;
+      sp.pure.step(pT, dt, reduced);
+      sp.env.step(eT, dt, reduced);
+      sp.fs.step(fT, dt, reduced);
+      sp.stdio.step(sT, dt, reduced);
+      sp.needle.step(nT, dt, reduced);
+      sp.armR.step(rT, dt, reduced);
       sp.rattle.step(0, dt, reduced);
       if (rattleTick > 0) rattleTick = Math.max(0, rattleTick - dt);
       if (!reduced && mode.fs) spin += dt * 1.4;
@@ -869,8 +870,8 @@
       drawFrame();
 
       var moving =
-        sp.pure.x !== p0 || sp.env.x !== e0 || sp.fs.x !== f0 || sp.stdio.x !== s0 ||
-        sp.needle.x !== n0 || sp.armR.x !== r0 || sp.rattle.x !== rt0 || rattleTick > 0 ||
+        sp.pure.x !== pT || sp.env.x !== eT || sp.fs.x !== fT || sp.stdio.x !== sT ||
+        sp.needle.x !== nT || sp.armR.x !== rT || sp.rattle.x !== 0 || rattleTick > 0 ||
         cables.pure.busy() || cables.env.busy() || cables.fs.busy() || cables.stdio.busy() ||
         (!reduced && (mode.fs || mode.stdio));
       return !reduced && moving;

@@ -921,6 +921,7 @@
         var idx = state.simSelected.indexOf(inc.id);
         if (idx === -1) state.simSelected.push(inc.id);
         else state.simSelected.splice(idx, 1);
+        if (window.BloodSFX) window.BloodSFX.pulse();
         renderTransfuseSim();
       });
       chips.appendChild(btn);
@@ -1517,6 +1518,7 @@
         pbtn.appendChild(el("span", null, String(cnt)));
         pbtn.addEventListener("click", function () {
           state.platform = state.platform === pid ? "" : pid;
+          if (window.BloodSFX) window.BloodSFX.snap();
           syncUrl(); renderFilterControls(); renderCatalog();
         });
         platWrap.appendChild(pbtn);
@@ -1532,6 +1534,7 @@
         var idx = state.need.indexOf(f.id);
         if (idx === -1) state.need.push(f.id);
         else state.need.splice(idx, 1);
+        if (window.BloodSFX) window.BloodSFX.pulse();
         syncUrl(); renderFilterControls(); renderCatalog();
       });
       featWrap.appendChild(btn);
@@ -1711,6 +1714,7 @@
       btn.addEventListener("click", function () {
         state.activeRank = btn.getAttribute("data-rank");
         Array.prototype.forEach.call(btn.parentElement.querySelectorAll("[data-rank]"), function (b) { b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
+        if (window.BloodSFX) window.BloodSFX.detent();
         renderRankings();
         moveIndicator(btn.parentElement);
       });
@@ -1719,6 +1723,7 @@
       btn.addEventListener("click", function () {
         state.activeChart = btn.getAttribute("data-chart");
         Array.prototype.forEach.call(btn.parentElement.querySelectorAll("[data-chart]"), function (b) { b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
+        if (window.BloodSFX) window.BloodSFX.detent();
         renderChart();
         moveIndicator(btn.parentElement);
       });
@@ -1728,6 +1733,7 @@
         state.radarTab = btn.getAttribute("data-radar");
         state.radarLimit = 12;
         Array.prototype.forEach.call(btn.parentElement.querySelectorAll("[data-radar]"), function (b) { b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
+        if (window.BloodSFX) window.BloodSFX.detent();
         renderRadar();
         moveIndicator(btn.parentElement);
       });
@@ -1736,6 +1742,7 @@
       btn.addEventListener("click", function () {
         state.activeFx = btn.getAttribute("data-fx");
         Array.prototype.forEach.call(btn.parentElement.querySelectorAll("[data-fx]"), function (b) { b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
+        if (window.BloodSFX) window.BloodSFX.detent();
         renderEffectsDeck();
         moveIndicator(btn.parentElement);
       });
