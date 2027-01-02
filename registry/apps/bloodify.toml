@@ -1,0 +1,15 @@
+id = "bloodify"
+name = "Bloodify"
+repository = "https://github.com/awesamarth/bloodify"
+homepage = "https://bloodify.awesamarth.dev"
+category = "desktop"
+kind = "application"
+description = "Unofficial Spotify and local music player for Apple Silicon macOS (15+) written in Blood, with synced lyrics, 10-band EQ, and reactive Metal visualizers."
+license = "MIT"
+stars = 461
+official = false
+gui = true
+platforms = ["macos"]
+features = ["gui", "gpu"]
+verified_source = "github-readme-2027-01-01"
+verified_at = "2027-01-01"

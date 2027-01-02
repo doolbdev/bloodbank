@@ -811,6 +811,179 @@ def load_discovered() -> tuple[str, list[dict], list[str]]:
     return snapshot, items, []
 
 
+def build_stats_payload(
+    apps: list[dict],
+    discovered: list[dict],
+    incumbents: list[dict],
+    orgs: list[dict],
+    history: list[tuple[dt.date, dict[str, int]]],
+    snapshot: str,
+    discovered_snapshot: str,
+) -> dict:
+    ref_date = parse_date(snapshot) or dt.date(2027, 1, 1)
+    standalone = [a for a in apps if not a["is_monorepo_subpath"]]
+    plat_counts: dict[str, int] = {}
+    cat_counts: dict[str, int] = {}
+    lic_counts: dict[str, int] = {}
+    blood_pcts: list[float] = []
+    recent_releases: list[dict] = []
+
+    for app in apps:
+        cat_counts[app["category"]] = cat_counts.get(app["category"], 0) + 1
+        lic = app["license"] or "unspecified"
+        lic_counts[lic] = lic_counts.get(lic, 0) + 1
+        for plat in app["platforms"]:
+            plat_counts[plat] = plat_counts.get(plat, 0) + 1
+        if isinstance(app.get("blood_pct"), (int, float)):
+            blood_pcts.append(float(app["blood_pct"]))
+        rel_tag = app.get("latest_release_tag") or ""
+        rel_at = app.get("latest_release_at") or ""
+        if rel_tag and rel_at and not app["is_monorepo_subpath"]:
+            recent_releases.append(
+                {
+                    "id": app["id"],
+                    "name": app["name"],
+                    "tag": rel_tag,
+                    "released_at": rel_at,
+                    "url": f"{app['repository']}/releases/tag/{rel_tag}",
+                }
+            )
+
+    recent_releases.sort(key=lambda r: (r["released_at"], r["id"]), reverse=True)
+    releases_14d = sum(
+        1
+        for r in recent_releases
+        if (rd := parse_date(r["released_at"])) and 0 <= (ref_date - rd).days <= 14
+    )
+    blood_pcts.sort()
+    median_pct = None
+    avg_pct = None
+    if blood_pcts:
+        mid = len(blood_pcts) // 2
+        if len(blood_pcts) % 2 == 1:
+            median_pct = round(blood_pcts[mid], 1)
+        else:
+            median_pct = round((blood_pcts[mid - 1] + blood_pcts[mid]) / 2, 1)
+        avg_pct = round(sum(blood_pcts) / len(blood_pcts), 1)
+
+    return {
+        "schema": 1,
+        "snapshot": snapshot,
+        "discovered_snapshot": discovered_snapshot or snapshot,
+        "note": "Computed strictly from BloodBank curated manifests and unreviewed Radar snapshots. Monorepo sub-apps are excluded from star totals.",
+        "counts": {
+            "curated_apps": len(apps),
+            "standalone_apps": len(standalone),
+            "monorepo_subpath_apps": len(apps) - len(standalone),
+            "verified_org_apps": sum(1 for a in apps if a["org"]["verified"]),
+            "verified_orgs": sum(1 for o in orgs if o["verified"]),
+            "curated_standalone_stars": sum(a["stars"] for a in standalone),
+            "discovered_unlisted": len(discovered),
+            "discovered_official_unlisted": sum(
+                1 for d in discovered if d.get("official")
+            ),
+            "discovered_community_unlisted": sum(
+                1 for d in discovered if not d.get("official")
+            ),
+            "discovered_with_package_blood": sum(
+                1
+                for d in discovered
+                if d.get("has_package_blood") or d.get("has_workspace_blood")
+            ),
+            "total_tracked": len(apps) + len(discovered),
+            "replaced_incumbents": sum(
+                1 for inc in incumbents if inc.get("alternatives")
+            ),
+            "recent_releases_14d": releases_14d,
+            "history_days": len(history),
+        },
+        "blood_purity": {
+            "measured_apps": len(blood_pcts),
+            "median_pct": median_pct,
+            "avg_pct": avg_pct,
+            "pure_90_plus": sum(1 for p in blood_pcts if p >= 90.0),
+        },
+        "platforms": [
+            {"id": k, "apps": v}
+            for k, v in sorted(plat_counts.items(), key=lambda kv: (-kv[1], kv[0]))
+        ],
+        "categories": [
+            {"id": k, "apps": v}
+            for k, v in sorted(cat_counts.items(), key=lambda kv: (-kv[1], kv[0]))
+        ],
+        "licenses": [
+            {"id": k, "apps": v}
+            for k, v in sorted(lic_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:10]
+        ],
+        "recent_releases": recent_releases[:12],
+    }
+
+
+def rfc822_date(iso: str) -> str:
+    d = parse_date(iso) or dt.date(2027, 1, 1)
+    return dt.datetime(
+        d.year, d.month, d.day, 0, 0, 0, tzinfo=dt.timezone.utc
+    ).strftime("%a, %d %b %Y 00:00:00 +0000")
+
+
+def build_rss_feed(apps: list[dict], snapshot: str) -> str:
+    site_url = "https://bank.bloodpkgs.org"
+    events: list[tuple[str, str, str, str, str, str]] = []
+    for app in apps:
+        added = app.get("added_at") or ""
+        if added:
+            events.append(
+                (
+                    added,
+                    f"app:{app['id']}",
+                    f"New app: {app['name']} ({app['category']})",
+                    f"{site_url}/?app={app['id']}",
+                    f"bloodbank:app:{app['id']}:{added}",
+                    app["description"],
+                )
+            )
+        rel_tag = app.get("latest_release_tag") or ""
+        rel_at = app.get("latest_release_at") or ""
+        if rel_tag and rel_at and not app["is_monorepo_subpath"]:
+            events.append(
+                (
+                    rel_at,
+                    f"rel:{app['id']}",
+                    f"Release: {app['name']} {rel_tag}",
+                    f"{app['repository']}/releases/tag/{rel_tag}",
+                    f"bloodbank:rel:{app['id']}:{rel_tag}",
+                    f"{app['name']} published {rel_tag}. {app['description']}",
+                )
+            )
+
+    events.sort(key=lambda e: (e[0], e[1]), reverse=True)
+    items_xml: list[str] = []
+    for date_iso, _, title, link, guid, desc in events[:40]:
+        items_xml.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(title)}</title>\n"
+            f"      <link>{xml_escape(link)}</link>\n"
+            f'      <guid isPermaLink="false">{xml_escape(guid)}</guid>\n'
+            f"      <pubDate>{rfc822_date(date_iso)}</pubDate>\n"
+            f"      <description>{xml_escape(desc)}</description>\n"
+            "    </item>"
+        )
+
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        "    <title>BloodBank: New Blood Apps and Releases</title>\n"
+        f"    <link>{site_url}/</link>\n"
+        "    <description>Open-source catalog of apps written in Blood: new listings and GitHub releases.</description>\n"
+        "    <language>en</language>\n"
+        f"    <lastBuildDate>{rfc822_date(snapshot)}</lastBuildDate>\n"
+        f'    <atom:link href="{site_url}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        + "\n".join(items_xml)
+        + "\n  </channel>\n</rss>\n"
+    )
+
+
 def build_outputs(
     apps: list[dict],
     incumbents: list[dict],
@@ -892,6 +1065,16 @@ def build_outputs(
         "monorepo_repos": monorepo_series,
     }
 
+    stats_payload = build_stats_payload(
+        apps,
+        discovered,
+        inc_out,
+        orgs,
+        history,
+        snapshot,
+        discovered_snapshot,
+    )
+
     bootstrap_payload = {
         "schema": 1,
         "snapshot": snapshot,
@@ -901,6 +1084,7 @@ def build_outputs(
         "features": feat_out,
         "categories": cats_out,
         "orgs": orgs,
+        "stats": stats_payload,
         "rankings": {
             "schema": 1,
             "snapshot": snapshot,
@@ -924,6 +1108,8 @@ def build_outputs(
             {"schema": 1, "snapshot": snapshot, "items": cats_out}
         ),
         API_DIR / "orgs.json": dump({"schema": 1, "snapshot": snapshot, "items": orgs}),
+        API_DIR / "stats.json": dump(stats_payload),
+        SITE_DIR / "feed.xml": build_rss_feed(apps, snapshot),
         API_DIR / "rankings.json": dump(
             {
                 "schema": 1,
@@ -973,6 +1159,7 @@ def build_outputs(
                     "bootstrap": "./api/v1/bootstrap.json",
                     "apps": "./api/v1/apps.json",
                     "discovered": "./api/v1/discovered.json",
+                    "stats": "./api/v1/stats.json",
                     "incumbents": "./api/v1/incumbents.json",
                     "features": "./api/v1/features.json",
                     "categories": "./api/v1/categories.json",
@@ -980,6 +1167,7 @@ def build_outputs(
                     "rankings": "./api/v1/rankings.json",
                     "history": "./api/v1/history.json",
                     "security": "./api/v1/security.json",
+                    "feed": "./feed.xml",
                 },
             }
         ),

@@ -1,0 +1,15 @@
+id = "fullbleed"
+name = "FullBleed"
+repository = "https://github.com/afomera/fullbleed"
+homepage = "https://fullbleed.app"
+category = "desktop"
+kind = "application"
+description = "Native Markdown editor and viewer for macOS 15+ and Linux with Source, Split, Preview, and Visual modes, Blood parser/highlighter, CLI, and optional MCP server."
+license = "MIT"
+stars = 129
+official = false
+gui = true
+platforms = ["macos", "linux"]
+features = ["gui", "mcp", "offline", "syntax-highlighting"]
+verified_source = "github-readme-2027-01-01"
+verified_at = "2027-01-01"

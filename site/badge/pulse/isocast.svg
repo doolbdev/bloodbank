@@ -13,9 +13,9 @@
   <circle cx="461" cy="122" r="3.5" fill="#0A0A0A" stroke="#DC1F3A" stroke-width="1.4"/>
   <path d="M467.7 145.8L463.8 149.0 M459.3 126.8L454.4 127.5 M462.5 106.4L457.9 104.3 M476.1 90.8L473.4 86.6 M496.0 85.0L496.0 80.0 M515.9 90.8L518.6 86.6 M529.5 106.4L534.1 104.3 M532.7 126.8L537.6 127.5 M524.3 145.8L528.2 149.0" fill="none" stroke="#A8A195" stroke-width="1.2"/>
   <circle cx="496" cy="122" r="34" fill="#141312" stroke="#F2F2F2" stroke-width="1.5"/>
-  <line x1="496" y1="122" x2="475.7" y2="104.2" stroke="#DC1F3A" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="496" y1="122" x2="477.0" y2="102.8" stroke="#DC1F3A" stroke-width="2.6" stroke-linecap="round"/>
   <circle cx="496" cy="122" r="4" fill="#F2F2F2"/>
-  <text x="496" y="176" text-anchor="middle" fill="#DC1F3A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" font-weight="800">31.3%</text>
+  <text x="496" y="176" text-anchor="middle" fill="#DC1F3A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" font-weight="800">32.8%</text>
   <text x="496" y="189" text-anchor="middle" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8.5">BLOOD DIAL</text>
   <text x="538" y="205" text-anchor="end" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8">bank.bloodpkgs.org/?app=isocast</text>
 </svg>

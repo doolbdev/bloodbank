@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "snapshot": "2027-01-02",
+  "discovered_snapshot": "2027-01-02",
+  "note": "Computed strictly from BloodBank curated manifests and unreviewed Radar snapshots. Monorepo sub-apps are excluded from star totals.",
+  "counts": {
+    "curated_apps": 105,
+    "standalone_apps": 81,
+    "monorepo_subpath_apps": 24,
+    "verified_org_apps": 43,
+    "verified_orgs": 2,
+    "curated_standalone_stars": 37387,
+    "discovered_unlisted": 382,
+    "discovered_official_unlisted": 4,
+    "discovered_community_unlisted": 378,
+    "discovered_with_package_blood": 377,
+    "total_tracked": 487,
+    "replaced_incumbents": 42,
+    "recent_releases_14d": 55,
+    "history_days": 7
+  },
+  "blood_purity": {
+    "measured_apps": 104,
+    "median_pct": 86.7,
+    "avg_pct": 80.5,
+    "pure_90_plus": 48
+  },
+  "platforms": [
+    {
+      "id": "macos",
+      "apps": 37
+    },
+    {
+      "id": "linux",
+      "apps": 30
+    },
+    {
+      "id": "windows",
+      "apps": 10
+    },
+    {
+      "id": "android",
+      "apps": 1
+    },
+    {
+      "id": "ios",
+      "apps": 1
+    }
+  ],
+  "categories": [
+    {
+      "id": "desktop",
+      "apps": 21
+    },
+    {
+      "id": "development",
+      "apps": 21
+    },
+    {
+      "id": "terminal",
+      "apps": 21
+    },
+    {
+      "id": "ai",
+      "apps": 10
+    },
+    {
+      "id": "data",
+      "apps": 10
+    },
+    {
+      "id": "system",
+      "apps": 9
+    },
+    {
+      "id": "server",
+      "apps": 7
+    },
+    {
+      "id": "library",
+      "apps": 4
+    },
+    {
+      "id": "learning",
+      "apps": 2
+    }
+  ],
+  "licenses": [
+    {
+      "id": "MIT",
+      "apps": 87
+    },
+    {
+      "id": "unspecified",
+      "apps": 8
+    },
+    {
+      "id": "Apache-2.0",
+      "apps": 7
+    },
+    {
+      "id": "GPL-3.0",
+      "apps": 2
+    },
+    {
+      "id": "AGPL-3.0",
+      "apps": 1
+    }
+  ],
+  "recent_releases": [
+    {
+      "id": "switchblade",
+      "name": "switchblade",
+      "tag": "v0.1.43",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/anomalyco/switchblade/releases/tag/v0.1.43"
+    },
+    {
+      "id": "bloody",
+      "name": "bloody",
+      "tag": "v0.1.0",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/pstpn/bloody/releases/tag/v0.1.0"
+    },
+    {
+      "id": "bloodvault",
+      "name": "BloodVault",
+      "tag": "v0.9.1",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/DevModee/BloodVault/releases/tag/v0.9.1"
+    },
+    {
+      "id": "transfuse",
+      "name": "transfuse",
+      "tag": "v0.37.0",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/s-kris/transfuse/releases/tag/v0.37.0"
+    },
+    {
+      "id": "threeblood",
+      "name": "threeblood",
+      "tag": "v1.8.0",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/ThreeNativeHQ/threeblood/releases/tag/v1.8.0"
+    },
+    {
+      "id": "sap",
+      "name": "sap",
+      "tag": "v0.3.1",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/rtzll/sap/releases/tag/v0.3.1"
+    },
+    {
+      "id": "retina",
+      "name": "retina",
+      "tag": "v0.0.6",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/BenGFly/retina/releases/tag/v0.0.6"
+    },
+    {
+      "id": "psychoscript",
+      "name": "psychoscript",
+      "tag": "v0.23.0",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/anomalyco/psychoscript/releases/tag/v0.23.0"
+    },
+    {
+      "id": "marrow",
+      "name": "marrow",
+      "tag": "v0.3.10",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/codepawl/marrow/releases/tag/v0.3.10"
+    },
+    {
+      "id": "hemoglobin",
+      "name": "Hemoglobin",
+      "tag": "v0.10.2",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/G-man3207/Hemoglobin/releases/tag/v0.10.2"
+    },
+    {
+      "id": "firecrawl-blood",
+      "name": "firecrawl-blood",
+      "tag": "v0.7.0",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/kllymx/firecrawl-blood/releases/tag/v0.7.0"
+    },
+    {
+      "id": "crypt",
+      "name": "crypt",
+      "tag": "v0.3.10",
+      "released_at": "2027-01-01",
+      "url": "https://github.com/anomalyco/crypt/releases/tag/v0.3.10"
+    }
+  ]
+}

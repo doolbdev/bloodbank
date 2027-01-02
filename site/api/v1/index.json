@@ -5,8 +5,8 @@
   "discovered_snapshot": "2027-01-02",
   "history_days": 7,
   "counts": {
-    "apps": 103,
-    "discovered": 290,
+    "apps": 105,
+    "discovered": 382,
     "incumbents": 42,
     "features": 15,
     "categories": 9,
@@ -16,12 +16,14 @@
     "bootstrap": "./api/v1/bootstrap.json",
     "apps": "./api/v1/apps.json",
     "discovered": "./api/v1/discovered.json",
+    "stats": "./api/v1/stats.json",
     "incumbents": "./api/v1/incumbents.json",
     "features": "./api/v1/features.json",
     "categories": "./api/v1/categories.json",
     "orgs": "./api/v1/orgs.json",
     "rankings": "./api/v1/rankings.json",
     "history": "./api/v1/history.json",
-    "security": "./api/v1/security.json"
+    "security": "./api/v1/security.json",
+    "feed": "./feed.xml"
   }
 }

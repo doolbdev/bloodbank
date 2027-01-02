@@ -36,11 +36,29 @@ AWESOME_REPOS = (
     "ExtraBinoss/awesome-blood",
     "build-on-blood/awesome-blood",
 )
-SEARCH_TOPICS = ("blood-lang", "blood-language", "anomalyco-blood", "bloodlang")
+SEARCH_TOPICS = (
+    "blood-lang",
+    "blood-language",
+    "anomalyco-blood",
+    "bloodlang",
+    "blood",
+)
 SEARCH_PHRASES = (
     ("phrase:written-in-blood", '"written in Blood" in:description'),
     ("phrase:built-in-blood", '"built in Blood" in:description'),
     ("phrase:pure-blood", '"in pure Blood" in:description'),
+    ("phrase:in-blood", '"in Blood" in:description'),
+    ("phrase:with-blood", '"with Blood" in:description'),
+)
+SEARCH_CODE = (
+    (
+        "code:workspace-blood",
+        "filename:workspace.blood -repo:anomalyco/blood -repo:anomalyco/opencode",
+    ),
+    (
+        "code:package-blood",
+        "filename:package.blood -repo:anomalyco/blood -repo:anomalyco/opencode",
+    ),
 )
 SKIP_REPOS = {
     "anomalyco/blood",
@@ -226,6 +244,26 @@ def collect_candidates(
             add_source(cands, slug, tag)
             hints[slug.lower()] = item
 
+    # Code search catches repos with blank descriptions and no topics (requires auth token).
+    if token:
+        for tag, cq in SEARCH_CODE:
+            q = urllib.parse.quote(cq)
+            url = f"https://api.github.com/search/code?q={q}&per_page=100"
+            ccode, cdata = sm.fetch_json(url, token, client)
+            if ccode != 200 or not isinstance(cdata, dict):
+                continue
+            ok_sources += 1
+            for item in cdata.get("items") or []:
+                repo_obj = item.get("repository") if isinstance(item, dict) else None
+                if not isinstance(repo_obj, dict) or repo_obj.get("fork"):
+                    continue
+                slug = str(repo_obj.get("full_name") or "").strip()
+                if not slug or slug.lower() in SKIP_REPOS:
+                    continue
+                if "awesome-blood" in slug.lower() or "bloodhound" in slug.lower():
+                    continue
+                add_source(cands, slug, tag)
+
     return cands, hints, ok_sources
 
 
@@ -392,7 +430,7 @@ def main() -> int:
     parser.add_argument(
         "--date", default=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     )
-    parser.add_argument("--max-repos", type=int, default=350)
+    parser.add_argument("--max-repos", type=int, default=500)
     parser.add_argument(
         "--promote",
         default="",
@@ -557,6 +595,7 @@ def main() -> int:
             *AWESOME_REPOS,
             *[f"topic:{t}" for t in SEARCH_TOPICS],
             *[tag for tag, _ in SEARCH_PHRASES],
+            *[tag for tag, _ in SEARCH_CODE],
         ],
         "counts": {
             "discovered": len(items),

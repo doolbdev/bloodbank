@@ -122,6 +122,7 @@
     features: [],
     categories: [],
     orgs: [],
+    stats: null,
     rankings: null,
     history: null,
     discovered: [],
@@ -786,7 +787,45 @@
       return;
     }
     var rows = [];
-    if (state.activeChart === "categories") {
+    if (state.activeChart === "platforms") {
+      var plats = (state.stats && state.stats.platforms) || [];
+      if (!plats.length) {
+        var pm = {};
+        state.apps.forEach(function (a) {
+          (a.platforms || []).forEach(function (p) { pm[p] = (pm[p] || 0) + 1; });
+        });
+        plats = Object.keys(pm).map(function (k) { return { id: k, apps: pm[k] }; })
+          .sort(function (a, b) { return b.apps - a.apps || a.id.localeCompare(b.id); });
+      }
+      rows = plats.map(function (p) { return { label: p.id, val: p.apps, text: String(p.apps) }; });
+      var bp = state.stats && state.stats.blood_purity;
+      cap.textContent = (bp && typeof bp.median_pct === "number")
+        ? "Declared platforms (median Blood purity " + bp.median_pct.toFixed(1) + "% across " + bp.measured_apps + " measured repos)"
+        : "Declared platforms across curated apps";
+      tot.textContent = state.snapshot;
+    } else if (state.activeChart === "releases") {
+      var rels = (state.stats && state.stats.recent_releases) || [];
+      if (!rels.length) {
+        list.appendChild(el("p", { class: "bs-rail-note" }, "No GitHub releases tracked yet."));
+        cap.textContent = "Standalone GitHub releases";
+        tot.textContent = "";
+        return;
+      }
+      rels.slice(0, 10).forEach(function (rel) {
+        var row = el("div", { class: "bs-row-between" });
+        var left = el("div", { class: "bs-badges" });
+        var link = el("a", { href: rel.url, target: "_blank", rel: "noopener noreferrer" }, rel.name);
+        left.appendChild(link);
+        left.appendChild(el("span", { class: "bs-badge" }, rel.tag));
+        row.appendChild(left);
+        row.appendChild(el("span", { class: "bs-rail-note" }, rel.released_at));
+        list.appendChild(row);
+      });
+      var r14 = state.stats && state.stats.counts ? state.stats.counts.recent_releases_14d : 0;
+      cap.textContent = r14 + " curated releases in the last 14 days";
+      tot.textContent = "RSS ready";
+      return;
+    } else if (state.activeChart === "categories") {
       rows = state.categories.slice().sort(function (a, b) { return b.apps - a.apps; }).map(function (c) {
         return { label: c.id, val: c.apps, text: String(c.apps) };
       });
@@ -1723,6 +1762,7 @@
       state.features = doc.features || [];
       state.categories = doc.categories || [];
       state.orgs = doc.orgs || [];
+      state.stats = doc.stats || null;
       state.rankings = doc.rankings || null;
       state.history = doc.history || null;
       renderKpis();

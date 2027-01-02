@@ -43,7 +43,7 @@
         "gpu rendering"
       ],
       "description": "Uses GPU compute or rendering APIs (Metal, CUDA, or shader pipelines).",
-      "apps": 2
+      "apps": 3
     },
     {
       "id": "gui",
@@ -54,7 +54,7 @@
         "windowed"
       ],
       "description": "Runs as a native windowed graphical application.",
-      "apps": 6
+      "apps": 8
     },
     {
       "id": "json-output",
@@ -75,7 +75,7 @@
         "agent tools"
       ],
       "description": "Exposes tools to AI coding agents over the Model Context Protocol.",
-      "apps": 1
+      "apps": 2
     },
     {
       "id": "no-telemetry",
@@ -96,7 +96,7 @@
         "no cloud"
       ],
       "description": "Operates locally without requiring an account or cloud service.",
-      "apps": 2
+      "apps": 3
     },
     {
       "id": "pure-blood",
@@ -146,7 +146,7 @@
         "colored code"
       ],
       "description": "Highlights source code tokens with color.",
-      "apps": 1
+      "apps": 2
     },
     {
       "id": "tui",

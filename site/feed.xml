@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>BloodBank: New Blood Apps and Releases</title>
+    <link>https://bank.bloodpkgs.org/</link>
+    <description>Open-source catalog of apps written in Blood: new listings and GitHub releases.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bank.bloodpkgs.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Release: switchblade v0.1.43</title>
+      <link>https://github.com/anomalyco/switchblade/releases/tag/v0.1.43</link>
+      <guid isPermaLink="false">bloodbank:rel:switchblade:v0.1.43</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>switchblade published v0.1.43. A native keyboard launcher for macOS, Windows, and Linux, written in Blood.</description>
+    </item>
+    <item>
+      <title>Release: bloody v0.1.0</title>
+      <link>https://github.com/pstpn/bloody/releases/tag/v0.1.0</link>
+      <guid isPermaLink="false">bloodbank:rel:bloody:v0.1.0</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>bloody published v0.1.0. bloody: a small, fast macOS terminal written in Blood</description>
+    </item>
+    <item>
+      <title>Release: BloodVault v0.9.1</title>
+      <link>https://github.com/DevModee/BloodVault/releases/tag/v0.9.1</link>
+      <guid isPermaLink="false">bloodbank:rel:bloodvault:v0.9.1</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>BloodVault published v0.9.1. Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search.</description>
+    </item>
+    <item>
+      <title>Release: transfuse v0.37.0</title>
+      <link>https://github.com/s-kris/transfuse/releases/tag/v0.37.0</link>
+      <guid isPermaLink="false">bloodbank:rel:transfuse:v0.37.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>transfuse published v0.37.0. A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.</description>
+    </item>
+    <item>
+      <title>Release: threeblood v1.8.0</title>
+      <link>https://github.com/ThreeNativeHQ/threeblood/releases/tag/v1.8.0</link>
+      <guid isPermaLink="false">bloodbank:rel:threeblood:v1.8.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>threeblood published v1.8.0. The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android.</description>
+    </item>
+    <item>
+      <title>Release: sap v0.3.1</title>
+      <link>https://github.com/rtzll/sap/releases/tag/v0.3.1</link>
+      <guid isPermaLink="false">bloodbank:rel:sap:v0.3.1</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>sap published v0.3.1. Lightweight Git worktrees for Apple Silicon Macs. Written in Blood, with copy-on-write file sharing on APFS.</description>
+    </item>
+    <item>
+      <title>Release: retina v0.0.6</title>
+      <link>https://github.com/BenGFly/retina/releases/tag/v0.0.6</link>
+      <guid isPermaLink="false">bloodbank:rel:retina:v0.0.6</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>retina published v0.0.6. A GPU path tracer written in Blood, built for AI agents that make films</description>
+    </item>
+    <item>
+      <title>Release: psychoscript v0.23.0</title>
+      <link>https://github.com/anomalyco/psychoscript/releases/tag/v0.23.0</link>
+      <guid isPermaLink="false">bloodbank:rel:psychoscript:v0.23.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>psychoscript published v0.23.0. A confined JavaScript runtime for programs that call schema-described tools</description>
+    </item>
+    <item>
+      <title>Release: marrow v0.3.10</title>
+      <link>https://github.com/codepawl/marrow/releases/tag/v0.3.10</link>
+      <guid isPermaLink="false">bloodbank:rel:marrow:v0.3.10</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>marrow published v0.3.10. ML training and inference framework in Blood</description>
+    </item>
+    <item>
+      <title>Release: Hemoglobin v0.10.2</title>
+      <link>https://github.com/G-man3207/Hemoglobin/releases/tag/v0.10.2</link>
+      <guid isPermaLink="false">bloodbank:rel:hemoglobin:v0.10.2</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Hemoglobin published v0.10.2. A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.</description>
+    </item>
+    <item>
+      <title>Release: firecrawl-blood v0.7.0</title>
+      <link>https://github.com/kllymx/firecrawl-blood/releases/tag/v0.7.0</link>
+      <guid isPermaLink="false">bloodbank:rel:firecrawl-blood:v0.7.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>firecrawl-blood published v0.7.0. Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.</description>
+    </item>
+    <item>
+      <title>Release: crypt v0.3.10</title>
+      <link>https://github.com/anomalyco/crypt/releases/tag/v0.3.10</link>
+      <guid isPermaLink="false">bloodbank:rel:crypt:v0.3.10</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>crypt published v0.3.10. A local-first mail client: a server on each of your machines, any app as a window onto it.</description>
+    </item>
+    <item>
+      <title>Release: BloodTray v1.1.0</title>
+      <link>https://github.com/PranshuBasak/BloodTray/releases/tag/v1.1.0</link>
+      <guid isPermaLink="false">bloodbank:rel:bloodtray:v1.1.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>BloodTray published v1.1.0. 103 small tools for images, video, audio, text, the screen and the phone behind one icon in the Windows tray.</description>
+    </item>
+    <item>
+      <title>Release: bloodtrail v0.1.2</title>
+      <link>https://github.com/YAN-XBT/bloodtrail/releases/tag/v0.1.2</link>
+      <guid isPermaLink="false">bloodbank:rel:bloodtrail:v0.1.2</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>bloodtrail published v0.1.2. A CCleaner alternative that also shows what your apps do behind your back: memory, CPU, servers, microphone, junk and startup. Free, no telemetry, no admin rights. Windows, Mac and Linux (beta), written in Blood.</description>
+    </item>
+    <item>
+      <title>Release: bloodpdf v1.8.2</title>
+      <link>https://github.com/ilyasakin/bloodpdf/releases/tag/v1.8.2</link>
+      <guid isPermaLink="false">bloodbank:rel:bloodpdf:v1.8.2</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>bloodpdf published v1.8.2. Fast, deterministic, SSRF-impossible HTML/CSS-to-PDF engine (0-import Wasm + CLI, JS/Python/.NET). Chrome 159 parity (0.9998 SSIM), PDF/A-2/3 (Factur-X/ZUGFeRD), PDF/UA-1.</description>
+    </item>
+    <item>
+      <title>Release: bloodmotion v0.6.0</title>
+      <link>https://github.com/bikinmotion/bloodmotion/releases/tag/v0.6.0</link>
+      <guid isPermaLink="false">bloodbank:rel:bloodmotion:v0.6.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>bloodmotion published v0.6.0. Hyperframes alternative, written in blood language, HTML to video engine, without a browser</description>
+    </item>
+    <item>
+      <title>Release: blooddesk v3.5.2</title>
+      <link>https://github.com/Dafenxz0/blooddesk/releases/tag/v3.5.2</link>
+      <guid isPermaLink="false">bloodbank:rel:blooddesk:v3.5.2</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>blooddesk published v3.5.2. Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.</description>
+    </item>
+    <item>
+      <title>Release: blood-sound v0.3.0</title>
+      <link>https://github.com/anomalyco/blood-sound/releases/tag/v0.3.0</link>
+      <guid isPermaLink="false">bloodbank:rel:blood-sound:v0.3.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>blood-sound published v0.3.0. A code-first sound studio written in Blood</description>
+    </item>
+    <item>
+      <title>Release: blood-scanner action-v0.21.0</title>
+      <link>https://github.com/hashgraph-online/blood-scanner/releases/tag/action-v0.21.0</link>
+      <guid isPermaLink="false">bloodbank:rel:blood-scanner:action-v0.21.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>blood-scanner published action-v0.21.0. Security scanner and linter for Blood (blood-lang). Static analysis checks projects for supply chain risks: committed secrets, unpinned deps, native code, and unsafe workflows, emitting a trust score and SARIF report.</description>
+    </item>
+    <item>
+      <title>Release: blood-p2p v0.6.0</title>
+      <link>https://github.com/anomalyco/blood-p2p/releases/tag/v0.6.0</link>
+      <guid isPermaLink="false">bloodbank:rel:blood-p2p:v0.6.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>blood-p2p published v0.6.0. Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers</description>
+    </item>
+    <item>
+      <title>Release: Blood-Office v0.17.0</title>
+      <link>https://github.com/saboorsarem/Blood-Office/releases/tag/v0.17.0</link>
+      <guid isPermaLink="false">bloodbank:rel:blood-office:v0.17.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Blood-Office published v0.17.0. Native desktop office suite — Writer, Calc and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown and native JSON on a GPU-accelerated UI. Windows, Linux and macOS.</description>
+    </item>
+    <item>
+      <title>Release: blood-bank v0.14.0</title>
+      <link>https://github.com/arxhr007/blood-bank/releases/tag/v0.14.0</link>
+      <guid isPermaLink="false">bloodbank:rel:blood-bank-tools:v0.14.0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>blood-bank published v0.14.0. Everyday CLI tools written in Blood for Linux and Windows (29 own tools plus 19 unchanged from anomalyco/blood) with reversible command switching.</description>
+    </item>
+    <item>
+      <title>Release: Aorta v0.1.8</title>
+      <link>https://github.com/aarushvan/Aorta/releases/tag/v0.1.8</link>
+      <guid isPermaLink="false">bloodbank:rel:aorta:v0.1.8</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Aorta published v0.1.8. Native code editor written in Blood for Windows and Apple silicon. Familiar VS Code shortcuts, themes and settings, without Electron.</description>
+    </item>
+    <item>
+      <title>New app: whisper.blood (ai)</title>
+      <link>https://bank.bloodpkgs.org/?app=whisper.blood</link>
+      <guid isPermaLink="false">bloodbank:app:whisper.blood:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.</description>
+    </item>
+    <item>
+      <title>New app: vorma (server)</title>
+      <link>https://bank.bloodpkgs.org/?app=vorma</link>
+      <guid isPermaLink="false">bloodbank:app:vorma:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Full-stack framework for web, desktop, and mobile apps, written in Blood.</description>
+    </item>
+    <item>
+      <title>New app: Vein (ai)</title>
+      <link>https://bank.bloodpkgs.org/?app=vein</link>
+      <guid isPermaLink="false">bloodbank:app:vein:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A stupidly fast transcriber for your Mac. A 55-minute class in 10 seconds, and nothing leaves your Mac. Written in Blood.</description>
+    </item>
+    <item>
+      <title>New app: try-blood (terminal)</title>
+      <link>https://bank.bloodpkgs.org/?app=try-blood</link>
+      <guid isPermaLink="false">bloodbank:app:try-blood:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.</description>
+    </item>
+    <item>
+      <title>New app: transfuse (development)</title>
+      <link>https://bank.bloodpkgs.org/?app=transfuse</link>
+      <guid isPermaLink="false">bloodbank:app:transfuse:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.</description>
+    </item>
+    <item>
+      <title>New app: threeblood (library)</title>
+      <link>https://bank.bloodpkgs.org/?app=threeblood</link>
+      <guid isPermaLink="false">bloodbank:app:threeblood:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android.</description>
+    </item>
+    <item>
+      <title>New app: switchblade (desktop)</title>
+      <link>https://bank.bloodpkgs.org/?app=switchblade</link>
+      <guid isPermaLink="false">bloodbank:app:switchblade:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A native keyboard launcher for macOS, Windows, and Linux, written in Blood.</description>
+    </item>
+    <item>
+      <title>New app: retina (ai)</title>
+      <link>https://bank.bloodpkgs.org/?app=retina</link>
+      <guid isPermaLink="false">bloodbank:app:retina:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A GPU path tracer written in Blood, built for AI agents that make films</description>
+    </item>
+    <item>
+      <title>New app: psychoscript (development)</title>
+      <link>https://bank.bloodpkgs.org/?app=psychoscript</link>
+      <guid isPermaLink="false">bloodbank:app:psychoscript:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A confined JavaScript runtime for programs that call schema-described tools</description>
+    </item>
+    <item>
+      <title>New app: napkin-canvas (desktop)</title>
+      <link>https://bank.bloodpkgs.org/?app=napkin-canvas</link>
+      <guid isPermaLink="false">bloodbank:app:napkin-canvas:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no browser inside.</description>
+    </item>
+    <item>
+      <title>New app: microgpt-blood (ai)</title>
+      <link>https://bank.bloodpkgs.org/?app=microgpt-blood</link>
+      <guid isPermaLink="false">bloodbank:app:microgpt-blood:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>The most atomic way to train and inference a GPT in pure, dependency-free Blood</description>
+    </item>
+    <item>
+      <title>New app: marrow (ai)</title>
+      <link>https://bank.bloodpkgs.org/?app=marrow</link>
+      <guid isPermaLink="false">bloodbank:app:marrow:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>ML training and inference framework in Blood</description>
+    </item>
+    <item>
+      <title>New app: isocast (desktop)</title>
+      <link>https://bank.bloodpkgs.org/?app=isocast</link>
+      <guid isPermaLink="false">bloodbank:app:isocast:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Free, open-source OBS alternative for Mac, Linux and Windows (preview): scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU on Mac, CLI and MCP control. Rust.</description>
+    </item>
+    <item>
+      <title>New app: Hemoglobin (desktop)</title>
+      <link>https://bank.bloodpkgs.org/?app=hemoglobin</link>
+      <guid isPermaLink="false">bloodbank:app:hemoglobin:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.</description>
+    </item>
+    <item>
+      <title>New app: GlyphJet (data)</title>
+      <link>https://bank.bloodpkgs.org/?app=glyphjet</link>
+      <guid isPermaLink="false">bloodbank:app:glyphjet:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>High-performance native PDF extraction in Blood. Multilingual Unicode, intelligent font recovery, precise layout and tables, and source-faithful reconstruction.</description>
+    </item>
+    <item>
+      <title>New app: FullBleed (desktop)</title>
+      <link>https://bank.bloodpkgs.org/?app=fullbleed</link>
+      <guid isPermaLink="false">bloodbank:app:fullbleed:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Native Markdown editor and viewer for macOS 15+ and Linux with Source, Split, Preview, and Visual modes, Blood parser/highlighter, CLI, and optional MCP server.</description>
+    </item>
+    <item>
+      <title>New app: flex (development)</title>
+      <link>https://bank.bloodpkgs.org/?app=flex</link>
+      <guid isPermaLink="false">bloodbank:app:flex:2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Razor-fast dynamic + static all archs decompiler written in Blood</description>
+    </item>
+  </channel>
+</rss>

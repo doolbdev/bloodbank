@@ -8,6 +8,7 @@
   <title>BLOOD [BANK]: Blood Apps Catalog</title>
   <meta name="description" content="Open catalog of apps written in Blood, with static JSON APIs and llms.txt for agents.">
   <link rel="canonical" href="https://bank.bloodpkgs.org/">
+  <link rel="alternate" type="application/rss+xml" title="BloodBank: New Blood Apps and Releases" href="https://bank.bloodpkgs.org/feed.xml">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:title" content="BLOOD [BANK]: Blood Apps Catalog">
@@ -218,6 +219,8 @@
           <div class="bs-body">
             <div class="bs-tabs" role="tablist" data-tab-group="charts">
               <button type="button" class="bs-tab" role="tab" aria-selected="true" data-chart="categories">categories</button>
+              <button type="button" class="bs-tab" role="tab" aria-selected="false" data-chart="platforms">platforms</button>
+              <button type="button" class="bs-tab" role="tab" aria-selected="false" data-chart="releases">releases</button>
               <button type="button" class="bs-tab" role="tab" aria-selected="false" data-chart="features">features</button>
               <button type="button" class="bs-tab" role="tab" aria-selected="false" data-chart="stars">stars</button>
               <button type="button" class="bs-tab" role="tab" aria-selected="false" data-chart="history">star history</button>
@@ -228,7 +231,11 @@
               <div id="chart-list" class="bs-chart-list" aria-live="polite"></div>
               <div class="bs-row-between">
                 <span id="chart-caption" class="bs-rail-note">Loading...</span>
-                <span id="chart-total" class="bs-rail-note"></span>
+                <div class="bs-badges">
+                  <span id="chart-total" class="bs-rail-note"></span>
+                  <a class="bs-rail-note" href="./api/v1/stats.json">stats.json</a>
+                  <a class="bs-rail-note" href="./feed.xml">feed.xml</a>
+                </div>
               </div>
             </div>
           </div>
@@ -355,6 +362,7 @@
               <a class="bs-btn" href="./api/v1/index.json">index.json</a>
               <a class="bs-btn" href="./api/v1/apps.json">apps.json</a>
               <a class="bs-btn" href="./api/v1/discovered.json">discovered.json</a>
+              <a class="bs-btn" href="./api/v1/stats.json">stats.json</a>
               <a class="bs-btn" href="./api/v1/rankings.json">rankings.json</a>
               <a class="bs-btn" href="./api/v1/history.json">history.json</a>
               <a class="bs-btn" href="./api/v1/orgs.json">orgs.json</a>
@@ -362,6 +370,7 @@
               <a class="bs-btn" href="./api/v1/features.json">features.json</a>
               <a class="bs-btn" href="./api/v1/categories.json">categories.json</a>
               <a class="bs-btn" href="./api/v1/security.json">security.json</a>
+              <a class="bs-btn" href="./feed.xml">feed.xml</a>
               <a class="bs-btn" href="./badge/apps.json">badge/apps.json</a>
             </div>
             <div class="bs-data-controls">
@@ -369,6 +378,7 @@
                 <option value="./llms.txt">llms.txt</option>
                 <option value="./api/v1/index.json">api/v1/index.json</option>
                 <option value="./api/v1/discovered.json">api/v1/discovered.json</option>
+                <option value="./api/v1/stats.json">api/v1/stats.json</option>
                 <option value="./api/v1/rankings.json">api/v1/rankings.json</option>
                 <option value="./api/v1/history.json">api/v1/history.json</option>
                 <option value="./api/v1/orgs.json">api/v1/orgs.json</option>
@@ -376,6 +386,7 @@
                 <option value="./api/v1/security.json">api/v1/security.json</option>
                 <option value="./api/v1/features.json">api/v1/features.json</option>
                 <option value="./api/v1/incumbents.json">api/v1/incumbents.json</option>
+                <option value="./feed.xml">feed.xml</option>
                 <option value="./badge/apps.json">badge/apps.json</option>
               </select>
               <a id="data-raw-link" class="bs-btn" href="./llms.txt">Open raw</a>

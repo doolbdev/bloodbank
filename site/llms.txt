@@ -1,8 +1,8 @@
 # BloodBank
 
-> Open-source app catalog and CLI for software written in Blood (https://github.com/anomalyco/blood).
+> Open-source app catalog, auto-discovery radar, and native CLI for software written in Blood (https://github.com/anomalyco/blood).
 
-Blood is early pre-alpha (v0.0.24 snapshot; upstream v0.0.25 released). Upstream warns that Blood's crypto and TLS packages are unaudited and not for production.
+Blood is early pre-alpha (v0.0.24 toolchain pin). Upstream warns that Blood's crypto and TLS packages are unaudited and not for production.
 
 ## Core Principles
 
@@ -10,30 +10,33 @@ Blood is early pre-alpha (v0.0.24 snapshot; upstream v0.0.25 released). Upstream
 - Unknown feature claims are always reported as unknown, never as missing (`no`).
 - No accounts, cookies, tracking, or synthetic metrics.
 
-## Static JSON API (no auth, schema 1)
+## Static JSON API & Feed (no auth, schema 1)
 
+- `/api/v1/bootstrap.json` - Minified single-fetch preload bundle for the web UI.
 - `/api/v1/index.json` - Catalog counts and endpoint map.
-- `/api/v1/apps.json` - All verified Blood apps, replacements, features, and provenance.
+- `/api/v1/apps.json` - All curated Blood apps, replacements, features, and provenance.
+- `/api/v1/discovered.json` - Auto-discovered unreviewed Blood repositories refreshed every 12h (zero install authority until curated).
+- `/api/v1/stats.json` - Open State of Blood summary (curated + radar counts, platforms, licenses, Blood % median, recent releases).
 - `/api/v1/incumbents.json` - Known tools mapped to Blood alternatives (`direct`, `partial`, `similar`).
 - `/api/v1/features.json` - Capability taxonomy and verified claim counts.
 - `/api/v1/categories.json` - Category counts.
-- `/api/v1/orgs.json` - Verified organizations registry (e.g. `Anomaly`) and verification methods.
-- `/api/v1/rankings.json` - Rankings (`top_all_time`, `top_year`, `new_this_week`, `new_this_month`, `rising_week`, `rising_month`, `top_by_category`) built from live GitHub snapshots; monorepo sub-apps are never ranked by monorepo stars.
+- `/api/v1/orgs.json` - Verified organizations registry (e.g. `Anomaly`, `doolbdev`) and proof methods.
+- `/api/v1/rankings.json` - Rankings (`top_all_time`, `top_year`, `new_this_week`, `new_this_month`, `rising_week`, `rising_month`, `top_by_category`).
 - `/api/v1/history.json` - Daily star-history time series per standalone repo (append-only snapshots, never synthesized).
 - `/api/v1/security.json` - Governance ledger and pre-alpha crypto notice.
+- `/feed.xml` - RSS 2.0 feed of new curated apps and GitHub releases.
 - `/badge/apps.json` - Shields.io endpoint badge data.
-- `/badge.svg` - Compact static SVG badge.
-- `/badge/store-dark.svg`, `/badge/store-light.svg` - Product Hunt-style store badges with live app counts.
-- `/badge/apps/<id>.svg`, `/badge/apps/<id>-light.svg` - Product Hunt-style per-app badges with dynamic category rank, live stars, or verified org seal.
+- `/badge.svg`, `/badge/store-dark.svg`, `/badge/store-light.svg` - Store badges with live app counts.
+- `/badge/{apps,pill,purity,stars,specimen,pulse,vial,ticket}/<id>{,-light}.svg` - Claim-free dark/light README embeds updated every 12h.
 
-## Local CLI (pre-release, source build)
+## Local CLI (v0.2.1-alpha)
 
-- `bloodbank list [--official] [--gui]` (`--official` currently filters verified-org entries such as `Anomaly`)
+- `bloodbank list [--official] [--gui]`
 - `bloodbank search <query...> [--need <feature>] [--category <cat>] [--include-unknown]`
 - `bloodbank info <app-id>`
 - `bloodbank compare <app-a> <app-b>`
 - `bloodbank transfuse` (local PATH scan skipping WSL `/mnt/*` unless `BLOODBANK_SCAN_MNT=1`; zero telemetry)
-- `bloodbank install <id>` (fail-closed until system curl HTTPS + sha256sum verification is wired)
+- `bloodbank install <id>` / `replace` / `restore` / `uninstall` (delegates HTTPS fetches and SHA-256 verification to system `curl` and `sha256sum`/`shasum`)
 
 ## Contributing & Sustainability
 
