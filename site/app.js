@@ -135,6 +135,7 @@
     history: null,
     discovered: [],
     discoveredSnapshot: "",
+    discoveredMinPct: null,
     snapshot: "",
     query: "",
     sort: "relevance",
@@ -1620,7 +1621,8 @@
     list.textContent = "";
     var all = state.discovered || [];
     if (note && state.discoveredSnapshot) {
-      note.textContent = "Snapshot " + state.discoveredSnapshot + " · " + all.length + " unlisted repos. Unreviewed until promoted.";
+      var pctNote = typeof state.discoveredMinPct === "number" ? " (>= " + state.discoveredMinPct + "% Blood)" : "";
+      note.textContent = "Snapshot " + state.discoveredSnapshot + " · " + all.length + " unlisted repos" + pctNote + ". Unreviewed until promoted.";
     }
     var q = state.radarQuery.trim().toLowerCase();
     var rows = all.filter(function (item) {
@@ -1847,6 +1849,7 @@
       .then(function (r) { return r.json(); })
       .then(function (doc) {
         state.discoveredSnapshot = (doc && doc.snapshot) || "";
+        state.discoveredMinPct = (doc && typeof doc.min_blood_pct === "number") ? doc.min_blood_pct : null;
         state.discovered = (doc && doc.items) || [];
         renderRadar();
       })

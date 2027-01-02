@@ -800,15 +800,22 @@ def enrich_rankings(
     }
 
 
-def load_discovered() -> tuple[str, list[dict], list[str]]:
+def load_discovered() -> tuple[str, list[dict], dict, list[str]]:
     if not DISCOVERED_PATH.exists():
-        return "", [], []
+        return "", [], {}, []
     data = json.loads(DISCOVERED_PATH.read_text(encoding="utf-8"))
     if data.get("schema") != 1 or not isinstance(data.get("items"), list):
-        return "", [], ["discovered.json: expected schema=1 and items list"]
+        return "", [], {}, ["discovered.json: expected schema=1 and items list"]
     snapshot = str(data.get("snapshot") or "").strip()
     items = [item for item in data["items"] if isinstance(item, dict)]
-    return snapshot, items, []
+    meta = {
+        "min_blood_pct": data.get("min_blood_pct"),
+        "min_blood_files": data.get("min_blood_files"),
+        "skipped_below_threshold": (data.get("counts") or {}).get(
+            "skipped_below_threshold"
+        ),
+    }
+    return snapshot, items, meta, []
 
 
 def build_stats_payload(
@@ -994,8 +1001,10 @@ def build_outputs(
     history: list[tuple[dt.date, dict[str, int]]],
     discovered_snapshot: str = "",
     discovered: list[dict] | None = None,
+    discovered_meta: dict | None = None,
 ) -> dict[Path, str]:
     discovered = discovered or []
+    discovered_meta = discovered_meta or {}
     dates = [a["verified_at"] for a in apps if a["verified_at"]]
     if metrics_snapshot:
         dates.append(metrics_snapshot)
@@ -1127,6 +1136,8 @@ def build_outputs(
                 "schema": 1,
                 "snapshot": discovered_snapshot or snapshot,
                 "review_status": "unreviewed",
+                "min_blood_pct": discovered_meta.get("min_blood_pct"),
+                "min_blood_files": discovered_meta.get("min_blood_files"),
                 "note": "Auto-discovered Blood repositories awaiting manual promotion into registry/apps/*.toml. No install authority or verified seal.",
                 "counts": {
                     "discovered": len(discovered),
@@ -1135,6 +1146,9 @@ def build_outputs(
                     ),
                     "community_unlisted": sum(
                         1 for d in discovered if not d.get("official")
+                    ),
+                    "skipped_below_threshold": discovered_meta.get(
+                        "skipped_below_threshold"
                     ),
                 },
                 "items": discovered,
@@ -1265,7 +1279,7 @@ def main() -> int:
     orgs, orgs_by_id, org_err = validate_orgs()
     metrics_snapshot, metrics_repos = load_metrics()
     history = load_history()
-    discovered_snapshot, discovered, disc_err = load_discovered()
+    discovered_snapshot, discovered, discovered_meta, disc_err = load_discovered()
 
     incumbents, inc_err = validate_incumbents(
         load_toml(REGISTRY_DIR / "incumbents.toml")
@@ -1310,6 +1324,7 @@ def main() -> int:
         history,
         discovered_snapshot,
         discovered,
+        discovered_meta,
     )
     if args.write:
         for path, content in outputs.items():

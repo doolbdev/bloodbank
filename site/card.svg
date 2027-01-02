@@ -10,6 +10,6 @@
   <rect x="614" y="182" width="388" height="130" rx="8" fill="#DC1F3A"/>
   <text x="808" y="286" text-anchor="middle" fill="#0A0A0A" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="112" font-weight="700" letter-spacing="8">BANK</text>
   <text x="96" y="410" fill="#F2F2F2" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="36">Open app catalog and CLI for Blood.</text>
-  <text x="96" y="468" fill="#A8A195" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="25">105 curated apps · 382 in radar · 42 replaced tools · static JSON API</text>
+  <text x="96" y="468" fill="#A8A195" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="25">105 curated apps · 332 in radar · 42 replaced tools · static JSON API</text>
   <text x="96" y="540" fill="#D1BC8C" font-family="ui-monospace, DejaVu Sans Mono, Menlo, monospace" font-size="22">bank.bloodpkgs.org · zero tracking · strict CSP · MIT</text>
 </svg>

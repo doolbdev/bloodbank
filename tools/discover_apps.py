@@ -36,6 +36,8 @@ AWESOME_REPOS = (
     "ExtraBinoss/awesome-blood",
     "build-on-blood/awesome-blood",
 )
+DEFAULT_MIN_BLOOD_PCT = 25.0
+MIN_BLOOD_FILES = 2
 SEARCH_TOPICS = (
     "blood-lang",
     "blood-language",
@@ -43,6 +45,7 @@ SEARCH_TOPICS = (
     "bloodlang",
     "blood",
 )
+RECENT_SEARCH_TOPICS = ("blood-lang", "blood")
 SEARCH_PHRASES = (
     ("phrase:written-in-blood", '"written in Blood" in:description'),
     ("phrase:built-in-blood", '"built in Blood" in:description'),
@@ -208,6 +211,25 @@ def collect_candidates(
             add_source(cands, slug, f"topic:{topic}")
             hints[slug.lower()] = item
 
+    # Also poll recently updated repos so brand-new low-star Blood apps are not crowded out by sort=stars.
+    for topic in RECENT_SEARCH_TOPICS:
+        q = urllib.parse.quote(f"topic:{topic} archived:false fork:false")
+        url = f"https://api.github.com/search/repositories?q={q}&sort=updated&order=desc&per_page=100"
+        scode, sdata = sm.fetch_json(url, token, client)
+        if scode != 200 or not isinstance(sdata, dict):
+            continue
+        ok_sources += 1
+        for item in sdata.get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            slug = str(item.get("full_name") or "").strip()
+            if not slug or slug.lower() in SKIP_REPOS:
+                continue
+            if "awesome-blood" in slug.lower() or "bloodhound" in slug.lower():
+                continue
+            add_source(cands, slug, f"recent:{topic}")
+            hints[slug.lower()] = item
+
     # Scan official Anomaly org repos directly so new topicless official apps are never missed.
     ocode, odata = sm.fetch_json(
         "https://api.github.com/orgs/anomalyco/repos?per_page=100&sort=pushed",
@@ -287,13 +309,21 @@ def tree_flags(tree_items: list[dict], prefix: str = "") -> tuple[bool, bool]:
 
 
 def is_valid_blood_project(
-    stats: dict, has_pkg: bool, has_ws: bool, is_official_subpath: bool
+    stats: dict,
+    has_pkg: bool,
+    has_ws: bool,
+    is_official_subpath: bool,
+    min_blood_pct: float = DEFAULT_MIN_BLOOD_PCT,
 ) -> bool:
     if is_official_subpath:
-        return stats["blood_files"] >= 1
+        return int(stats.get("blood_files") or 0) >= 1
+    files = int(stats.get("blood_files") or 0)
+    pct = float(stats.get("blood_pct") or 0.0)
+    # Require a minimum Blood byte share even when package.blood/workspace.blood exists
+    # so large polyglot repos with a small Blood experiment stay out of the radar.
     if has_pkg or has_ws:
-        return stats["blood_files"] >= 1
-    return stats["blood_files"] >= 2 and float(stats["blood_pct"] or 0.0) >= 15.0
+        return files >= MIN_BLOOD_FILES and pct >= min_blood_pct
+    return files >= MIN_BLOOD_FILES and pct >= min_blood_pct
 
 
 def build_record(
@@ -432,6 +462,12 @@ def main() -> int:
     )
     parser.add_argument("--max-repos", type=int, default=500)
     parser.add_argument(
+        "--min-blood-pct",
+        type=float,
+        default=DEFAULT_MIN_BLOOD_PCT,
+        help="Minimum Blood source-byte percentage required for automatic radar listing.",
+    )
+    parser.add_argument(
         "--promote",
         default="",
         help="Scaffold registry/apps/<id>.toml from discovered.json.",
@@ -448,6 +484,9 @@ def main() -> int:
 
     if not re.match(r"^\d{4}-\d{2}-\d{2}$", args.date):
         print(f"ERROR: invalid --date {args.date!r}", file=sys.stderr)
+        return 1
+    if not (0.0 <= args.min_blood_pct <= 100.0):
+        print(f"ERROR: invalid --min-blood-pct {args.min_blood_pct!r}", file=sys.stderr)
         return 1
     if args.promote:
         return promote_entry(args)
@@ -542,22 +581,40 @@ def main() -> int:
         meta = meta_cache.get(lslug)
         if meta is None:
             errors += 1
-            if key in existing:
-                items.append(existing[key])
+            prev = existing.get(key)
+            if prev and is_valid_blood_project(
+                prev.get("blood_stats") or {},
+                bool(prev.get("has_package_blood")),
+                bool(prev.get("has_workspace_blood")),
+                bool(sub and lslug == "anomalyco/blood"),
+                args.min_blood_pct,
+            ):
+                items.append(prev)
             continue
         if meta.get("archived") or meta.get("fork") or meta.get("disabled"):
             continue
         tree_pair = tree_cache.get(lslug)
         if tree_pair is None:
             errors += 1
-            if key in existing:
-                items.append(existing[key])
+            prev = existing.get(key)
+            if prev and is_valid_blood_project(
+                prev.get("blood_stats") or {},
+                bool(prev.get("has_package_blood")),
+                bool(prev.get("has_workspace_blood")),
+                bool(sub and lslug == "anomalyco/blood"),
+                args.min_blood_pct,
+            ):
+                items.append(prev)
             continue
         tree_items, truncated = tree_pair
         stats = sm.compute_blood_stats(tree_items, sub)
         has_pkg, has_ws = tree_flags(tree_items, sub)
         if not is_valid_blood_project(
-            stats, has_pkg, has_ws, bool(sub and lslug == "anomalyco/blood")
+            stats,
+            has_pkg,
+            has_ws,
+            bool(sub and lslug == "anomalyco/blood"),
+            args.min_blood_pct,
         ):
             skipped_noise += 1
             continue
@@ -589,11 +646,14 @@ def main() -> int:
         "schema": 1,
         "snapshot": args.date,
         "review_status": "unreviewed",
+        "min_blood_pct": args.min_blood_pct,
+        "min_blood_files": MIN_BLOOD_FILES,
         "sources": [
             "anomalyco/blood/apps",
             "org:anomalyco",
             *AWESOME_REPOS,
             *[f"topic:{t}" for t in SEARCH_TOPICS],
+            *[f"recent:{t}" for t in RECENT_SEARCH_TOPICS],
             *[tag for tag, _ in SEARCH_PHRASES],
             *[tag for tag, _ in SEARCH_CODE],
         ],
@@ -601,6 +661,7 @@ def main() -> int:
             "discovered": len(items),
             "official_unlisted": sum(1 for r in items if r["official"]),
             "community_unlisted": sum(1 for r in items if not r["official"]),
+            "skipped_below_threshold": skipped_noise,
         },
         "items": items,
     }
