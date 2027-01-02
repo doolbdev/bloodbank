@@ -1,60 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 418" width="780" height="418" role="img" aria-label="BloodBank catalog breakdown: 50 apps across 9 categories">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 403" width="780" height="403" role="img" aria-label="CATALOG SNAPSHOT (2027-01-02)">
   <defs>
     <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#0A0A0A" stroke-opacity="0.34" stroke-width="1.5"/></pattern>
     <pattern id="void" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#131211"/><line x1="0" y1="0" x2="0" y2="8" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.2"/></pattern>
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A9162B"/><stop offset="72%" stop-color="#DC1F3A"/><stop offset="100%" stop-color="#F2435B"/></linearGradient>
   </defs>
-  <rect width="780" height="418" rx="6" fill="#0A0A0A" stroke="#343230" stroke-width="1.5"/>
-  <text x="32" y="38" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700">CATALOG SNAPSHOT (2026-12-28)</text>
-  <text x="32" y="62" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5">50 verified apps · 23 Anomaly · 6 native GUI · 42 replaced tools · 15 features</text>
+  <rect width="780" height="403" rx="6" fill="#0A0A0A" stroke="#343230" stroke-width="1.5"/>
+  <text x="32" y="38" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700">CATALOG SNAPSHOT (2027-01-02)</text>
+  <text x="32" y="62" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5">111 curated · 43 verified org · 329 radar · 42 replaced tools</text>
   <line x1="32" y1="76" x2="748" y2="76" stroke="#343230" stroke-width="1"/>
-  <text x="32" y="107" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">terminal</text>
-  <rect x="168" y="95" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="95" width="520" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="95" width="520" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="107" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">16 (32%)</text>
-  <text x="32" y="135" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">development</text>
-  <rect x="168" y="123" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="123" width="292" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="123" width="292" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="135" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">9 (18%)</text>
-  <text x="32" y="163" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">data</text>
-  <rect x="168" y="151" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="151" width="195" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="151" width="195" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="163" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">6 (12%)</text>
-  <text x="32" y="191" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">system</text>
-  <rect x="168" y="179" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="179" width="195" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="179" width="195" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="191" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">6 (12%)</text>
-  <text x="32" y="219" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">desktop</text>
-  <rect x="168" y="207" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="207" width="162" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="207" width="162" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="219" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">5 (10%)</text>
-  <text x="32" y="247" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">ai</text>
-  <rect x="168" y="235" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="235" width="65" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="235" width="65" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="247" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">2 (4%)</text>
-  <text x="32" y="275" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">learning</text>
-  <rect x="168" y="263" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="263" width="65" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="263" width="65" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="275" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">2 (4%)</text>
+  <text x="32" y="107" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">desktop</text>
+  <rect x="176" y="95" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="95" width="488" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="95" width="488" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="107" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">24 (22%)</text>
+  <text x="32" y="135" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">terminal</text>
+  <rect x="176" y="123" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="123" width="447" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="123" width="447" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="135" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">22 (20%)</text>
+  <text x="32" y="163" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">development</text>
+  <rect x="176" y="151" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="151" width="427" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="151" width="427" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="163" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">21 (19%)</text>
+  <text x="32" y="191" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">ai</text>
+  <rect x="176" y="179" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="179" width="244" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="179" width="244" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="191" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">12 (11%)</text>
+  <text x="32" y="219" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">data</text>
+  <rect x="176" y="207" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="207" width="203" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="207" width="203" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="219" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">10 (9%)</text>
+  <text x="32" y="247" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">system</text>
+  <rect x="176" y="235" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="235" width="183" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="235" width="183" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="247" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">9 (8%)</text>
+  <text x="32" y="275" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">server</text>
+  <rect x="176" y="263" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="263" width="142" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="263" width="142" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="275" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">7 (6%)</text>
   <text x="32" y="303" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">library</text>
-  <rect x="168" y="291" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="291" width="65" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="291" width="65" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="303" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">2 (4%)</text>
-  <text x="32" y="331" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">server</text>
-  <rect x="168" y="319" width="520" height="15" rx="2" fill="url(#void)"/>
-  <rect x="168" y="319" width="65" height="15" rx="2" fill="url(#bar)"/>
-  <rect x="168" y="319" width="65" height="15" rx="2" fill="url(#hatch)"/>
-  <text x="702" y="331" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" text-anchor="start">2 (4%)</text>
-  <text x="32" y="374" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5">REPLACEMENT RELATIONS (51): direct 22 (#F2F2F2) · partial 28 (#D1BC8C) · similar 1 (#6F6C68)</text>
-  <rect x="32" y="382" width="283" height="10" rx="1" fill="#F2F2F2"/>
-  <rect x="315" y="382" width="360" height="10" rx="1" fill="#D1BC8C"/>
-  <rect x="675" y="382" width="13" height="10" rx="1" fill="#6F6C68"/>
+  <rect x="176" y="291" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="291" width="81" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="291" width="81" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="303" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">4 (4%)</text>
+  <text x="32" y="331" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">learning</text>
+  <rect x="176" y="319" width="488" height="15" rx="2" fill="url(#void)"/>
+  <rect x="176" y="319" width="41" height="15" rx="2" fill="url(#bar)"/>
+  <rect x="176" y="319" width="41" height="15" rx="2" fill="url(#hatch)"/>
+  <text x="678" y="331" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">2 (2%)</text>
+  <text x="32" y="371" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5">REPLACEMENT RELATIONS (51): direct 22 · partial 28 · similar 1</text>
+  <rect x="32" y="379" width="309" height="10" rx="1" fill="#F2F2F2"/>
+  <rect x="341" y="379" width="393" height="10" rx="1" fill="#D1BC8C"/>
+  <rect x="734" y="379" width="14" height="10" rx="1" fill="#6F6C68"/>
 </svg>

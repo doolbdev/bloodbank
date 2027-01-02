@@ -1,0 +1,14 @@
+id = "blood-phone"
+name = "blood-phone"
+repository = "https://github.com/lusor-ai/blood-phone"
+category = "ai"
+kind = "tool"
+description = "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, zero deps) for controlling Android and iOS devices."
+license = "MIT"
+stars = 554
+official = false
+gui = false
+platforms = ["android", "ios"]
+features = ["mcp", "pure-blood", "single-binary"]
+verified_source = "auto-discovered-2027-01-02"
+verified_at = "2027-01-02"

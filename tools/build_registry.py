@@ -991,6 +991,174 @@ def build_rss_feed(apps: list[dict], snapshot: str) -> str:
     )
 
 
+def _chart_defs() -> str:
+    return (
+        "  <defs>\n"
+        '    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+        '<line x1="0" y1="0" x2="0" y2="6" stroke="#0A0A0A" stroke-opacity="0.34" stroke-width="1.5"/></pattern>\n'
+        '    <pattern id="void" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">'
+        '<rect width="8" height="8" fill="#131211"/>'
+        '<line x1="0" y1="0" x2="0" y2="8" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.2"/></pattern>\n'
+        '    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">'
+        '<stop offset="0%" stop-color="#A9162B"/><stop offset="72%" stop-color="#DC1F3A"/>'
+        '<stop offset="100%" stop-color="#F2435B"/></linearGradient>\n'
+        "  </defs>\n"
+    )
+
+
+def render_bar_chart_svg(
+    title: str,
+    subtitle: str,
+    rows: list[tuple[str, int, str]],
+    footer_label: str = "",
+    footer_segments: list[tuple[int, str]] | None = None,
+) -> str:
+    max_val = max((v for _, v, _ in rows), default=1) or 1
+    top_y = 95
+    row_h = 28
+    bar_x = 176
+    bar_w = 488
+    body_h = top_y + len(rows) * row_h + (56 if footer_label else 26)
+    lines = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 {body_h}" width="780" height="{body_h}" role="img" aria-label="{xml_escape(title)}">',
+        _chart_defs().rstrip("\n"),
+        f'  <rect width="780" height="{body_h}" rx="6" fill="#0A0A0A" stroke="#343230" stroke-width="1.5"/>',
+        f'  <text x="32" y="38" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" font-weight="700">{xml_escape(title)}</text>',
+        f'  <text x="32" y="62" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5">{xml_escape(subtitle)}</text>',
+        '  <line x1="32" y1="76" x2="748" y2="76" stroke="#343230" stroke-width="1"/>',
+    ]
+    for i, (label, val, right_text) in enumerate(rows):
+        y = top_y + i * row_h
+        w = max(4, round((val / max_val) * bar_w)) if val > 0 else 0
+        lines.append(
+            f'  <text x="32" y="{y + 12}" fill="#F2F2F2" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13">{xml_escape(truncate_text(label, 17))}</text>'
+        )
+        lines.append(
+            f'  <rect x="{bar_x}" y="{y}" width="{bar_w}" height="15" rx="2" fill="url(#void)"/>'
+        )
+        if w > 0:
+            lines.append(
+                f'  <rect x="{bar_x}" y="{y}" width="{w}" height="15" rx="2" fill="url(#bar)"/>'
+            )
+            lines.append(
+                f'  <rect x="{bar_x}" y="{y}" width="{w}" height="15" rx="2" fill="url(#hatch)"/>'
+            )
+        lines.append(
+            f'  <text x="{bar_x + bar_w + 14}" y="{y + 12}" fill="#D1BC8C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" text-anchor="start">{xml_escape(right_text)}</text>'
+        )
+    if footer_label:
+        fy = top_y + len(rows) * row_h + 24
+        lines.append(
+            f'  <text x="32" y="{fy}" fill="#A8A195" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5">{xml_escape(footer_label)}</text>'
+        )
+        if footer_segments:
+            seg_total = sum(v for v, _ in footer_segments) or 1
+            sx = 32
+            sw_full = 716
+            for v, col in footer_segments:
+                sw = round((v / seg_total) * sw_full)
+                if sw > 0:
+                    lines.append(
+                        f'  <rect x="{sx}" y="{fy + 8}" width="{sw}" height="10" rx="1" fill="{col}"/>'
+                    )
+                    sx += sw
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_overview_charts(
+    apps: list[dict],
+    stats_payload: dict,
+    snapshot: str,
+) -> dict[Path, str]:
+    c = stats_payload["counts"]
+    total = c["curated_apps"] or 1
+    cats = stats_payload["categories"]
+    cat_rows = [
+        (row["id"], row["apps"], f"{row['apps']} ({round(row['apps'] * 100 / total)}%)")
+        for row in cats
+    ]
+    rel_counts = {"direct": 0, "partial": 0, "similar": 0}
+    for app in apps:
+        for rep in app.get("replaces") or []:
+            k = rep.get("relation")
+            if k in rel_counts:
+                rel_counts[k] += 1
+    rel_total = sum(rel_counts.values())
+    cat_svg = render_bar_chart_svg(
+        f"CATALOG SNAPSHOT ({snapshot})",
+        f"{c['curated_apps']} curated · {c['verified_org_apps']} verified org · {c['discovered_unlisted']} radar · {c['replaced_incumbents']} replaced tools",
+        cat_rows,
+        f"REPLACEMENT RELATIONS ({rel_total}): direct {rel_counts['direct']} · partial {rel_counts['partial']} · similar {rel_counts['similar']}",
+        [
+            (rel_counts["direct"], "#F2F2F2"),
+            (rel_counts["partial"], "#D1BC8C"),
+            (rel_counts["similar"], "#6F6C68"),
+        ],
+    )
+
+    top_stars = sorted(
+        [a for a in apps if not a["is_monorepo_subpath"] and a["stars"] > 0],
+        key=lambda a: (-a["stars"], a["id"]),
+    )[:8]
+    star_rows = [(a["name"], a["stars"], f"{a['stars']:,}") for a in top_stars]
+    stars_svg = render_bar_chart_svg(
+        f"TOP STANDALONE REPOS BY STARS ({snapshot})",
+        f"{c['curated_standalone_stars']:,} combined standalone stars · monorepo sub-apps excluded",
+        star_rows,
+        f"RELEASES: {c['recent_releases_14d']} curated releases in the last 14 days · {c['history_days']} daily snapshots",
+    )
+
+    buckets = [
+        ("90-100% Blood", 0),
+        ("70-89% Blood", 0),
+        ("50-69% Blood", 0),
+        ("25-49% Blood", 0),
+        ("<25% Blood", 0),
+    ]
+    b_map = [0, 0, 0, 0, 0]
+    for app in apps:
+        pct = app.get("blood_pct")
+        if not isinstance(pct, (int, float)):
+            continue
+        if pct >= 90:
+            b_map[0] += 1
+        elif pct >= 70:
+            b_map[1] += 1
+        elif pct >= 50:
+            b_map[2] += 1
+        elif pct >= 25:
+            b_map[3] += 1
+        else:
+            b_map[4] += 1
+    bp = stats_payload["blood_purity"]
+    measured = bp["measured_apps"] or 1
+    purity_rows = [
+        (buckets[i][0], b_map[i], f"{b_map[i]} ({round(b_map[i] * 100 / measured)}%)")
+        for i in range(5)
+    ]
+    med_txt = f"{bp['median_pct']:.1f}%" if bp["median_pct"] is not None else "unknown"
+    avg_txt = f"{bp['avg_pct']:.1f}%" if bp["avg_pct"] is not None else "unknown"
+    purity_svg = render_bar_chart_svg(
+        f"BLOOD SOURCE PURITY ({snapshot})",
+        f"{bp['measured_apps']} measured apps · median {med_txt} · average {avg_txt} · radar floor >= 25%",
+        purity_rows,
+        "Measured from GitHub tree source bytes (excludes vendor, lockfiles, and binary assets).",
+        [
+            (b_map[0], "#DC1F3A"),
+            (b_map[1], "#F2435B"),
+            (b_map[2], "#D1BC8C"),
+            (b_map[3], "#A8A195"),
+            (b_map[4], "#343230"),
+        ],
+    )
+    return {
+        SITE_DIR / "catalog-chart.svg": cat_svg,
+        SITE_DIR / "stars-chart.svg": stars_svg,
+        SITE_DIR / "purity-chart.svg": purity_svg,
+    }
+
+
 def build_outputs(
     apps: list[dict],
     incumbents: list[dict],
@@ -1197,6 +1365,7 @@ def build_outputs(
         BADGE_DIR / "store-light.svg": render_store_badge(len(apps), "light"),
         SITE_DIR / "badge.svg": badge_svg,
     }
+    outputs.update(build_overview_charts(apps, stats_payload, snapshot))
 
     for app in apps:
         outputs[BADGE_APPS_DIR / f"{app['id']}.svg"] = render_app_badge(app, "dark")

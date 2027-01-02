@@ -1,0 +1,14 @@
+id = "bloodstream"
+name = "Bloodstream"
+repository = "https://github.com/erik-kroon/bloodstream"
+category = "desktop"
+kind = "application"
+description = "Native macOS media player written in Blood to find and stream films or shows without an embedded browser or account."
+license = "MIT"
+stars = 78
+official = false
+gui = true
+platforms = ["macos"]
+features = ["gui"]
+verified_source = "auto-discovered-2027-01-02"
+verified_at = "2027-01-02"

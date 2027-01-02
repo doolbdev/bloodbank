@@ -1,0 +1,13 @@
+id = "smear"
+name = "smear"
+repository = "https://github.com/alecharmon/smear"
+category = "terminal"
+kind = "application"
+description = "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux."
+license = "MIT"
+stars = 504
+official = false
+gui = false
+platforms = ["macos", "linux"]
+verified_source = "auto-discovered-2027-01-02"
+verified_at = "2027-01-02"

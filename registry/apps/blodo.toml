@@ -1,0 +1,14 @@
+id = "blodo"
+name = "blodo"
+repository = "https://github.com/sogik/blodo"
+category = "desktop"
+kind = "application"
+description = "Fast native Linux file explorer written in Blood."
+license = "MIT"
+stars = 45
+official = false
+gui = true
+platforms = ["linux"]
+features = ["gui"]
+verified_source = "auto-discovered-2027-01-02"
+verified_at = "2027-01-02"

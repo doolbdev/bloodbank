@@ -43,7 +43,7 @@
         "gpu rendering"
       ],
       "description": "Uses GPU compute or rendering APIs (Metal, CUDA, or shader pipelines).",
-      "apps": 3
+      "apps": 4
     },
     {
       "id": "gui",
@@ -54,7 +54,7 @@
         "windowed"
       ],
       "description": "Runs as a native windowed graphical application.",
-      "apps": 8
+      "apps": 11
     },
     {
       "id": "json-output",
@@ -75,7 +75,7 @@
         "agent tools"
       ],
       "description": "Exposes tools to AI coding agents over the Model Context Protocol.",
-      "apps": 2
+      "apps": 3
     },
     {
       "id": "no-telemetry",
@@ -96,7 +96,7 @@
         "no cloud"
       ],
       "description": "Operates locally without requiring an account or cloud service.",
-      "apps": 3
+      "apps": 4
     },
     {
       "id": "pure-blood",
@@ -106,7 +106,7 @@
         "zero c"
       ],
       "description": "Explicitly states it is implemented purely in Blood.",
-      "apps": 21
+      "apps": 22
     },
     {
       "id": "simd",
@@ -126,7 +126,7 @@
         "portable binary"
       ],
       "description": "Ships or compiles as a standalone native executable.",
-      "apps": 0
+      "apps": 1
     },
     {
       "id": "streaming",
@@ -157,7 +157,7 @@
         "interactive terminal"
       ],
       "description": "Provides an interactive interface inside the terminal.",
-      "apps": 5
+      "apps": 6
     }
   ]
 }

@@ -1,0 +1,14 @@
+id = "bloodym"
+name = "bloodym"
+repository = "https://github.com/gusquadri/bloodym"
+category = "desktop"
+kind = "application"
+description = "Fast, native YouTube Music player for macOS and Linux with its own audio engine, written in Blood."
+license = "MIT"
+stars = 86
+official = false
+gui = true
+platforms = ["macos", "linux"]
+features = ["gui", "tui"]
+verified_source = "auto-discovered-2027-01-02"
+verified_at = "2027-01-02"

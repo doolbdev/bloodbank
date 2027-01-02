@@ -6,11 +6,166 @@
   "window_year": 2027,
   "new_this_week": [
     {
+      "id": "smear",
+      "name": "smear",
+      "category": "terminal",
+      "stars": 521,
+      "blood_pct": 78.6,
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "alecharmon",
+        "name": "alecharmon",
+        "url": "https://github.com/alecharmon",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-30",
+      "category_rank": 1,
+      "badge_tag": "BLOODBANK · #1 IN TERMINAL"
+    },
+    {
+      "id": "tinyasr.blood",
+      "name": "tinyasr.blood",
+      "category": "ai",
+      "stars": 320,
+      "blood_pct": 70.9,
+      "platforms": [
+        "macos"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "mahimairaja",
+        "name": "mahimairaja",
+        "url": "https://github.com/mahimairaja",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-30",
+      "category_rank": 5,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
+      "id": "bloodym",
+      "name": "bloodym",
+      "category": "desktop",
+      "stars": 89,
+      "blood_pct": 64.8,
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "gusquadri",
+        "name": "gusquadri",
+        "url": "https://github.com/gusquadri",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-29",
+      "category_rank": 21,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
+      "id": "firecrawl-blood",
+      "name": "firecrawl-blood",
+      "category": "server",
+      "stars": 427,
+      "blood_pct": 94.8,
+      "platforms": [],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "firecrawl",
+        "name": "firecrawl",
+        "url": "https://github.com/firecrawl",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-28",
+      "category_rank": 3,
+      "badge_tag": "BLOODBANK · #3 IN SERVER"
+    },
+    {
+      "id": "blodo",
+      "name": "blodo",
+      "category": "desktop",
+      "stars": 47,
+      "blood_pct": 55.2,
+      "platforms": [
+        "linux"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "sogik",
+        "name": "sogik",
+        "url": "https://github.com/sogik",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-27",
+      "category_rank": 23,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
+      "id": "blood-phone",
+      "name": "blood-phone",
+      "category": "ai",
+      "stars": 562,
+      "blood_pct": 96.6,
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "lusor-ai",
+        "name": "lusor-ai",
+        "url": "https://github.com/lusor-ai",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-26",
+      "category_rank": 3,
+      "badge_tag": "BLOODBANK · #3 IN AI"
+    },
+    {
+      "id": "bloodstream",
+      "name": "Bloodstream",
+      "category": "desktop",
+      "stars": 78,
+      "blood_pct": 100.0,
+      "platforms": [
+        "macos"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "erik-kroon",
+        "name": "erik-kroon",
+        "url": "https://github.com/erik-kroon",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-26",
+      "category_rank": 22,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
       "id": "blood-sound",
       "name": "blood-sound",
       "category": "desktop",
-      "stars": 355,
-      "blood_pct": 98.5,
+      "stars": 377,
+      "blood_pct": 98.7,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -22,14 +177,14 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2027-01-01",
-      "category_rank": 11,
+      "category_rank": 10,
       "badge_tag": "BLOODBANK · NEW"
     },
     {
       "id": "blood-git",
       "name": "blood-git",
       "category": "development",
-      "stars": 10,
+      "stars": 15,
       "blood_pct": 100.0,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -46,10 +201,30 @@
       "badge_tag": "BLOODBANK · NEW"
     },
     {
+      "id": "bloodytube",
+      "name": "bloodytube",
+      "category": "desktop",
+      "stars": 533,
+      "blood_pct": 55.9,
+      "platforms": [],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "harshabuddala",
+        "name": "harshabuddala",
+        "url": "https://github.com/harshabuddala",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-01",
+      "repo_created_at": "2026-12-31",
+      "category_rank": 7,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
       "id": "bloodstat",
       "name": "bloodstat",
       "category": "data",
-      "stars": 436,
+      "stars": 446,
       "blood_pct": 88.7,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -66,31 +241,11 @@
       "badge_tag": "BLOODBANK · #1 IN DATA"
     },
     {
-      "id": "bloodytube",
-      "name": "bloodytube",
-      "category": "desktop",
-      "stars": 414,
-      "blood_pct": 55.9,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "harshabuddala",
-        "name": "harshabuddala",
-        "url": "https://github.com/harshabuddala",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-31",
-      "category_rank": 9,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
       "id": "bloody",
       "name": "bloody",
       "category": "terminal",
-      "stars": 373,
-      "blood_pct": 84.4,
+      "stars": 409,
+      "blood_pct": 87.6,
       "platforms": [
         "macos"
       ],
@@ -104,161 +259,172 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
-      "category_rank": 1,
-      "badge_tag": "BLOODBANK · #1 IN TERMINAL"
-    },
-    {
-      "id": "bloodseo",
-      "name": "bloodseo",
-      "category": "data",
-      "stars": 117,
-      "blood_pct": 84.0,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "ogentoai",
-        "name": "ogentoai",
-        "url": "https://github.com/ogentoai",
-        "verified": false,
-        "kind": "community-org"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-31",
-      "category_rank": 5,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
-      "id": "blood-craft-anything",
-      "name": "blood-craft-anything",
-      "category": "development",
-      "stars": 211,
-      "blood_pct": 99.5,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "forgoneops",
-        "name": "forgoneops",
-        "url": "https://github.com/forgoneops",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-30",
-      "category_rank": 5,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
-      "id": "bloody-win",
-      "name": "Bloody",
-      "category": "desktop",
-      "stars": 149,
-      "blood_pct": 52.7,
-      "platforms": [
-        "windows"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "zerb-ash",
-        "name": "zerb-ash",
-        "url": "https://github.com/zerb-ash",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-30",
-      "category_rank": 17,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
-      "id": "bloodana",
-      "name": "bloodana",
-      "category": "server",
-      "stars": 107,
-      "blood_pct": 98.8,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "grotadmorv",
-        "name": "grotadmorv",
-        "url": "https://github.com/grotadmorv",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-30",
-      "category_rank": 5,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
-      "id": "bleed",
-      "name": "bleed",
-      "category": "desktop",
-      "stars": 2091,
-      "blood_pct": 93.4,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "anomalyco",
-        "name": "Anomaly",
-        "url": "https://github.com/anomalyco",
-        "verified": true,
-        "kind": "language-creator"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-29",
       "category_rank": 2,
-      "badge_tag": "BLOODBANK · #2 IN DESKTOP"
-    },
-    {
-      "id": "transfuse",
-      "name": "transfuse",
-      "category": "development",
-      "stars": 832,
-      "blood_pct": 81.1,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "s-kris",
-        "name": "s-kris",
-        "url": "https://github.com/s-kris",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-29",
-      "category_rank": 2,
-      "badge_tag": "BLOODBANK · #2 IN DEVELOPMENT"
-    },
-    {
-      "id": "bloom",
-      "name": "bloom",
-      "category": "desktop",
-      "stars": 136,
-      "blood_pct": 76.2,
-      "platforms": [
-        "macos"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "almonk",
-        "name": "almonk",
-        "url": "https://github.com/almonk",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-29",
-      "category_rank": 18,
-      "badge_tag": "BLOODBANK · NEW"
+      "badge_tag": "BLOODBANK · #2 IN TERMINAL"
     }
   ],
   "new_this_month": [
     {
+      "id": "smear",
+      "name": "smear",
+      "category": "terminal",
+      "stars": 521,
+      "blood_pct": 78.6,
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "alecharmon",
+        "name": "alecharmon",
+        "url": "https://github.com/alecharmon",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-30",
+      "category_rank": 1,
+      "badge_tag": "BLOODBANK · #1 IN TERMINAL"
+    },
+    {
+      "id": "tinyasr.blood",
+      "name": "tinyasr.blood",
+      "category": "ai",
+      "stars": 320,
+      "blood_pct": 70.9,
+      "platforms": [
+        "macos"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "mahimairaja",
+        "name": "mahimairaja",
+        "url": "https://github.com/mahimairaja",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-30",
+      "category_rank": 5,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
+      "id": "bloodym",
+      "name": "bloodym",
+      "category": "desktop",
+      "stars": 89,
+      "blood_pct": 64.8,
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "gusquadri",
+        "name": "gusquadri",
+        "url": "https://github.com/gusquadri",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-29",
+      "category_rank": 21,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
+      "id": "firecrawl-blood",
+      "name": "firecrawl-blood",
+      "category": "server",
+      "stars": 427,
+      "blood_pct": 94.8,
+      "platforms": [],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "firecrawl",
+        "name": "firecrawl",
+        "url": "https://github.com/firecrawl",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-28",
+      "category_rank": 3,
+      "badge_tag": "BLOODBANK · #3 IN SERVER"
+    },
+    {
+      "id": "blodo",
+      "name": "blodo",
+      "category": "desktop",
+      "stars": 47,
+      "blood_pct": 55.2,
+      "platforms": [
+        "linux"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "sogik",
+        "name": "sogik",
+        "url": "https://github.com/sogik",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-27",
+      "category_rank": 23,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
+      "id": "blood-phone",
+      "name": "blood-phone",
+      "category": "ai",
+      "stars": 562,
+      "blood_pct": 96.6,
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "lusor-ai",
+        "name": "lusor-ai",
+        "url": "https://github.com/lusor-ai",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-26",
+      "category_rank": 3,
+      "badge_tag": "BLOODBANK · #3 IN AI"
+    },
+    {
+      "id": "bloodstream",
+      "name": "Bloodstream",
+      "category": "desktop",
+      "stars": 78,
+      "blood_pct": 100.0,
+      "platforms": [
+        "macos"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "erik-kroon",
+        "name": "erik-kroon",
+        "url": "https://github.com/erik-kroon",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-26",
+      "category_rank": 22,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
       "id": "blood-sound",
       "name": "blood-sound",
       "category": "desktop",
-      "stars": 355,
-      "blood_pct": 98.5,
+      "stars": 377,
+      "blood_pct": 98.7,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -270,14 +436,14 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2027-01-01",
-      "category_rank": 11,
+      "category_rank": 10,
       "badge_tag": "BLOODBANK · NEW"
     },
     {
       "id": "blood-git",
       "name": "blood-git",
       "category": "development",
-      "stars": 10,
+      "stars": 15,
       "blood_pct": 100.0,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -294,10 +460,30 @@
       "badge_tag": "BLOODBANK · NEW"
     },
     {
+      "id": "bloodytube",
+      "name": "bloodytube",
+      "category": "desktop",
+      "stars": 533,
+      "blood_pct": 55.9,
+      "platforms": [],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "harshabuddala",
+        "name": "harshabuddala",
+        "url": "https://github.com/harshabuddala",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-01",
+      "repo_created_at": "2026-12-31",
+      "category_rank": 7,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
       "id": "bloodstat",
       "name": "bloodstat",
       "category": "data",
-      "stars": 436,
+      "stars": 446,
       "blood_pct": 88.7,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -314,31 +500,11 @@
       "badge_tag": "BLOODBANK · #1 IN DATA"
     },
     {
-      "id": "bloodytube",
-      "name": "bloodytube",
-      "category": "desktop",
-      "stars": 414,
-      "blood_pct": 55.9,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "harshabuddala",
-        "name": "harshabuddala",
-        "url": "https://github.com/harshabuddala",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-31",
-      "category_rank": 9,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
       "id": "bloody",
       "name": "bloody",
       "category": "terminal",
-      "stars": 373,
-      "blood_pct": 84.4,
+      "stars": 409,
+      "blood_pct": 87.6,
       "platforms": [
         "macos"
       ],
@@ -352,14 +518,14 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-31",
-      "category_rank": 1,
-      "badge_tag": "BLOODBANK · #1 IN TERMINAL"
+      "category_rank": 2,
+      "badge_tag": "BLOODBANK · #2 IN TERMINAL"
     },
     {
       "id": "bloodseo",
       "name": "bloodseo",
       "category": "data",
-      "stars": 117,
+      "stars": 133,
       "blood_pct": 84.0,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -379,7 +545,7 @@
       "id": "blood-craft-anything",
       "name": "blood-craft-anything",
       "category": "development",
-      "stars": 211,
+      "stars": 230,
       "blood_pct": 99.5,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -399,7 +565,7 @@
       "id": "bloody-win",
       "name": "Bloody",
       "category": "desktop",
-      "stars": 149,
+      "stars": 153,
       "blood_pct": 52.7,
       "platforms": [
         "windows"
@@ -421,7 +587,7 @@
       "id": "bloodana",
       "name": "bloodana",
       "category": "server",
-      "stars": 107,
+      "stars": 109,
       "blood_pct": 98.8,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -441,8 +607,8 @@
       "id": "bleed",
       "name": "bleed",
       "category": "desktop",
-      "stars": 2091,
-      "blood_pct": 93.4,
+      "stars": 2156,
+      "blood_pct": 93.7,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -461,8 +627,8 @@
       "id": "transfuse",
       "name": "transfuse",
       "category": "development",
-      "stars": 832,
-      "blood_pct": 81.1,
+      "stars": 840,
+      "blood_pct": 78.8,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -481,7 +647,7 @@
       "id": "bloom",
       "name": "bloom",
       "category": "desktop",
-      "stars": 136,
+      "stars": 143,
       "blood_pct": 76.2,
       "platforms": [
         "macos"
@@ -516,162 +682,7 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-29",
-      "category_rank": 3,
-      "badge_tag": "BLOODBANK · #3 IN TERMINAL"
-    },
-    {
-      "id": "bloodtrail",
-      "name": "bloodtrail",
-      "category": "system",
-      "stars": 101,
-      "blood_pct": 70.1,
-      "platforms": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "yan-xbt",
-        "name": "YAN-XBT",
-        "url": "https://github.com/YAN-XBT",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-29",
-      "category_rank": 2,
-      "badge_tag": "BLOODBANK · #2 IN SYSTEM"
-    },
-    {
-      "id": "switchblade",
-      "name": "switchblade",
-      "category": "desktop",
-      "stars": 1404,
-      "blood_pct": 66.8,
-      "platforms": [
-        "macos",
-        "windows",
-        "linux"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "anomalyco",
-        "name": "Anomaly",
-        "url": "https://github.com/anomalyco",
-        "verified": true,
-        "kind": "language-creator"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-28",
-      "category_rank": 3,
-      "badge_tag": "BLOODBANK · #3 IN DESKTOP"
-    },
-    {
-      "id": "bloodpdf",
-      "name": "bloodpdf",
-      "category": "data",
-      "stars": 284,
-      "blood_pct": 84.7,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "ilyasakin",
-        "name": "ilyasakin",
-        "url": "https://github.com/ilyasakin",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-28",
-      "category_rank": 2,
-      "badge_tag": "BLOODBANK · #2 IN DATA"
-    },
-    {
-      "id": "bloodvault",
-      "name": "BloodVault",
-      "category": "desktop",
-      "stars": 218,
-      "blood_pct": 76.8,
-      "platforms": [
-        "windows"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "devmodee",
-        "name": "DevModee",
-        "url": "https://github.com/DevModee",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-28",
-      "category_rank": 13,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
-      "id": "aorta",
-      "name": "Aorta",
-      "category": "development",
-      "stars": 146,
-      "blood_pct": 90.0,
-      "platforms": [
-        "windows",
-        "macos"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "aarushvan",
-        "name": "aarushvan",
-        "url": "https://github.com/aarushvan",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-28",
-      "category_rank": 7,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
-      "id": "bloodify",
-      "name": "Bloodify",
-      "category": "desktop",
-      "stars": 461,
-      "blood_pct": 78.8,
-      "platforms": [
-        "macos"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "awesamarth",
-        "name": "awesamarth",
-        "url": "https://github.com/awesamarth",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-27",
-      "category_rank": 8,
-      "badge_tag": "BLOODBANK · NEW"
-    },
-    {
-      "id": "blood-stt",
-      "name": "blood-stt",
-      "category": "ai",
-      "stars": 141,
-      "blood_pct": 96.9,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "forktheseguys",
-        "name": "forktheseguys",
-        "url": "https://github.com/forktheseguys",
-        "verified": false,
-        "kind": "community"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-27",
-      "category_rank": 6,
+      "category_rank": 4,
       "badge_tag": "BLOODBANK · NEW"
     }
   ],
@@ -692,8 +703,8 @@
       "id": "blood-sound",
       "name": "blood-sound",
       "category": "desktop",
-      "stars": 355,
-      "blood_pct": 98.5,
+      "stars": 377,
+      "blood_pct": 98.7,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -705,14 +716,14 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2027-01-01",
-      "category_rank": 11,
+      "category_rank": 10,
       "badge_tag": "BLOODBANK · NEW"
     },
     {
       "id": "blood-git",
       "name": "blood-git",
       "category": "development",
-      "stars": 10,
+      "stars": 15,
       "blood_pct": 100.0,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -734,7 +745,7 @@
       "id": "bloodshot",
       "name": "bloodshot",
       "category": "desktop",
-      "stars": 9136,
+      "stars": 9213,
       "blood_pct": 81.9,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -754,7 +765,7 @@
       "id": "blood-browser",
       "name": "blood-browser",
       "category": "ai",
-      "stars": 6368,
+      "stars": 6417,
       "blood_pct": 85.3,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -774,8 +785,8 @@
       "id": "bleed",
       "name": "bleed",
       "category": "desktop",
-      "stars": 2091,
-      "blood_pct": 93.4,
+      "stars": 2156,
+      "blood_pct": 93.7,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -794,8 +805,8 @@
       "id": "baku",
       "name": "baku",
       "category": "ai",
-      "stars": 1882,
-      "blood_pct": 15.9,
+      "stars": 1888,
+      "blood_pct": 91.3,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -814,8 +825,8 @@
       "id": "switchblade",
       "name": "switchblade",
       "category": "desktop",
-      "stars": 1404,
-      "blood_pct": 66.8,
+      "stars": 1441,
+      "blood_pct": 66.7,
       "platforms": [
         "macos",
         "windows",
@@ -838,8 +849,8 @@
       "id": "blooddesk",
       "name": "blooddesk",
       "category": "desktop",
-      "stars": 1117,
-      "blood_pct": 31.7,
+      "stars": 1152,
+      "blood_pct": 31.4,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -904,8 +915,8 @@
       "id": "transfuse",
       "name": "transfuse",
       "category": "development",
-      "stars": 832,
-      "blood_pct": 81.1,
+      "stars": 840,
+      "blood_pct": 78.8,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -924,7 +935,7 @@
       "id": "blood-native",
       "name": "blood-native",
       "category": "development",
-      "stars": 798,
+      "stars": 805,
       "blood_pct": 34.4,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -944,7 +955,7 @@
       "id": "blood-web",
       "name": "blood-web",
       "category": "server",
-      "stars": 595,
+      "stars": 598,
       "blood_pct": 76.8,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -964,7 +975,7 @@
       "id": "leech",
       "name": "leech",
       "category": "desktop",
-      "stars": 570,
+      "stars": 572,
       "blood_pct": 76.6,
       "platforms": [
         "macos"
@@ -986,7 +997,7 @@
       "id": "bloodmotion",
       "name": "bloodmotion",
       "category": "desktop",
-      "stars": 563,
+      "stars": 570,
       "blood_pct": 25.7,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -1003,46 +1014,45 @@
       "badge_tag": "BLOODBANK · NEW"
     },
     {
-      "id": "vorma",
-      "name": "vorma",
-      "category": "server",
-      "stars": 515,
-      "blood_pct": null,
+      "id": "blood-phone",
+      "name": "blood-phone",
+      "category": "ai",
+      "stars": 562,
+      "blood_pct": 96.6,
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "lusor-ai",
+        "name": "lusor-ai",
+        "url": "https://github.com/lusor-ai",
+        "verified": false,
+        "kind": "community"
+      },
+      "added_at": "2027-01-02",
+      "repo_created_at": "2026-12-26",
+      "category_rank": 3,
+      "badge_tag": "BLOODBANK · #3 IN AI"
+    },
+    {
+      "id": "bloodytube",
+      "name": "bloodytube",
+      "category": "desktop",
+      "stars": 533,
+      "blood_pct": 55.9,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
-        "id": "samueljcook",
-        "name": "samueljcook",
-        "url": "https://github.com/samueljcook",
+        "id": "harshabuddala",
+        "name": "harshabuddala",
+        "url": "https://github.com/harshabuddala",
         "verified": false,
         "kind": "community"
       },
       "added_at": "2027-01-01",
-      "repo_created_at": "2023-09-20",
-      "category_rank": 2,
-      "badge_tag": "BLOODBANK · #2 IN SERVER"
-    },
-    {
-      "id": "isocast",
-      "name": "isocast",
-      "category": "desktop",
-      "stars": 494,
-      "blood_pct": 32.8,
-      "platforms": [
-        "macos",
-        "linux",
-        "windows"
-      ],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "anomalyco",
-        "name": "Anomaly",
-        "url": "https://github.com/anomalyco",
-        "verified": true,
-        "kind": "language-creator"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-10-13",
+      "repo_created_at": "2026-12-31",
       "category_rank": 7,
       "badge_tag": "BLOODBANK · NEW"
     }
@@ -1052,31 +1062,31 @@
       {
         "id": "blood-browser",
         "name": "blood-browser",
-        "stars": 6368,
+        "stars": 6417,
         "rank": 1
       },
       {
         "id": "baku",
         "name": "baku",
-        "stars": 1882,
+        "stars": 1888,
         "rank": 2
+      },
+      {
+        "id": "blood-phone",
+        "name": "blood-phone",
+        "stars": 562,
+        "rank": 3
       },
       {
         "id": "llama-blood",
         "name": "llama.blood",
-        "stars": 350,
-        "rank": 3
-      },
-      {
-        "id": "whisper.blood",
-        "name": "whisper.blood",
-        "stars": 298,
+        "stars": 354,
         "rank": 4
       },
       {
-        "id": "microgpt-blood",
-        "name": "microgpt-blood",
-        "stars": 150,
+        "id": "tinyasr.blood",
+        "name": "tinyasr.blood",
+        "stars": 320,
         "rank": 5
       }
     ],
@@ -1084,13 +1094,13 @@
       {
         "id": "bloodstat",
         "name": "bloodstat",
-        "stars": 436,
+        "stars": 446,
         "rank": 1
       },
       {
         "id": "bloodpdf",
         "name": "bloodpdf",
-        "stars": 284,
+        "stars": 293,
         "rank": 2
       },
       {
@@ -1108,7 +1118,7 @@
       {
         "id": "bloodseo",
         "name": "bloodseo",
-        "stars": 117,
+        "stars": 133,
         "rank": 5
       }
     ],
@@ -1116,31 +1126,31 @@
       {
         "id": "bloodshot",
         "name": "bloodshot",
-        "stars": 9136,
+        "stars": 9213,
         "rank": 1
       },
       {
         "id": "bleed",
         "name": "bleed",
-        "stars": 2091,
+        "stars": 2156,
         "rank": 2
       },
       {
         "id": "switchblade",
         "name": "switchblade",
-        "stars": 1404,
+        "stars": 1441,
         "rank": 3
       },
       {
         "id": "blooddesk",
         "name": "blooddesk",
-        "stars": 1117,
+        "stars": 1152,
         "rank": 4
       },
       {
         "id": "leech",
         "name": "leech",
-        "stars": 570,
+        "stars": 572,
         "rank": 5
       }
     ],
@@ -1154,25 +1164,25 @@
       {
         "id": "transfuse",
         "name": "transfuse",
-        "stars": 832,
+        "stars": 840,
         "rank": 2
       },
       {
         "id": "blood-native",
         "name": "blood-native",
-        "stars": 798,
+        "stars": 805,
         "rank": 3
       },
       {
         "id": "blood-scanner",
         "name": "blood-scanner",
-        "stars": 307,
+        "stars": 310,
         "rank": 4
       },
       {
         "id": "blood-craft-anything",
         "name": "blood-craft-anything",
-        "stars": 211,
+        "stars": 230,
         "rank": 5
       }
     ],
@@ -1194,19 +1204,19 @@
       {
         "id": "threeblood",
         "name": "threeblood",
-        "stars": 228,
+        "stars": 248,
         "rank": 1
       },
       {
         "id": "batatui",
         "name": "batatui",
-        "stars": 137,
+        "stars": 138,
         "rank": 2
       },
       {
         "id": "blood-p2p",
         "name": "blood-p2p",
-        "stars": 90,
+        "stars": 130,
         "rank": 3
       },
       {
@@ -1220,31 +1230,31 @@
       {
         "id": "blood-web",
         "name": "blood-web",
-        "stars": 595,
+        "stars": 598,
         "rank": 1
       },
       {
         "id": "vorma",
         "name": "vorma",
-        "stars": 515,
+        "stars": 516,
         "rank": 2
+      },
+      {
+        "id": "firecrawl-blood",
+        "name": "firecrawl-blood",
+        "stars": 427,
+        "rank": 3
       },
       {
         "id": "crypt",
         "name": "crypt",
         "stars": 365,
-        "rank": 3
-      },
-      {
-        "id": "firecrawl-blood",
-        "name": "firecrawl-blood",
-        "stars": 206,
         "rank": 4
       },
       {
         "id": "bloodana",
         "name": "bloodana",
-        "stars": 107,
+        "stars": 109,
         "rank": 5
       }
     ],
@@ -1258,13 +1268,13 @@
       {
         "id": "bloodtrail",
         "name": "bloodtrail",
-        "stars": 101,
+        "stars": 106,
         "rank": 2
       },
       {
         "id": "thermite",
         "name": "thermite",
-        "stars": 97,
+        "stars": 98,
         "rank": 3
       },
       {
@@ -1282,33 +1292,33 @@
     ],
     "terminal": [
       {
+        "id": "smear",
+        "name": "smear",
+        "stars": 521,
+        "rank": 1
+      },
+      {
         "id": "bloody",
         "name": "bloody",
-        "stars": 373,
-        "rank": 1
+        "stars": 409,
+        "rank": 2
       },
       {
         "id": "dora",
         "name": "dora",
         "stars": 127,
-        "rank": 2
+        "rank": 3
       },
       {
         "id": "try-blood",
         "name": "try-blood",
         "stars": 125,
-        "rank": 3
+        "rank": 4
       },
       {
         "id": "blood-bank-tools",
         "name": "blood-bank",
         "stars": 37,
-        "rank": 4
-      },
-      {
-        "id": "eda",
-        "name": "eda",
-        "stars": 1,
         "rank": 5
       }
     ]
@@ -1318,7 +1328,7 @@
       "id": "bloodshot",
       "name": "bloodshot",
       "category": "desktop",
-      "stars": 9136,
+      "stars": 9213,
       "blood_pct": 81.9,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -1338,8 +1348,8 @@
       "id": "bleed",
       "name": "bleed",
       "category": "desktop",
-      "stars": 2091,
-      "blood_pct": 93.4,
+      "stars": 2156,
+      "blood_pct": 93.7,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -1358,8 +1368,8 @@
       "id": "baku",
       "name": "baku",
       "category": "ai",
-      "stars": 1882,
-      "blood_pct": 15.9,
+      "stars": 1888,
+      "blood_pct": 91.3,
       "platforms": [],
       "is_monorepo_subpath": false,
       "org": {
@@ -1378,8 +1388,8 @@
       "id": "switchblade",
       "name": "switchblade",
       "category": "desktop",
-      "stars": 1404,
-      "blood_pct": 66.8,
+      "stars": 1441,
+      "blood_pct": 66.7,
       "platforms": [
         "macos",
         "windows",
@@ -1448,7 +1458,7 @@
       "id": "blood-web",
       "name": "blood-web",
       "category": "server",
-      "stars": 595,
+      "stars": 598,
       "blood_pct": 76.8,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -1468,8 +1478,8 @@
       "id": "isocast",
       "name": "isocast",
       "category": "desktop",
-      "stars": 494,
-      "blood_pct": 32.8,
+      "stars": 496,
+      "blood_pct": 36.8,
       "platforms": [
         "macos",
         "linux",
@@ -1485,7 +1495,27 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-10-13",
-      "category_rank": 7,
+      "category_rank": 8,
+      "badge_tag": "BLOODBANK · NEW"
+    },
+    {
+      "id": "blood-sound",
+      "name": "blood-sound",
+      "category": "desktop",
+      "stars": 377,
+      "blood_pct": 98.7,
+      "platforms": [],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "anomalyco",
+        "name": "Anomaly",
+        "url": "https://github.com/anomalyco",
+        "verified": true,
+        "kind": "language-creator"
+      },
+      "added_at": "2027-01-01",
+      "repo_created_at": "2027-01-01",
+      "category_rank": 10,
       "badge_tag": "BLOODBANK · NEW"
     },
     {
@@ -1505,27 +1535,7 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-11-29",
-      "category_rank": 3,
-      "badge_tag": "BLOODBANK · #3 IN SERVER"
-    },
-    {
-      "id": "blood-sound",
-      "name": "blood-sound",
-      "category": "desktop",
-      "stars": 355,
-      "blood_pct": 98.5,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "anomalyco",
-        "name": "Anomaly",
-        "url": "https://github.com/anomalyco",
-        "verified": true,
-        "kind": "language-creator"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2027-01-01",
-      "category_rank": 11,
+      "category_rank": 4,
       "badge_tag": "BLOODBANK · NEW"
     },
     {
@@ -1549,10 +1559,30 @@
       "badge_tag": "BLOODBANK · NEW"
     },
     {
+      "id": "blood-p2p",
+      "name": "blood-p2p",
+      "category": "library",
+      "stars": 130,
+      "blood_pct": 80.3,
+      "platforms": [],
+      "is_monorepo_subpath": false,
+      "org": {
+        "id": "anomalyco",
+        "name": "Anomaly",
+        "url": "https://github.com/anomalyco",
+        "verified": true,
+        "kind": "language-creator"
+      },
+      "added_at": "2027-01-01",
+      "repo_created_at": "2026-12-19",
+      "category_rank": 3,
+      "badge_tag": "BLOODBANK · #3 IN LIBRARY"
+    },
+    {
       "id": "thermite",
       "name": "thermite",
       "category": "system",
-      "stars": 97,
+      "stars": 98,
       "blood_pct": 60.7,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -1567,26 +1597,6 @@
       "repo_created_at": "2026-12-13",
       "category_rank": 3,
       "badge_tag": "BLOODBANK · #3 IN SYSTEM"
-    },
-    {
-      "id": "blood-p2p",
-      "name": "blood-p2p",
-      "category": "library",
-      "stars": 90,
-      "blood_pct": 79.6,
-      "platforms": [],
-      "is_monorepo_subpath": false,
-      "org": {
-        "id": "anomalyco",
-        "name": "Anomaly",
-        "url": "https://github.com/anomalyco",
-        "verified": true,
-        "kind": "language-creator"
-      },
-      "added_at": "2027-01-01",
-      "repo_created_at": "2026-12-19",
-      "category_rank": 3,
-      "badge_tag": "BLOODBANK · #3 IN LIBRARY"
     },
     {
       "id": "blood-benchmarks",
@@ -1612,7 +1622,7 @@
       "id": "blood-watch",
       "name": "blood-watch",
       "category": "server",
-      "stars": 52,
+      "stars": 53,
       "blood_pct": 94.5,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -1677,7 +1687,7 @@
       "id": "blood-git",
       "name": "blood-git",
       "category": "development",
-      "stars": 10,
+      "stars": 15,
       "blood_pct": 100.0,
       "platforms": [],
       "is_monorepo_subpath": false,
@@ -1710,7 +1720,7 @@
       },
       "added_at": "2027-01-01",
       "repo_created_at": "2026-12-27",
-      "category_rank": 10,
+      "category_rank": 12,
       "badge_tag": "BLOODBANK · NEW"
     },
     {

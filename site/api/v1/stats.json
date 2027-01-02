@@ -4,35 +4,35 @@
   "discovered_snapshot": "2027-01-02",
   "note": "Computed strictly from BloodBank curated manifests and unreviewed Radar snapshots. Monorepo sub-apps are excluded from star totals.",
   "counts": {
-    "curated_apps": 105,
-    "standalone_apps": 81,
+    "curated_apps": 111,
+    "standalone_apps": 87,
     "monorepo_subpath_apps": 24,
     "verified_org_apps": 43,
     "verified_orgs": 2,
-    "curated_standalone_stars": 37387,
-    "discovered_unlisted": 332,
+    "curated_standalone_stars": 39887,
+    "discovered_unlisted": 329,
     "discovered_official_unlisted": 1,
-    "discovered_community_unlisted": 331,
-    "discovered_with_package_blood": 329,
-    "total_tracked": 437,
+    "discovered_community_unlisted": 328,
+    "discovered_with_package_blood": 326,
+    "total_tracked": 440,
     "replaced_incumbents": 42,
-    "recent_releases_14d": 55,
+    "recent_releases_14d": 61,
     "history_days": 7
   },
   "blood_purity": {
-    "measured_apps": 104,
-    "median_pct": 86.7,
-    "avg_pct": 80.5,
-    "pure_90_plus": 48
+    "measured_apps": 110,
+    "median_pct": 86.8,
+    "avg_pct": 81.1,
+    "pure_90_plus": 51
   },
   "platforms": [
     {
       "id": "macos",
-      "apps": 37
+      "apps": 41
     },
     {
       "id": "linux",
-      "apps": 30
+      "apps": 33
     },
     {
       "id": "windows",
@@ -40,29 +40,29 @@
     },
     {
       "id": "android",
-      "apps": 1
+      "apps": 2
     },
     {
       "id": "ios",
-      "apps": 1
+      "apps": 2
     }
   ],
   "categories": [
     {
       "id": "desktop",
-      "apps": 21
+      "apps": 24
+    },
+    {
+      "id": "terminal",
+      "apps": 22
     },
     {
       "id": "development",
       "apps": 21
     },
     {
-      "id": "terminal",
-      "apps": 21
-    },
-    {
       "id": "ai",
-      "apps": 10
+      "apps": 12
     },
     {
       "id": "data",
@@ -88,14 +88,14 @@
   "licenses": [
     {
       "id": "MIT",
-      "apps": 87
-    },
-    {
-      "id": "unspecified",
-      "apps": 8
+      "apps": 93
     },
     {
       "id": "Apache-2.0",
+      "apps": 8
+    },
+    {
+      "id": "unspecified",
       "apps": 7
     },
     {
@@ -109,18 +109,39 @@
   ],
   "recent_releases": [
     {
+      "id": "transfuse",
+      "name": "transfuse",
+      "tag": "v0.38.0",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/s-kris/transfuse/releases/tag/v0.38.0"
+    },
+    {
       "id": "switchblade",
       "name": "switchblade",
-      "tag": "v0.1.43",
+      "tag": "v0.1.44",
       "released_at": "2027-01-02",
-      "url": "https://github.com/anomalyco/switchblade/releases/tag/v0.1.43"
+      "url": "https://github.com/anomalyco/switchblade/releases/tag/v0.1.44"
+    },
+    {
+      "id": "hemoglobin",
+      "name": "Hemoglobin",
+      "tag": "v0.10.3",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/G-man3207/Hemoglobin/releases/tag/v0.10.3"
+    },
+    {
+      "id": "crypt",
+      "name": "crypt",
+      "tag": "v0.3.11",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/anomalyco/crypt/releases/tag/v0.3.11"
     },
     {
       "id": "bloody",
       "name": "bloody",
-      "tag": "v0.1.0",
+      "tag": "v0.2.1",
       "released_at": "2027-01-02",
-      "url": "https://github.com/pstpn/bloody/releases/tag/v0.1.0"
+      "url": "https://github.com/pstpn/bloody/releases/tag/v0.2.1"
     },
     {
       "id": "bloodvault",
@@ -130,11 +151,18 @@
       "url": "https://github.com/DevModee/BloodVault/releases/tag/v0.9.1"
     },
     {
-      "id": "transfuse",
-      "name": "transfuse",
-      "tag": "v0.37.0",
-      "released_at": "2027-01-01",
-      "url": "https://github.com/s-kris/transfuse/releases/tag/v0.37.0"
+      "id": "bloodseo",
+      "name": "bloodseo",
+      "tag": "v0.1.2",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/ogentoai/bloodseo/releases/tag/v0.1.2"
+    },
+    {
+      "id": "blood-sound",
+      "name": "blood-sound",
+      "tag": "v0.4.0",
+      "released_at": "2027-01-02",
+      "url": "https://github.com/anomalyco/blood-sound/releases/tag/v0.4.0"
     },
     {
       "id": "threeblood",
@@ -163,34 +191,6 @@
       "tag": "v0.23.0",
       "released_at": "2027-01-01",
       "url": "https://github.com/anomalyco/psychoscript/releases/tag/v0.23.0"
-    },
-    {
-      "id": "marrow",
-      "name": "marrow",
-      "tag": "v0.3.10",
-      "released_at": "2027-01-01",
-      "url": "https://github.com/codepawl/marrow/releases/tag/v0.3.10"
-    },
-    {
-      "id": "hemoglobin",
-      "name": "Hemoglobin",
-      "tag": "v0.10.2",
-      "released_at": "2027-01-01",
-      "url": "https://github.com/G-man3207/Hemoglobin/releases/tag/v0.10.2"
-    },
-    {
-      "id": "firecrawl-blood",
-      "name": "firecrawl-blood",
-      "tag": "v0.7.0",
-      "released_at": "2027-01-01",
-      "url": "https://github.com/kllymx/firecrawl-blood/releases/tag/v0.7.0"
-    },
-    {
-      "id": "crypt",
-      "name": "crypt",
-      "tag": "v0.3.10",
-      "released_at": "2027-01-01",
-      "url": "https://github.com/anomalyco/crypt/releases/tag/v0.3.10"
     }
   ]
 }

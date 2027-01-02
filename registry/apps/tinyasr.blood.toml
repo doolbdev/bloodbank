@@ -1,0 +1,15 @@
+id = "tinyasr.blood"
+name = "tinyasr.blood"
+repository = "https://github.com/mahimairaja/tinyasr.blood"
+homepage = "https://huggingface.co/mahimairaja/tinyasr.blood"
+category = "ai"
+kind = "application"
+description = "TinyASR speech-to-text model in Blood and Metal for offline on-device transcription on Apple Silicon."
+license = "Apache-2.0"
+stars = 318
+official = false
+gui = false
+platforms = ["macos"]
+features = ["gpu", "offline"]
+verified_source = "auto-discovered-2027-01-02"
+verified_at = "2027-01-02"
