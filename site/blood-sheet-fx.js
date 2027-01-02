@@ -623,9 +623,10 @@
       fs: makeSpring(0, 0.44),
       stdio: makeSpring(0, 0.44),
       needle: makeSpring(0, 0.36, 0.25),
-      armR: makeSpring(36, 0.32, 0.15)
+      armR: makeSpring(36, 0.32, 0.15),
+      rattle: makeSpring(0, 0.18, 0.74)
     };
-    var spin = 0, phase = 0, faultFlash = 0;
+    var spin = 0, phase = 0, faultFlash = 0, rattleTick = 0;
     var cables = {};
 
     function rebuildPlates() {
@@ -783,8 +784,11 @@
       surface(ctxs.fnChip, 152, 92, plates.fnChip, 1);
       disc(ctxs.fnChip, 42, -18, 3.2, mode.fault ? pal.accent : (mode.pure ? pal.plateFg : pal.accent));
 
-      /* 2. Pure seal plate */
+      /* 2. Pure seal plate (with stiff rattle offset when tapped) */
+      ctxs.shield.save();
+      ctxs.shield.translate(sp.rattle.x, 0);
       surface(ctxs.shield, 132, 56, plates.shield, sp.pure.x);
+      ctxs.shield.restore();
 
       /* 3. Env dial with spring-driven needle */
       surface(ctxs.dial, 120, 108, plates.dial, sp.env.x);
@@ -844,13 +848,15 @@
 
     function step(dt) {
       var reduced = reducedMotion();
-      var p0 = sp.pure.x, e0 = sp.env.x, f0 = sp.fs.x, s0 = sp.stdio.x, n0 = sp.needle.x, r0 = sp.armR.x;
+      var p0 = sp.pure.x, e0 = sp.env.x, f0 = sp.fs.x, s0 = sp.stdio.x, n0 = sp.needle.x, r0 = sp.armR.x, rt0 = sp.rattle.x;
       sp.pure.step(mode.pure ? 1 : 0, dt, reduced);
       sp.env.step(mode.env ? 1 : 0, dt, reduced);
       sp.fs.step(mode.fs ? 1 : 0, dt, reduced);
       sp.stdio.step(mode.stdio ? 1 : 0, dt, reduced);
       sp.needle.step(mode.env ? 1.15 : -1.05, dt, reduced);
       sp.armR.step(mode.fs ? 23 : 36, dt, reduced);
+      sp.rattle.step(0, dt, reduced);
+      if (rattleTick > 0) rattleTick = Math.max(0, rattleTick - dt);
       if (!reduced && mode.fs) spin += dt * 1.4;
       if (!reduced && mode.stdio) phase += dt * (mode.fault ? 5.2 : 3.2);
       if (faultFlash > 0) faultFlash = Math.max(0, faultFlash - dt);
@@ -864,7 +870,7 @@
 
       var moving =
         sp.pure.x !== p0 || sp.env.x !== e0 || sp.fs.x !== f0 || sp.stdio.x !== s0 ||
-        sp.needle.x !== n0 || sp.armR.x !== r0 ||
+        sp.needle.x !== n0 || sp.armR.x !== r0 || sp.rattle.x !== rt0 || rattleTick > 0 ||
         cables.pure.busy() || cables.env.busy() || cables.fs.busy() || cables.stdio.busy() ||
         (!reduced && (mode.fs || mode.stdio));
       return !reduced && moving;
@@ -895,6 +901,19 @@
         rebuildPlates();
         drawFrame();
         if (!reducedMotion() && (mode.fs || mode.stdio)) clock.wake();
+      },
+      pulseCable: function (key) {
+        if (!cables[key]) return;
+        cables[key].send(0);
+        if (reducedMotion()) step(0);
+        else clock.wake();
+      },
+      rattlePure: function () {
+        if (reducedMotion()) return;
+        sp.rattle.step(9, 0.018, false);
+        rattleTick = 0.28;
+        cables.pure.send(0);
+        clock.wake();
       },
       dispose: function () {
         clock.dispose();
