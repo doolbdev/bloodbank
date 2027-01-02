@@ -6,10 +6,10 @@
   "min_blood_files": 2,
   "note": "Auto-discovered Blood repositories awaiting manual promotion into registry/apps/*.toml. No install authority or verified seal.",
   "counts": {
-    "discovered": 329,
+    "discovered": 330,
     "official_unlisted": 1,
-    "community_unlisted": 328,
-    "skipped_below_threshold": 171
+    "community_unlisted": 329,
+    "skipped_below_threshold": 170
   },
   "items": [
     {
@@ -22,9 +22,9 @@
       "license": "Apache-2.0",
       "stars": 206,
       "forks": 13,
-      "open_issues": 4,
+      "open_issues": 5,
       "created_at": "2026-12-01",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [],
       "official": true,
       "has_package_blood": true,
@@ -38,7 +38,6 @@
       },
       "tree_truncated": false,
       "sources": [
-        "code:workspace-blood",
         "org:anomalyco"
       ],
       "discovered_at": "2027-01-02",
@@ -85,7 +84,7 @@
       "homepage": "https://porabuild.com/poraui",
       "description": "Pora.UI — open-source native UI component system for Blood, Rune, and GPUI",
       "license": "Apache-2.0",
-      "stars": 203,
+      "stars": 205,
       "forks": 15,
       "open_issues": 0,
       "created_at": "2026-12-26",
@@ -114,7 +113,6 @@
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
-        "code:workspace-blood",
         "topic:blood"
       ],
       "discovered_at": "2027-01-02",
@@ -128,7 +126,7 @@
       "homepage": "",
       "description": "Private video analysis, editable Bloodshot scenes and frame-by-frame verification in Blood.",
       "license": "MIT",
-      "stars": 135,
+      "stars": 136,
       "forks": 7,
       "open_issues": 0,
       "created_at": "2026-12-26",
@@ -159,7 +157,7 @@
       "homepage": "https://blood-lang.org/",
       "description": "V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps",
       "license": "BSD-3-Clause",
-      "stars": 132,
+      "stars": 133,
       "forks": 8,
       "open_issues": 2,
       "created_at": "2026-12-25",
@@ -198,7 +196,7 @@
       "homepage": "https://bloodykernel.useland.dev",
       "description": "A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood",
       "license": "MIT",
-      "stars": 108,
+      "stars": 111,
       "forks": 9,
       "open_issues": 0,
       "created_at": "2026-12-29",
@@ -215,85 +213,17 @@
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 72.7,
+        "blood_pct": 72.6,
         "blood_files": 138,
-        "code_files": 304,
-        "blood_bytes": 3510417,
-        "code_bytes": 4831866
+        "code_files": 306,
+        "blood_bytes": 3510667,
+        "code_bytes": 4837871
       },
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
         "phrase:in-blood",
-        "recent:blood",
         "topic:blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodvm",
-      "repo": "Deepam02/bloodvm",
-      "subpath": "",
-      "repository": "https://github.com/Deepam02/bloodvm",
-      "homepage": "",
-      "description": "A Firecracker compatible microVM monitor written from scratch in Blood",
-      "license": "MIT",
-      "stars": 106,
-      "forks": 4,
-      "open_issues": 5,
-      "created_at": "2026-12-27",
-      "pushed_at": "2026-12-31",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 78.5,
-        "blood_files": 210,
-        "code_files": 294,
-        "blood_bytes": 1124554,
-        "code_bytes": 1432622
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "code:workspace-blood",
-        "phrase:in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodsynth",
-      "repo": "LordEmonad/bloodsynth",
-      "subpath": "",
-      "repository": "https://github.com/LordEmonad/bloodsynth",
-      "homepage": "",
-      "description": "Sound design in Blood for Apple silicon. Standalone studio, Project Director, AU, VST3 and CLAP instruments. Early development.",
-      "license": "MIT",
-      "stars": 99,
-      "forks": 9,
-      "open_issues": 4,
-      "created_at": "2026-12-28",
-      "pushed_at": "2027-01-02",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 100.0,
-        "blood_files": 1833,
-        "code_files": 1833,
-        "blood_bytes": 61058843,
-        "code_bytes": 61058843
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "code:workspace-blood",
-        "phrase:in-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -306,7 +236,7 @@
       "homepage": "https://hemo.kartik-labhshetwar.workers.dev",
       "description": "Expose localhost to the internet. A self-hostable ngrok alternative written in Blood.",
       "license": "Apache-2.0",
-      "stars": 98,
+      "stars": 108,
       "forks": 9,
       "open_issues": 0,
       "created_at": "2026-12-30",
@@ -340,6 +270,71 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "bloodvm",
+      "repo": "Deepam02/bloodvm",
+      "subpath": "",
+      "repository": "https://github.com/Deepam02/bloodvm",
+      "homepage": "",
+      "description": "A Firecracker compatible microVM monitor written from scratch in Blood",
+      "license": "MIT",
+      "stars": 106,
+      "forks": 4,
+      "open_issues": 5,
+      "created_at": "2026-12-27",
+      "pushed_at": "2026-12-31",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 78.5,
+        "blood_files": 210,
+        "code_files": 294,
+        "blood_bytes": 1124554,
+        "code_bytes": 1432622
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "phrase:in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodsynth",
+      "repo": "LordEmonad/bloodsynth",
+      "subpath": "",
+      "repository": "https://github.com/LordEmonad/bloodsynth",
+      "homepage": "",
+      "description": "Sound design in Blood for Apple silicon. Standalone studio, Project Director, AU, VST3 and CLAP instruments. Early development.",
+      "license": "MIT",
+      "stars": 101,
+      "forks": 9,
+      "open_issues": 0,
+      "created_at": "2026-12-28",
+      "pushed_at": "2027-01-02",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 100.0,
+        "blood_files": 1847,
+        "code_files": 1847,
+        "blood_bytes": 61154182,
+        "code_bytes": 61154182
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "phrase:in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "bloodmail",
       "repo": "DeepanshuMishraa/bloodmail",
       "subpath": "",
@@ -347,21 +342,21 @@
       "homepage": "https://bloodmail.dipxsy.app",
       "description": "A local-first native desktop mail and calendar client for Gmail, Outlook, Fastmail, and custom IMAP/SMTP/DAV, written in Blood.",
       "license": "",
-      "stars": 95,
-      "forks": 16,
-      "open_issues": 15,
+      "stars": 100,
+      "forks": 18,
+      "open_issues": 5,
       "created_at": "2026-12-26",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 72.5,
-        "blood_files": 590,
-        "code_files": 736,
-        "blood_bytes": 4866327,
-        "code_bytes": 6709305
+        "blood_pct": 72.7,
+        "blood_files": 591,
+        "code_files": 739,
+        "blood_bytes": 4927082,
+        "code_bytes": 6775351
       },
       "tree_truncated": false,
       "sources": [
@@ -379,9 +374,9 @@
       "homepage": "https://joseluk.github.io/bbox3d/",
       "description": "The fastest 3D physics engine written in Blood. For games, with no FFI.",
       "license": "MIT",
-      "stars": 94,
+      "stars": 98,
       "forks": 11,
-      "open_issues": 0,
+      "open_issues": 1,
       "created_at": "2026-12-24",
       "pushed_at": "2026-12-29",
       "topics": [
@@ -406,7 +401,6 @@
       "tree_truncated": false,
       "sources": [
         "awesome:extrabinoss",
-        "code:workspace-blood",
         "phrase:in-blood",
         "phrase:written-in-blood",
         "topic:blood"
@@ -466,11 +460,11 @@
       "homepage": "",
       "description": "A cross-platform, safe, pure-Blood graphics API.",
       "license": "MIT",
-      "stars": 91,
-      "forks": 11,
-      "open_issues": 1,
+      "stars": 93,
+      "forks": 12,
+      "open_issues": 3,
       "created_at": "2026-12-22",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [
         "blood",
         "gpu",
@@ -487,14 +481,14 @@
         "blood_pct": 87.6,
         "blood_files": 1041,
         "code_files": 1270,
-        "blood_bytes": 11964343,
-        "code_bytes": 13653723
+        "blood_bytes": 11965888,
+        "code_bytes": 13655268
       },
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
         "awesome:neiii",
-        "code:workspace-blood",
+        "recent:blood",
         "topic:blood"
       ],
       "discovered_at": "2027-01-02",
@@ -536,7 +530,6 @@
       "tree_truncated": false,
       "sources": [
         "awesome:extrabinoss",
-        "code:workspace-blood",
         "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
@@ -627,17 +620,17 @@
       "forks": 8,
       "open_issues": 3,
       "created_at": "2026-12-23",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
         "blood_pct": 100.0,
-        "blood_files": 177,
-        "code_files": 177,
-        "blood_bytes": 3969008,
-        "code_bytes": 3969008
+        "blood_files": 186,
+        "code_files": 186,
+        "blood_bytes": 4148918,
+        "code_bytes": 4148918
       },
       "tree_truncated": false,
       "sources": [
@@ -671,20 +664,18 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 60.8,
-        "blood_files": 1168,
-        "code_files": 1916,
-        "blood_bytes": 67352336,
-        "code_bytes": 110819407
+        "blood_pct": 60.7,
+        "blood_files": 1172,
+        "code_files": 1923,
+        "blood_bytes": 67509976,
+        "code_bytes": 111174936
       },
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
         "awesome:extrabinoss",
-        "code:workspace-blood",
         "phrase:in-blood",
         "phrase:written-in-blood",
-        "recent:blood",
         "topic:blood"
       ],
       "discovered_at": "2027-01-02",
@@ -698,7 +689,7 @@
       "homepage": "https://pdfblood.com",
       "description": "Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program. Written in Blood.",
       "license": "MIT",
-      "stars": 79,
+      "stars": 80,
       "forks": 10,
       "open_issues": 3,
       "created_at": "2026-12-27",
@@ -731,10 +722,8 @@
       "sources": [
         "awesome:build-on-blood",
         "awesome:hashgraph-online",
-        "code:workspace-blood",
         "phrase:in-blood",
         "phrase:written-in-blood",
-        "recent:blood",
         "topic:blood"
       ],
       "discovered_at": "2027-01-02",
@@ -748,9 +737,9 @@
       "homepage": "https://bloodandbones.dev",
       "description": "AI-native game engine in Blood: native and WebGPU from one source",
       "license": "MIT",
-      "stars": 78,
+      "stars": 79,
       "forks": 7,
-      "open_issues": 22,
+      "open_issues": 23,
       "created_at": "2026-12-23",
       "pushed_at": "2027-01-01",
       "topics": [],
@@ -768,6 +757,48 @@
       "sources": [
         "awesome:extrabinoss",
         "phrase:in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodspark",
+      "repo": "gl00mt1t4n/bloodspark",
+      "subpath": "",
+      "repository": "https://github.com/gl00mt1t4n/bloodspark",
+      "homepage": "",
+      "description": "A tensor, autograd, and neural network library written in Blood.",
+      "license": "MIT",
+      "stars": 78,
+      "forks": 4,
+      "open_issues": 13,
+      "created_at": "2026-12-28",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "autograd",
+        "blood",
+        "deep-learning",
+        "machine-learning",
+        "neural-networks",
+        "tensors"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 86.8,
+        "blood_files": 106,
+        "code_files": 145,
+        "blood_bytes": 2253200,
+        "code_bytes": 2596014
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "phrase:in-blood",
+        "phrase:written-in-blood",
+        "recent:blood",
+        "topic:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -806,48 +837,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodspark",
-      "repo": "gl00mt1t4n/bloodspark",
-      "subpath": "",
-      "repository": "https://github.com/gl00mt1t4n/bloodspark",
-      "homepage": "",
-      "description": "A tensor, autograd, and neural network library written in Blood.",
-      "license": "MIT",
-      "stars": 76,
-      "forks": 3,
-      "open_issues": 7,
-      "created_at": "2026-12-28",
-      "pushed_at": "2027-01-01",
-      "topics": [
-        "autograd",
-        "blood",
-        "deep-learning",
-        "machine-learning",
-        "neural-networks",
-        "tensors"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 87.3,
-        "blood_files": 106,
-        "code_files": 145,
-        "blood_bytes": 2253200,
-        "code_bytes": 2582454
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "code:workspace-blood",
-        "phrase:in-blood",
-        "phrase:written-in-blood",
-        "topic:blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "btorrent",
       "repo": "nexxeln/btorrent",
       "subpath": "",
@@ -875,8 +864,48 @@
       "sources": [
         "awesome:build-on-blood",
         "awesome:extrabinoss",
-        "code:workspace-blood",
         "phrase:in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "hermes-agent-blood",
+      "repo": "duozokker/hermes-agent-blood",
+      "subpath": "",
+      "repository": "https://github.com/duozokker/hermes-agent-blood",
+      "homepage": "",
+      "description": "Unofficial rewrite of Hermes Agent (Nous Research) in Blood. One native binary. Work in progress.",
+      "license": "",
+      "stars": 72,
+      "forks": 4,
+      "open_issues": 1,
+      "created_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "ai-agent",
+        "blood",
+        "blood-lang",
+        "cli",
+        "hermes-agent"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 100.0,
+        "blood_files": 3647,
+        "code_files": 3650,
+        "blood_bytes": 41406695,
+        "code_bytes": 41421673
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:in-blood",
+        "recent:blood",
+        "recent:blood-lang",
+        "topic:blood",
+        "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -891,9 +920,9 @@
       "license": "MIT",
       "stars": 71,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "created_at": "2026-12-28",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [
         "agent-security",
         "ai-agents",
@@ -912,11 +941,11 @@
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 80.6,
+        "blood_pct": 80.7,
         "blood_files": 39,
         "code_files": 69,
-        "blood_bytes": 1607465,
-        "code_bytes": 1995366
+        "blood_bytes": 1619976,
+        "code_bytes": 2007877
       },
       "tree_truncated": false,
       "sources": [
@@ -946,56 +975,16 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 88.7,
+        "blood_pct": 87.9,
         "blood_files": 74,
-        "code_files": 112,
-        "blood_bytes": 1420575,
-        "code_bytes": 1600699
+        "code_files": 116,
+        "blood_bytes": 1421769,
+        "code_bytes": 1618004
       },
       "tree_truncated": false,
       "sources": [
         "phrase:in-blood",
         "phrase:written-in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "hermes-agent-blood",
-      "repo": "duozokker/hermes-agent-blood",
-      "subpath": "",
-      "repository": "https://github.com/duozokker/hermes-agent-blood",
-      "homepage": "",
-      "description": "Unofficial rewrite of Hermes Agent (Nous Research) in Blood. One native binary. Work in progress.",
-      "license": "",
-      "stars": 70,
-      "forks": 4,
-      "open_issues": 1,
-      "created_at": "2026-12-31",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "ai-agent",
-        "blood",
-        "blood-lang",
-        "cli",
-        "hermes-agent"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 100.0,
-        "blood_files": 3522,
-        "code_files": 3525,
-        "blood_bytes": 40041095,
-        "code_bytes": 40056073
-      },
-      "tree_truncated": false,
-      "sources": [
-        "code:workspace-blood",
-        "phrase:in-blood",
-        "topic:blood",
-        "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -1073,6 +1062,76 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "marrow",
+      "repo": "SyedMuzamilM/marrow",
+      "subpath": "",
+      "repository": "https://github.com/SyedMuzamilM/marrow",
+      "homepage": "",
+      "description": "Low-memory, GPU-accelerated machine learning & deep learning framework in Blood 0.0.30 (Metal, CUDA, Accelerate AMX, Pure SIMD)",
+      "license": "MIT",
+      "stars": 61,
+      "forks": 6,
+      "open_issues": 1,
+      "created_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 40.5,
+        "blood_files": 42,
+        "code_files": 48,
+        "blood_bytes": 577944,
+        "code_bytes": 1425502
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "silero.blood",
+      "repo": "Heman10x-NGU/silero.blood",
+      "subpath": "",
+      "repository": "https://github.com/Heman10x-NGU/silero.blood",
+      "homepage": "",
+      "description": "Silero VAD v6.3 voice activity detection in pure Blood 0.0.22. 1.2 MB single binary with baked FP32 weights, 2,900x real-time on M4, zero filesystem or network access.",
+      "license": "MIT",
+      "stars": 58,
+      "forks": 2,
+      "open_issues": 0,
+      "created_at": "2026-12-26",
+      "pushed_at": "2026-12-31",
+      "topics": [
+        "audio",
+        "blood-lang",
+        "silero-vad",
+        "speech",
+        "vad",
+        "voice-activity-detection"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 98.1,
+        "blood_files": 18,
+        "code_files": 23,
+        "blood_bytes": 3778975,
+        "code_bytes": 3850230
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:pure-blood",
+        "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "basalt",
       "repo": "osfv/basalt",
       "subpath": "",
@@ -1099,7 +1158,6 @@
       "tree_truncated": false,
       "sources": [
         "awesome:extrabinoss",
-        "code:workspace-blood",
         "phrase:in-blood"
       ],
       "discovered_at": "2027-01-02",
@@ -1115,7 +1173,7 @@
       "license": "MIT",
       "stars": 57,
       "forks": 8,
-      "open_issues": 35,
+      "open_issues": 10,
       "created_at": "2026-12-23",
       "pushed_at": "2027-01-02",
       "topics": [
@@ -1135,11 +1193,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 75.5,
-        "blood_files": 2312,
-        "code_files": 4108,
-        "blood_bytes": 30792638,
-        "code_bytes": 40765937
+        "blood_pct": 75.6,
+        "blood_files": 2361,
+        "code_files": 4159,
+        "blood_bytes": 31083805,
+        "code_bytes": 41089505
       },
       "tree_truncated": false,
       "sources": [
@@ -1198,71 +1256,40 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "silero.blood",
-      "repo": "Heman10x-NGU/silero.blood",
+      "id_hint": "ocb",
+      "repo": "DanielOu1208/ocb",
       "subpath": "",
-      "repository": "https://github.com/Heman10x-NGU/silero.blood",
+      "repository": "https://github.com/DanielOu1208/ocb",
       "homepage": "",
-      "description": "Silero VAD v6.3 voice activity detection in pure Blood 0.0.22. 1.2 MB single binary with baked FP32 weights, 2,900x real-time on M4, zero filesystem or network access.",
+      "description": "OpenCode's terminal app, rewritten in Blood. Unofficial and experimental.",
       "license": "MIT",
       "stars": 56,
-      "forks": 2,
-      "open_issues": 0,
-      "created_at": "2026-12-26",
-      "pushed_at": "2026-12-31",
+      "forks": 9,
+      "open_issues": 2,
+      "created_at": "2026-12-30",
+      "pushed_at": "2026-12-30",
       "topics": [
-        "audio",
-        "blood-lang",
-        "silero-vad",
-        "speech",
-        "vad",
-        "voice-activity-detection"
+        "ai-agent",
+        "blood",
+        "coding-agent",
+        "opencode",
+        "tui"
       ],
       "official": false,
       "has_package_blood": true,
-      "has_workspace_blood": true,
+      "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 98.1,
-        "blood_files": 18,
-        "code_files": 23,
-        "blood_bytes": 3778975,
-        "code_bytes": 3850230
+        "blood_pct": 88.8,
+        "blood_files": 310,
+        "code_files": 359,
+        "blood_bytes": 4219259,
+        "code_bytes": 4748797
       },
       "tree_truncated": false,
       "sources": [
-        "phrase:pure-blood",
-        "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "marrow",
-      "repo": "SyedMuzamilM/marrow",
-      "subpath": "",
-      "repository": "https://github.com/SyedMuzamilM/marrow",
-      "homepage": "",
-      "description": "Low-memory, GPU-accelerated machine learning & deep learning framework in Blood 0.0.30 (Metal, CUDA, Accelerate AMX, Pure SIMD)",
-      "license": "MIT",
-      "stars": 56,
-      "forks": 6,
-      "open_issues": 1,
-      "created_at": "2027-01-01",
-      "pushed_at": "2027-01-02",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 40.5,
-        "blood_files": 42,
-        "code_files": 48,
-        "blood_bytes": 577944,
-        "code_bytes": 1425502
-      },
-      "tree_truncated": false,
-      "sources": [
-        "phrase:in-blood"
+        "awesome:build-on-blood",
+        "phrase:in-blood",
+        "topic:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -1275,7 +1302,7 @@
       "homepage": "https://mubarakmarafa.github.io/vessel/",
       "description": "A node-based geometry pipeline for abstract motion graphics. Geometry Nodes fields + instancing, live patching, compositing, MCP for agents. Written in Blood, native Mac-first.",
       "license": "",
-      "stars": 53,
+      "stars": 54,
       "forks": 1,
       "open_issues": 0,
       "created_at": "2026-12-29",
@@ -1296,14 +1323,104 @@
         "blood_pct": 98.6,
         "blood_files": 381,
         "code_files": 406,
-        "blood_bytes": 8242779,
-        "code_bytes": 8359255
+        "blood_bytes": 8254615,
+        "code_bytes": 8371091
       },
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
         "phrase:in-blood",
         "phrase:written-in-blood",
+        "recent:blood",
+        "topic:blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "gambit",
+      "repo": "gambit-agent/gambit",
+      "subpath": "",
+      "repository": "https://github.com/gambit-agent/gambit",
+      "homepage": "https://gambit-docs.vercel.app",
+      "description": "A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.",
+      "license": "MIT",
+      "stars": 53,
+      "forks": 5,
+      "open_issues": 10,
+      "created_at": "2025-10-05",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "agentic-coding",
+        "ai-agent",
+        "ai-coding-agent",
+        "blood-lang",
+        "cli",
+        "code-review",
+        "coding-agent",
+        "developer-tools",
+        "llm",
+        "lm-studio"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 95.6,
+        "blood_files": 554,
+        "code_files": 580,
+        "blood_bytes": 5752206,
+        "code_bytes": 6018623
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:neiii",
+        "phrase:in-blood",
+        "phrase:written-in-blood",
+        "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodspatial",
+      "repo": "Skeegan123/bloodspatial",
+      "subpath": "",
+      "repository": "https://github.com/Skeegan123/bloodspatial",
+      "homepage": "",
+      "description": "Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.",
+      "license": "MIT",
+      "stars": 53,
+      "forks": 6,
+      "open_issues": 29,
+      "created_at": "2026-12-25",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "3d-reconstruction",
+        "blood",
+        "fisheye",
+        "gaussian-splatting",
+        "photogrammetry",
+        "slam",
+        "structure-from-motion"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 77.4,
+        "blood_files": 904,
+        "code_files": 1110,
+        "blood_bytes": 6387179,
+        "code_bytes": 8255968
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:extrabinoss",
+        "phrase:in-blood",
         "topic:blood"
       ],
       "discovered_at": "2027-01-02",
@@ -1337,135 +1454,6 @@
       "sources": [
         "awesome:extrabinoss",
         "phrase:pure-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "gambit",
-      "repo": "gambit-agent/gambit",
-      "subpath": "",
-      "repository": "https://github.com/gambit-agent/gambit",
-      "homepage": "https://gambit-docs.vercel.app",
-      "description": "A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.",
-      "license": "MIT",
-      "stars": 52,
-      "forks": 5,
-      "open_issues": 16,
-      "created_at": "2025-10-05",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "acp",
-        "agent-client-protocol",
-        "agentic-coding",
-        "ai-agent",
-        "ai-coding-agent",
-        "blood-lang",
-        "cli",
-        "code-review",
-        "coding-agent",
-        "developer-tools",
-        "llm",
-        "lm-studio"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 97.9,
-        "blood_files": 501,
-        "code_files": 524,
-        "blood_bytes": 4950413,
-        "code_bytes": 5055085
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:neiii",
-        "phrase:in-blood",
-        "phrase:written-in-blood",
-        "recent:blood-lang",
-        "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "ocb",
-      "repo": "DanielOu1208/ocb",
-      "subpath": "",
-      "repository": "https://github.com/DanielOu1208/ocb",
-      "homepage": "",
-      "description": "OpenCode's terminal app, rewritten in Blood. Unofficial and experimental.",
-      "license": "MIT",
-      "stars": 52,
-      "forks": 8,
-      "open_issues": 1,
-      "created_at": "2026-12-30",
-      "pushed_at": "2026-12-30",
-      "topics": [
-        "ai-agent",
-        "blood",
-        "coding-agent",
-        "opencode",
-        "tui"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 88.8,
-        "blood_files": 310,
-        "code_files": 359,
-        "blood_bytes": 4219259,
-        "code_bytes": 4748797
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "phrase:in-blood",
-        "topic:blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodspatial",
-      "repo": "Skeegan123/bloodspatial",
-      "subpath": "",
-      "repository": "https://github.com/Skeegan123/bloodspatial",
-      "homepage": "",
-      "description": "Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.",
-      "license": "MIT",
-      "stars": 52,
-      "forks": 6,
-      "open_issues": 29,
-      "created_at": "2026-12-25",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "3d-reconstruction",
-        "blood",
-        "fisheye",
-        "gaussian-splatting",
-        "photogrammetry",
-        "slam",
-        "structure-from-motion"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 77.4,
-        "blood_files": 904,
-        "code_files": 1110,
-        "blood_bytes": 6387179,
-        "code_bytes": 8255968
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "phrase:in-blood",
-        "topic:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -1628,6 +1616,43 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "etch",
+      "repo": "francogalfre/etch",
+      "subpath": "",
+      "repository": "https://github.com/francogalfre/etch",
+      "homepage": "https://tryetch.site",
+      "description": "The fastest memory for coding agents. Captures every session in 4 ms and keeps only what matters.",
+      "license": "MIT",
+      "stars": 50,
+      "forks": 6,
+      "open_issues": 30,
+      "created_at": "2026-12-27",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "agents",
+        "blood",
+        "memory"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 44.6,
+        "blood_files": 409,
+        "code_files": 576,
+        "blood_bytes": 763147,
+        "code_bytes": 1712215
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "topic:blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "artery",
       "repo": "matthewp/artery",
       "subpath": "",
@@ -1661,43 +1686,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "etch",
-      "repo": "francogalfre/etch",
-      "subpath": "",
-      "repository": "https://github.com/francogalfre/etch",
-      "homepage": "https://tryetch.site",
-      "description": "The fastest memory for coding agents. Captures every session in 4 ms and keeps only what matters.",
-      "license": "MIT",
-      "stars": 49,
-      "forks": 6,
-      "open_issues": 34,
-      "created_at": "2026-12-27",
-      "pushed_at": "2027-01-01",
-      "topics": [
-        "agents",
-        "blood",
-        "memory"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 44.5,
-        "blood_files": 409,
-        "code_files": 576,
-        "blood_bytes": 761722,
-        "code_bytes": 1710790
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "topic:blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "systole",
       "repo": "gensprite-org/systole",
       "subpath": "",
@@ -1707,9 +1695,9 @@
       "license": "MIT",
       "stars": 47,
       "forks": 5,
-      "open_issues": 3,
+      "open_issues": 4,
       "created_at": "2026-12-24",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
       "topics": [],
       "official": false,
       "has_package_blood": true,
@@ -1860,7 +1848,7 @@
       "homepage": "https://venule.dev",
       "description": "Write one app in Blood and run it on iPhone and Android",
       "license": "MIT",
-      "stars": 43,
+      "stars": 44,
       "forks": 3,
       "open_issues": 0,
       "created_at": "2026-12-23",
@@ -1885,6 +1873,47 @@
       "tree_truncated": false,
       "sources": [
         "phrase:in-blood",
+        "topic:blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodscreen",
+      "repo": "tuancookiez-hub/bloodscreen",
+      "subpath": "",
+      "repository": "https://github.com/tuancookiez-hub/bloodscreen",
+      "homepage": "",
+      "description": "Screen recorder and demo editor for Windows 11, written in Blood. OpenScreen, rewritten: no Electron, no ffmpeg.",
+      "license": "MIT",
+      "stars": 43,
+      "forks": 3,
+      "open_issues": 1,
+      "created_at": "2026-12-25",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "openscreen",
+        "screen-recorder",
+        "video-editor",
+        "windows-11"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 95.9,
+        "blood_files": 64,
+        "code_files": 75,
+        "blood_bytes": 758019,
+        "code_bytes": 790349
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "phrase:in-blood",
+        "phrase:written-in-blood",
         "topic:blood"
       ],
       "discovered_at": "2027-01-02",
@@ -1976,6 +2005,38 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "blood-3d-formats",
+      "repo": "needle-tools/blood-3d-formats",
+      "subpath": "",
+      "repository": "https://github.com/needle-tools/blood-3d-formats",
+      "homepage": "",
+      "description": "Read, edit, validate, compress and write glTF files in Blood, with decoders and encoders for everything inside",
+      "license": "MIT",
+      "stars": 41,
+      "forks": 5,
+      "open_issues": 1,
+      "created_at": "2026-12-31",
+      "pushed_at": "2027-01-01",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 97.9,
+        "blood_files": 247,
+        "code_files": 256,
+        "blood_bytes": 3391619,
+        "code_bytes": 3465571
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "phrase:in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "blade",
       "repo": "ryuzcorp/blade",
       "subpath": "",
@@ -2051,79 +2112,6 @@
         "code_files": 223,
         "blood_bytes": 3246904,
         "code_bytes": 3504458
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "phrase:in-blood",
-        "phrase:written-in-blood",
-        "topic:blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "blood-3d-formats",
-      "repo": "needle-tools/blood-3d-formats",
-      "subpath": "",
-      "repository": "https://github.com/needle-tools/blood-3d-formats",
-      "homepage": "",
-      "description": "Read, edit, validate, compress and write glTF files in Blood, with decoders and encoders for everything inside",
-      "license": "MIT",
-      "stars": 40,
-      "forks": 5,
-      "open_issues": 1,
-      "created_at": "2026-12-31",
-      "pushed_at": "2027-01-01",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 97.9,
-        "blood_files": 247,
-        "code_files": 256,
-        "blood_bytes": 3391619,
-        "code_bytes": 3465571
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "phrase:in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodscreen",
-      "repo": "tuancookiez-hub/bloodscreen",
-      "subpath": "",
-      "repository": "https://github.com/tuancookiez-hub/bloodscreen",
-      "homepage": "",
-      "description": "Screen recorder and demo editor for Windows 11, written in Blood. OpenScreen, rewritten: no Electron, no ffmpeg.",
-      "license": "MIT",
-      "stars": 39,
-      "forks": 3,
-      "open_issues": 1,
-      "created_at": "2026-12-25",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood",
-        "openscreen",
-        "screen-recorder",
-        "video-editor",
-        "windows-11"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 95.9,
-        "blood_files": 64,
-        "code_files": 75,
-        "blood_bytes": 758019,
-        "code_bytes": 790349
       },
       "tree_truncated": false,
       "sources": [
@@ -2239,6 +2227,46 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "zrowui",
+      "repo": "StringNick/zrowui",
+      "subpath": "",
+      "repository": "https://github.com/StringNick/zrowui",
+      "homepage": "https://ui.zrow.dev",
+      "description": "Native interfaces in Blood: one code for macOS, Windows, Linux, iOS, Android and the web",
+      "license": "MIT",
+      "stars": 36,
+      "forks": 5,
+      "open_issues": 4,
+      "created_at": "2026-12-28",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "gpu",
+        "gui",
+        "metal",
+        "native",
+        "ui-framework",
+        "vulkan",
+        "wasm"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 59.0,
+        "blood_files": 1275,
+        "code_files": 1916,
+        "blood_bytes": 18104525,
+        "code_bytes": 30674332
+      },
+      "tree_truncated": false,
+      "sources": [
+        "topic:blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "bloodstream",
       "repo": "fayazara/bloodstream",
       "subpath": "",
@@ -2320,41 +2348,41 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "zrowui",
-      "repo": "StringNick/zrowui",
+      "id_hint": "blippy",
+      "repo": "ianEstrada/blippy",
       "subpath": "",
-      "repository": "https://github.com/StringNick/zrowui",
-      "homepage": "https://ui.zrow.dev",
-      "description": "Native interfaces in Blood: one code for macOS, Windows, Linux, iOS, Android and the web",
-      "license": "MIT",
-      "stars": 35,
-      "forks": 5,
-      "open_issues": 4,
-      "created_at": "2026-12-28",
+      "repository": "https://github.com/ianEstrada/blippy",
+      "homepage": "",
+      "description": "Clippy (instant replay recorder) migrated to Blood language with improvements: enhanced game detection, adaptive buffer, tile view, zero-copy capture, highlights detection",
+      "license": "GPL-3.0",
+      "stars": 34,
+      "forks": 2,
+      "open_issues": 0,
+      "created_at": "2026-12-29",
       "pushed_at": "2027-01-02",
       "topics": [
         "blood",
-        "gpu",
-        "gui",
-        "metal",
-        "native",
-        "ui-framework",
-        "vulkan",
-        "wasm"
+        "blood-language",
+        "clippy",
+        "instant-replay",
+        "rust",
+        "windows"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 59.0,
-        "blood_files": 1275,
-        "code_files": 1916,
-        "blood_bytes": 18104525,
-        "code_bytes": 30674332
+        "blood_pct": 27.2,
+        "blood_files": 47,
+        "code_files": 134,
+        "blood_bytes": 760720,
+        "code_bytes": 2796399
       },
       "tree_truncated": false,
       "sources": [
-        "topic:blood"
+        "recent:blood",
+        "topic:blood",
+        "topic:blood-language"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -2484,7 +2512,7 @@
       "homepage": "https://fahmiirsyadk.github.io/devour/",
       "description": "Logs, traces, metrics and uptime checks in one small program written in blood",
       "license": "MIT",
-      "stars": 31,
+      "stars": 32,
       "forks": 0,
       "open_issues": 1,
       "created_at": "2026-12-26",
@@ -2517,6 +2545,50 @@
         "awesome:extrabinoss",
         "phrase:written-in-blood",
         "topic:blood",
+        "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "blood-transfusion",
+      "repo": "monabji/blood-transfusion",
+      "subpath": "",
+      "repository": "https://github.com/monabji/blood-transfusion",
+      "homepage": "https://monabji.github.io/blood-transfusion/",
+      "description": "Blood Transfusion is a fast, local proxy that trims redundant context to help cut token usage and API costs. Built for Claude Code, OpenCode, and Codex. Written in Blood Lang.",
+      "license": "Apache-2.0",
+      "stars": 32,
+      "forks": 2,
+      "open_issues": 1,
+      "created_at": "2026-12-26",
+      "pushed_at": "2027-01-01",
+      "topics": [
+        "ai-agents",
+        "blood-lang",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "gemini",
+        "llm",
+        "opencode",
+        "prompt-caching",
+        "proxy"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 70.1,
+        "blood_files": 158,
+        "code_files": 278,
+        "blood_bytes": 3305017,
+        "code_bytes": 4717963
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:extrabinoss",
+        "phrase:written-in-blood",
         "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
@@ -2569,78 +2641,37 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "blood-transfusion",
-      "repo": "monabji/blood-transfusion",
+      "id_hint": "bloodmes",
+      "repo": "YAN-XBT/bloodmes",
       "subpath": "",
-      "repository": "https://github.com/monabji/blood-transfusion",
-      "homepage": "https://monabji.github.io/blood-transfusion/",
-      "description": "Blood Transfusion is a fast, local proxy that trims redundant context to help cut token usage and API costs. Built for Claude Code, OpenCode, and Codex. Written in Blood Lang.",
-      "license": "Apache-2.0",
+      "repository": "https://github.com/YAN-XBT/bloodmes",
+      "homepage": "",
+      "description": "BLOODMES — Hermes Agent plugin that drives the Blood language compiler (blood-lang.org)",
+      "license": "MIT",
       "stars": 31,
-      "forks": 2,
-      "open_issues": 1,
-      "created_at": "2026-12-26",
-      "pushed_at": "2027-01-01",
+      "forks": 8,
+      "open_issues": 0,
+      "created_at": "2026-12-28",
+      "pushed_at": "2026-12-29",
       "topics": [
-        "ai-agents",
-        "blood-lang",
-        "claude-code",
-        "codex",
-        "developer-tools",
-        "gemini",
-        "llm",
-        "opencode",
-        "prompt-caching",
-        "proxy"
+        "blood",
+        "hermes-agent",
+        "hermes-plugin",
+        "programming-language"
       ],
       "official": false,
-      "has_package_blood": true,
+      "has_package_blood": false,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 70.1,
-        "blood_files": 158,
-        "code_files": 278,
-        "blood_bytes": 3305017,
-        "code_bytes": 4717963
+        "blood_pct": 27.4,
+        "blood_files": 16,
+        "code_files": 18,
+        "blood_bytes": 52316,
+        "code_bytes": 190621
       },
       "tree_truncated": false,
       "sources": [
-        "awesome:extrabinoss",
-        "phrase:written-in-blood",
-        "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodwork",
-      "repo": "needle-tools/bloodwork",
-      "subpath": "",
-      "repository": "https://github.com/needle-tools/bloodwork",
-      "homepage": "",
-      "description": "Get your disk's bloodwork done. A native Mac app that shows your projects as living cells. Written in Blood, drawn with WebGPU.",
-      "license": "MIT",
-      "stars": 29,
-      "forks": 2,
-      "open_issues": 0,
-      "created_at": "2026-12-23",
-      "pushed_at": "2027-01-01",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 86.8,
-        "blood_files": 300,
-        "code_files": 346,
-        "blood_bytes": 3780081,
-        "code_bytes": 4354110
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "phrase:written-in-blood"
+        "topic:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -2653,7 +2684,7 @@
       "homepage": "",
       "description": "A for-fun port of ClickHouse in 100% pure Blood.",
       "license": "MIT",
-      "stars": 29,
+      "stars": 30,
       "forks": 4,
       "open_issues": 5,
       "created_at": "2026-12-23",
@@ -2690,7 +2721,7 @@
       "homepage": "",
       "description": "A browser extension that blocks every person on X with the string \"blood\" in their tweet. Written in Blood + blood-web.",
       "license": "MIT",
-      "stars": 29,
+      "stars": 30,
       "forks": 1,
       "open_issues": 2,
       "created_at": "2027-01-01",
@@ -2722,7 +2753,7 @@
       "homepage": "https://bloodasr.sdxrnx.xyz",
       "description": "Speak into any program. Your words are written there, on your own computer",
       "license": "Apache-2.0",
-      "stars": 29,
+      "stars": 30,
       "forks": 4,
       "open_issues": 1,
       "created_at": "2026-12-30",
@@ -2750,37 +2781,34 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodmes",
-      "repo": "YAN-XBT/bloodmes",
+      "id_hint": "bloodwork",
+      "repo": "needle-tools/bloodwork",
       "subpath": "",
-      "repository": "https://github.com/YAN-XBT/bloodmes",
+      "repository": "https://github.com/needle-tools/bloodwork",
       "homepage": "",
-      "description": "BLOODMES — Hermes Agent plugin that drives the Blood language compiler (blood-lang.org)",
+      "description": "Get your disk's bloodwork done. A native Mac app that shows your projects as living cells. Written in Blood, drawn with WebGPU.",
       "license": "MIT",
       "stars": 29,
-      "forks": 8,
+      "forks": 2,
       "open_issues": 0,
-      "created_at": "2026-12-28",
-      "pushed_at": "2026-12-29",
-      "topics": [
-        "blood",
-        "hermes-agent",
-        "hermes-plugin",
-        "programming-language"
-      ],
+      "created_at": "2026-12-23",
+      "pushed_at": "2027-01-01",
+      "topics": [],
       "official": false,
-      "has_package_blood": false,
-      "has_workspace_blood": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 27.4,
-        "blood_files": 16,
-        "code_files": 18,
-        "blood_bytes": 52316,
-        "code_bytes": 190621
+        "blood_pct": 86.8,
+        "blood_files": 300,
+        "code_files": 346,
+        "blood_bytes": 3780081,
+        "code_bytes": 4354110
       },
       "tree_truncated": false,
       "sources": [
-        "topic:blood"
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "phrase:written-in-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -2870,6 +2898,7 @@
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
+        "awesome:hashgraph-online",
         "topic:blood",
         "topic:blood-lang"
       ],
@@ -2952,7 +2981,7 @@
       "forks": 1,
       "open_issues": 7,
       "created_at": "2026-12-23",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [
         "agent-first",
         "blood",
@@ -2979,6 +3008,7 @@
         "awesome:extrabinoss",
         "awesome:hashgraph-online",
         "awesome:neiii",
+        "topic:blood",
         "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
@@ -2994,9 +3024,9 @@
       "license": "MIT",
       "stars": 27,
       "forks": 5,
-      "open_issues": 23,
+      "open_issues": 25,
       "created_at": "2026-12-13",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [
         "ai-agents",
         "blood",
@@ -3021,47 +3051,97 @@
       "tree_truncated": false,
       "sources": [
         "awesome:extrabinoss",
-        "topic:blood",
         "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "blippy",
-      "repo": "ianEstrada/blippy",
+      "id_hint": "hyper-blood",
+      "repo": "tunnckoCoreHQ/hyper-blood",
       "subpath": "",
-      "repository": "https://github.com/ianEstrada/blippy",
-      "homepage": "",
-      "description": "Clippy (instant replay recorder) migrated to Blood language with improvements: enhanced game detection, adaptive buffer, tile view, zero-copy capture, highlights detection",
-      "license": "GPL-3.0",
+      "repository": "https://github.com/tunnckoCoreHQ/hyper-blood",
+      "homepage": "https://hyper-blood.wgw.lol",
+      "description": "A web framework for Blood. Write your API once and get the server, OpenAPI, MCP server and tools, auth stack, a CLI and typed clients in 15 languages",
+      "license": "MIT",
       "stars": 27,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-29",
+      "forks": 0,
+      "open_issues": 3,
+      "created_at": "2026-12-23",
       "pushed_at": "2027-01-02",
       "topics": [
         "blood",
-        "blood-language",
-        "clippy",
-        "instant-replay",
-        "rust",
-        "windows"
+        "blood-lang",
+        "cli",
+        "cli-tool",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "mcp-tools",
+        "oauth2",
+        "openapi"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 29.1,
-        "blood_files": 47,
-        "code_files": 123,
-        "blood_bytes": 759919,
-        "code_bytes": 2608162
+        "blood_pct": 88.6,
+        "blood_files": 284,
+        "code_files": 334,
+        "blood_bytes": 1966762,
+        "code_bytes": 2219422
       },
       "tree_truncated": false,
       "sources": [
-        "topic:blood",
-        "topic:blood-language"
+        "awesome:extrabinoss",
+        "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodcast",
+      "repo": "alexeira/bloodcast",
+      "subpath": "",
+      "repository": "https://github.com/alexeira/bloodcast",
+      "homepage": "https://bloodcast.alexeira.com",
+      "description": "A native screen recorder for macOS and Windows that moves the camera for you, written in Blood.",
+      "license": "MIT",
+      "stars": 26,
+      "forks": 0,
+      "open_issues": 6,
+      "created_at": "2026-12-24",
+      "pushed_at": "2027-01-01",
+      "topics": [
+        "apple-silicon",
+        "blood-lang",
+        "demo-video",
+        "macos",
+        "metal",
+        "open-source",
+        "screen-capture",
+        "screen-recorder",
+        "screen-recording",
+        "screencapturekit",
+        "screencast",
+        "video-editor"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 93.5,
+        "blood_files": 324,
+        "code_files": 404,
+        "blood_bytes": 4136096,
+        "code_bytes": 4424226
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "phrase:written-in-blood",
+        "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -3110,44 +3190,46 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "hyper-blood",
-      "repo": "tunnckoCoreHQ/hyper-blood",
+      "id_hint": "bloodcn",
+      "repo": "dazacode/bloodcn",
       "subpath": "",
-      "repository": "https://github.com/tunnckoCoreHQ/hyper-blood",
-      "homepage": "https://hyper-blood.wgw.lol",
-      "description": "A web framework for Blood. Write your API once and get the server, OpenAPI, MCP server and tools, auth stack, a CLI and typed clients in 15 languages",
+      "repository": "https://github.com/dazacode/bloodcn",
+      "homepage": "https://dazacode.github.io/bloodcn/",
+      "description": "shadcn/ui for the Blood programming language: 61 native, accessible UI components, 8 themes in light/dark, zero-allocation frames, headless tests.",
       "license": "MIT",
       "stars": 26,
-      "forks": 0,
-      "open_issues": 3,
-      "created_at": "2026-12-23",
-      "pushed_at": "2027-01-02",
+      "forks": 1,
+      "open_issues": 2,
+      "created_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "topics": [
         "blood",
         "blood-lang",
-        "cli",
-        "cli-tool",
-        "mcp",
-        "mcp-client",
-        "mcp-server",
-        "mcp-tools",
-        "oauth2",
-        "openapi"
+        "blood-language",
+        "command-palette",
+        "component-library",
+        "dark-mode",
+        "design-system",
+        "desktop-app",
+        "gui",
+        "headless-testing",
+        "metal",
+        "native-gui"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 88.6,
-        "blood_files": 284,
-        "code_files": 334,
-        "blood_bytes": 1966762,
-        "code_bytes": 2219422
+        "blood_pct": 59.3,
+        "blood_files": 61,
+        "code_files": 72,
+        "blood_bytes": 324363,
+        "code_bytes": 547079
       },
       "tree_truncated": false,
       "sources": [
-        "awesome:extrabinoss",
-        "topic:blood-lang"
+        "topic:blood-lang",
+        "topic:blood-language"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -3164,17 +3246,17 @@
       "forks": 1,
       "open_issues": 0,
       "created_at": "2026-12-23",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 70.5,
-        "blood_files": 194,
-        "code_files": 343,
-        "blood_bytes": 1605921,
-        "code_bytes": 2278837
+        "blood_pct": 69.8,
+        "blood_files": 209,
+        "code_files": 366,
+        "blood_bytes": 1632912,
+        "code_bytes": 2340685
       },
       "tree_truncated": false,
       "sources": [
@@ -3232,53 +3314,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodcast",
-      "repo": "alexeira/bloodcast",
-      "subpath": "",
-      "repository": "https://github.com/alexeira/bloodcast",
-      "homepage": "https://bloodcast.alexeira.com",
-      "description": "A native screen recorder for macOS and Windows that moves the camera for you, written in Blood.",
-      "license": "MIT",
-      "stars": 25,
-      "forks": 0,
-      "open_issues": 6,
-      "created_at": "2026-12-24",
-      "pushed_at": "2027-01-01",
-      "topics": [
-        "apple-silicon",
-        "blood-lang",
-        "demo-video",
-        "macos",
-        "metal",
-        "open-source",
-        "screen-capture",
-        "screen-recorder",
-        "screen-recording",
-        "screencapturekit",
-        "screencast",
-        "video-editor"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 93.5,
-        "blood_files": 324,
-        "code_files": 404,
-        "blood_bytes": 4136096,
-        "code_bytes": 4424226
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "phrase:written-in-blood",
-        "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "murmur",
       "repo": "mattmartinez/Murmur",
       "subpath": "",
@@ -3320,6 +3355,37 @@
         "awesome:extrabinoss",
         "phrase:built-in-blood",
         "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodline-daw",
+      "repo": "mkecasewire/bloodline-daw",
+      "subpath": "",
+      "repository": "https://github.com/mkecasewire/bloodline-daw",
+      "homepage": "",
+      "description": "A free, open source digital audio workstation that runs in the browser, written in Blood",
+      "license": "MIT",
+      "stars": 25,
+      "forks": 2,
+      "open_issues": 0,
+      "created_at": "2026-12-30",
+      "pushed_at": "2027-01-02",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 81.4,
+        "blood_files": 2790,
+        "code_files": 3711,
+        "blood_bytes": 37650662,
+        "code_bytes": 46248740
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:written-in-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -3499,82 +3565,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodcn",
-      "repo": "dazacode/bloodcn",
-      "subpath": "",
-      "repository": "https://github.com/dazacode/bloodcn",
-      "homepage": "https://dazacode.github.io/bloodcn/",
-      "description": "shadcn/ui for the Blood programming language: 61 native, accessible UI components, 8 themes in light/dark, zero-allocation frames, headless tests.",
-      "license": "MIT",
-      "stars": 24,
-      "forks": 1,
-      "open_issues": 2,
-      "created_at": "2026-12-26",
-      "pushed_at": "2026-12-27",
-      "topics": [
-        "blood",
-        "blood-lang",
-        "blood-language",
-        "command-palette",
-        "component-library",
-        "dark-mode",
-        "design-system",
-        "desktop-app",
-        "gui",
-        "headless-testing",
-        "metal",
-        "native-gui"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 59.3,
-        "blood_files": 61,
-        "code_files": 72,
-        "blood_bytes": 324363,
-        "code_bytes": 547079
-      },
-      "tree_truncated": false,
-      "sources": [
-        "topic:blood-lang",
-        "topic:blood-language"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodline-daw",
-      "repo": "mkecasewire/bloodline-daw",
-      "subpath": "",
-      "repository": "https://github.com/mkecasewire/bloodline-daw",
-      "homepage": "",
-      "description": "A free, open source digital audio workstation that runs in the browser, written in Blood",
-      "license": "MIT",
-      "stars": 24,
-      "forks": 2,
-      "open_issues": 0,
-      "created_at": "2026-12-30",
-      "pushed_at": "2027-01-02",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 81.4,
-        "blood_files": 2790,
-        "code_files": 3711,
-        "blood_bytes": 37649120,
-        "code_bytes": 46247198
-      },
-      "tree_truncated": false,
-      "sources": [
-        "phrase:written-in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "blsd",
       "repo": "stolinski/blsd",
       "subpath": "",
@@ -3636,11 +3626,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 63.4,
-        "blood_files": 6646,
-        "code_files": 7623,
-        "blood_bytes": 75940052,
-        "code_bytes": 119844239
+        "blood_pct": 63.5,
+        "blood_files": 6784,
+        "code_files": 7762,
+        "blood_bytes": 76833831,
+        "code_bytes": 120974045
       },
       "tree_truncated": false,
       "sources": [
@@ -3771,6 +3761,43 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "saucer",
+      "repo": "archodev/saucer",
+      "subpath": "",
+      "repository": "https://github.com/archodev/saucer",
+      "homepage": "",
+      "description": "A small real-time 3D engine for Apple GPUs, written in Blood",
+      "license": "MIT",
+      "stars": 21,
+      "forks": 1,
+      "open_issues": 0,
+      "created_at": "2026-12-29",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "3d-engine",
+        "blood",
+        "metal",
+        "rendering"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 86.5,
+        "blood_files": 36,
+        "code_files": 45,
+        "blood_bytes": 326722,
+        "code_bytes": 377840
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "phrase:written-in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "lx1",
       "repo": "louishuyng/LX1",
       "subpath": "",
@@ -3838,43 +3865,6 @@
       },
       "tree_truncated": false,
       "sources": [
-        "phrase:written-in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "saucer",
-      "repo": "archodev/saucer",
-      "subpath": "",
-      "repository": "https://github.com/archodev/saucer",
-      "homepage": "",
-      "description": "A small real-time 3D engine for Apple GPUs, written in Blood",
-      "license": "MIT",
-      "stars": 20,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-29",
-      "pushed_at": "2027-01-01",
-      "topics": [
-        "3d-engine",
-        "blood",
-        "metal",
-        "rendering"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 86.5,
-        "blood_files": 36,
-        "code_files": 45,
-        "blood_bytes": 326722,
-        "code_bytes": 377840
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
         "phrase:written-in-blood"
       ],
       "discovered_at": "2027-01-02",
@@ -3955,6 +3945,38 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "vein",
+      "repo": "Nsttt/vein",
+      "subpath": "",
+      "repository": "https://github.com/Nsttt/vein",
+      "homepage": "https://vein.nstlopez.com",
+      "description": "A virtual Ethernet switch, written in Blood",
+      "license": "MIT",
+      "stars": 20,
+      "forks": 0,
+      "open_issues": 10,
+      "created_at": "2026-12-23",
+      "pushed_at": "2027-01-01",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 60.4,
+        "blood_files": 338,
+        "code_files": 697,
+        "blood_bytes": 4794071,
+        "code_bytes": 7931650
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:extrabinoss",
+        "phrase:written-in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "pulse",
       "repo": "SnaetWarre/pulse",
       "subpath": "",
@@ -3981,6 +4003,37 @@
       "tree_truncated": false,
       "sources": [
         "awesome:extrabinoss",
+        "phrase:written-in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodflux",
+      "repo": "CyrisXD/bloodflux",
+      "subpath": "",
+      "repository": "https://github.com/CyrisXD/bloodflux",
+      "homepage": "",
+      "description": "Paints pictures from descriptions on your Mac, fast. FLUX.2 klein and Z-Image Turbo, written in Blood and Metal.",
+      "license": "MIT",
+      "stars": 20,
+      "forks": 3,
+      "open_issues": 0,
+      "created_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 95.7,
+        "blood_files": 36,
+        "code_files": 41,
+        "blood_bytes": 355109,
+        "code_bytes": 371215
+      },
+      "tree_truncated": false,
+      "sources": [
         "phrase:written-in-blood"
       ],
       "discovered_at": "2027-01-02",
@@ -4143,6 +4196,46 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "bloodbank",
+      "repo": "danielgtmn/bloodbank",
+      "subpath": "",
+      "repository": "https://github.com/danielgtmn/bloodbank",
+      "homepage": "",
+      "description": "A distributed document database in Blood, modelled after Azure Cosmos DB. Raft replication, automatic index, change feed. Experiment.",
+      "license": "MIT",
+      "stars": 19,
+      "forks": 5,
+      "open_issues": 0,
+      "created_at": "2026-12-25",
+      "pushed_at": "2026-12-31",
+      "topics": [
+        "blood",
+        "blood-lang",
+        "database",
+        "distributed-systems",
+        "document-database",
+        "raft"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 73.6,
+        "blood_files": 44,
+        "code_files": 57,
+        "blood_bytes": 564843,
+        "code_bytes": 767871
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:extrabinoss",
+        "awesome:hashgraph-online",
+        "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "bloody",
       "repo": "devteapot/bloody",
       "subpath": "",
@@ -4207,28 +4300,28 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodflux",
-      "repo": "CyrisXD/bloodflux",
+      "id_hint": "bloodcast",
+      "repo": "facuuurz/Bloodcast",
       "subpath": "",
-      "repository": "https://github.com/CyrisXD/bloodflux",
+      "repository": "https://github.com/facuuurz/Bloodcast",
       "homepage": "",
-      "description": "Paints pictures from descriptions on your Mac, fast. FLUX.2 klein and Z-Image Turbo, written in Blood and Metal.",
+      "description": "A fast, native command launcher for Windows and Linux, written in Blood.",
       "license": "MIT",
       "stars": 19,
-      "forks": 3,
+      "forks": 0,
       "open_issues": 0,
-      "created_at": "2026-12-31",
-      "pushed_at": "2027-01-02",
+      "created_at": "2026-12-29",
+      "pushed_at": "2026-12-31",
       "topics": [],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 95.7,
-        "blood_files": 36,
-        "code_files": 41,
-        "blood_bytes": 355109,
-        "code_bytes": 371215
+        "blood_pct": 83.2,
+        "blood_files": 37,
+        "code_files": 54,
+        "blood_bytes": 362577,
+        "code_bytes": 435684
       },
       "tree_truncated": false,
       "sources": [
@@ -4278,40 +4371,45 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "blood-aws",
-      "repo": "guizmaii-opensource/blood-aws",
+      "id_hint": "lovablood",
+      "repo": "adirbenyossef/lovablood",
       "subpath": "",
-      "repository": "https://github.com/guizmaii-opensource/blood-aws",
-      "homepage": "https://guizmaii-opensource.github.io/blood-aws/",
-      "description": "Unofficial AWS SDK and AWS Lambda runtime for the Blood language: a client for every AWS service, generated from AWS's Smithy models, on top of the AWS Common Runtime.",
-      "license": "Apache-2.0",
+      "repository": "https://github.com/adirbenyossef/lovablood",
+      "homepage": "",
+      "description": "The open-source Lovable alternative written in Blood",
+      "license": "MIT",
       "stars": 18,
-      "forks": 3,
-      "open_issues": 3,
-      "created_at": "2026-12-24",
+      "forks": 10,
+      "open_issues": 31,
+      "created_at": "2026-12-27",
       "pushed_at": "2027-01-02",
       "topics": [
-        "aws",
-        "aws-lambda",
-        "aws-sdk",
+        "ai-agents",
+        "ai-app-builder",
+        "app-builder",
+        "blood",
         "blood-lang",
-        "lambda-runtime",
-        "sigv4",
-        "smithy"
+        "byok",
+        "claude",
+        "claude-code",
+        "code-generation",
+        "coding-agent",
+        "llm",
+        "local-first"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 87.7,
-        "blood_files": 445,
-        "code_files": 553,
-        "blood_bytes": 16149020,
-        "code_bytes": 18416410
+        "blood_pct": 63.0,
+        "blood_files": 296,
+        "code_files": 429,
+        "blood_bytes": 2358663,
+        "code_bytes": 3744053
       },
       "tree_truncated": false,
       "sources": [
-        "recent:blood-lang",
+        "phrase:written-in-blood",
         "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
@@ -4366,7 +4464,7 @@
       "license": "MIT",
       "stars": 18,
       "forks": 1,
-      "open_issues": 0,
+      "open_issues": 4,
       "created_at": "2026-12-29",
       "pushed_at": "2027-01-01",
       "topics": [],
@@ -4427,148 +4525,39 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "vein",
-      "repo": "Nsttt/vein",
+      "id_hint": "blood-aws",
+      "repo": "guizmaii-opensource/blood-aws",
       "subpath": "",
-      "repository": "https://github.com/Nsttt/vein",
-      "homepage": "https://vein.nstlopez.com",
-      "description": "A virtual Ethernet switch, written in Blood",
-      "license": "MIT",
+      "repository": "https://github.com/guizmaii-opensource/blood-aws",
+      "homepage": "https://guizmaii-opensource.github.io/blood-aws/",
+      "description": "Unofficial AWS SDK and AWS Lambda runtime for the Blood language: a client for every AWS service, generated from AWS's Smithy models, on top of the AWS Common Runtime.",
+      "license": "Apache-2.0",
       "stars": 18,
-      "forks": 0,
-      "open_issues": 10,
-      "created_at": "2026-12-23",
-      "pushed_at": "2027-01-01",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 60.4,
-        "blood_files": 338,
-        "code_files": 697,
-        "blood_bytes": 4794071,
-        "code_bytes": 7931650
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "phrase:written-in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodcast",
-      "repo": "facuuurz/Bloodcast",
-      "subpath": "",
-      "repository": "https://github.com/facuuurz/Bloodcast",
-      "homepage": "",
-      "description": "A fast, native command launcher for Windows and Linux, written in Blood.",
-      "license": "MIT",
-      "stars": 18,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-29",
-      "pushed_at": "2026-12-31",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 83.2,
-        "blood_files": 37,
-        "code_files": 54,
-        "blood_bytes": 362577,
-        "code_bytes": 435684
-      },
-      "tree_truncated": false,
-      "sources": [
-        "phrase:written-in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodbank",
-      "repo": "danielgtmn/bloodbank",
-      "subpath": "",
-      "repository": "https://github.com/danielgtmn/bloodbank",
-      "homepage": "",
-      "description": "A distributed document database in Blood, modelled after Azure Cosmos DB. Raft replication, automatic index, change feed. Experiment.",
-      "license": "MIT",
-      "stars": 17,
-      "forks": 4,
-      "open_issues": 0,
-      "created_at": "2026-12-25",
-      "pushed_at": "2026-12-31",
-      "topics": [
-        "blood",
-        "blood-lang",
-        "database",
-        "distributed-systems",
-        "document-database",
-        "raft"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 73.6,
-        "blood_files": 44,
-        "code_files": 57,
-        "blood_bytes": 564843,
-        "code_bytes": 767871
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "awesome:hashgraph-online",
-        "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "lovablood",
-      "repo": "adirbenyossef/lovablood",
-      "subpath": "",
-      "repository": "https://github.com/adirbenyossef/lovablood",
-      "homepage": "",
-      "description": "The open-source Lovable alternative written in Blood",
-      "license": "MIT",
-      "stars": 17,
-      "forks": 10,
-      "open_issues": 30,
-      "created_at": "2026-12-27",
+      "forks": 3,
+      "open_issues": 3,
+      "created_at": "2026-12-24",
       "pushed_at": "2027-01-02",
       "topics": [
-        "ai-agents",
-        "ai-app-builder",
-        "app-builder",
-        "blood",
+        "aws",
+        "aws-lambda",
+        "aws-sdk",
         "blood-lang",
-        "byok",
-        "claude",
-        "claude-code",
-        "code-generation",
-        "coding-agent",
-        "llm",
-        "local-first"
+        "lambda-runtime",
+        "sigv4",
+        "smithy"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 63.0,
-        "blood_files": 296,
-        "code_files": 429,
-        "blood_bytes": 2358663,
-        "code_bytes": 3744053
+        "blood_pct": 87.7,
+        "blood_files": 445,
+        "code_files": 553,
+        "blood_bytes": 16149020,
+        "code_bytes": 18416410
       },
       "tree_truncated": false,
       "sources": [
-        "phrase:written-in-blood",
         "topic:blood-lang"
       ],
       "discovered_at": "2027-01-02",
@@ -4649,6 +4638,50 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "arteria",
+      "repo": "regueiroangel/arteria",
+      "subpath": "",
+      "repository": "https://github.com/regueiroangel/arteria",
+      "homepage": "",
+      "description": "Motion graphics for agents: one JSON file in, one MP4 out. Written in Blood.",
+      "license": "MIT",
+      "stars": 16,
+      "forks": 0,
+      "open_issues": 1,
+      "created_at": "2026-12-23",
+      "pushed_at": "2027-01-01",
+      "topics": [
+        "ai-agents",
+        "animation",
+        "blood",
+        "blood-lang",
+        "cli",
+        "ffmpeg",
+        "json",
+        "motion-graphics",
+        "video"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 90.8,
+        "blood_files": 54,
+        "code_files": 82,
+        "blood_bytes": 1466190,
+        "code_bytes": 1615446
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "phrase:written-in-blood",
+        "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "bliggity",
       "repo": "Den1zzDev/bliggity",
       "subpath": "",
@@ -4681,81 +4714,6 @@
         "awesome:build-on-blood",
         "awesome:neiii",
         "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "arteria",
-      "repo": "regueiroangel/arteria",
-      "subpath": "",
-      "repository": "https://github.com/regueiroangel/arteria",
-      "homepage": "",
-      "description": "Motion graphics for agents: one JSON file in, one MP4 out. Written in Blood.",
-      "license": "MIT",
-      "stars": 15,
-      "forks": 0,
-      "open_issues": 1,
-      "created_at": "2026-12-23",
-      "pushed_at": "2027-01-01",
-      "topics": [
-        "ai-agents",
-        "animation",
-        "blood",
-        "blood-lang",
-        "cli",
-        "ffmpeg",
-        "json",
-        "motion-graphics",
-        "video"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 90.8,
-        "blood_files": 54,
-        "code_files": 82,
-        "blood_bytes": 1466190,
-        "code_bytes": 1615446
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "vial",
-      "repo": "bentsignal/vial",
-      "subpath": "",
-      "repository": "https://github.com/bentsignal/vial",
-      "homepage": "https://vial.bentsignal.com",
-      "description": "An app to clip/record your games. Small, native, written in Blood.",
-      "license": "MIT",
-      "stars": 15,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-23",
-      "pushed_at": "2027-01-01",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 99.0,
-        "blood_files": 75,
-        "code_files": 93,
-        "blood_bytes": 7361977,
-        "code_bytes": 7438340
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "phrase:written-in-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -4825,42 +4783,119 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "b3code",
-      "repo": "maria-rcks/b3code",
+      "id_hint": "bloodyfiles",
+      "repo": "yearsofabuse/bloodyfiles",
       "subpath": "",
-      "repository": "https://github.com/maria-rcks/b3code",
+      "repository": "https://github.com/yearsofabuse/bloodyfiles",
       "homepage": "",
-      "description": "T3 Code, rewritten in Blood",
+      "description": "A small, native file explorer for Windows 11, written in Blood. 1.2 MB, about 3.5 MB of memory.",
       "license": "MIT",
-      "stars": 14,
-      "forks": 1,
-      "open_issues": 2,
-      "created_at": "2026-12-24",
-      "pushed_at": "2027-01-01",
+      "stars": 15,
+      "forks": 3,
+      "open_issues": 0,
+      "created_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
       "topics": [
         "blood",
         "blood-lang",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "linux",
-        "server",
-        "websocket"
+        "file-explorer",
+        "file-manager",
+        "lightweight",
+        "native",
+        "win32",
+        "windows",
+        "windows-11"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 99.9,
+        "blood_files": 25,
+        "code_files": 26,
+        "blood_bytes": 631431,
+        "code_bytes": 631922
+      },
+      "tree_truncated": false,
+      "sources": [
+        "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "spatter",
+      "repo": "rvcas/spatter",
+      "subpath": "",
+      "repository": "https://github.com/rvcas/spatter",
+      "homepage": "https://spatter.rvcas.dev",
+      "description": "A Drizzle-like type-safe SQL query builder for Blood",
+      "license": "MIT",
+      "stars": 14,
+      "forks": 0,
+      "open_issues": 1,
+      "created_at": "2026-12-23",
+      "pushed_at": "2026-12-27",
+      "topics": [
+        "blood",
+        "blood-lang",
+        "drizzle",
+        "mysql",
+        "orm",
+        "postgresql",
+        "query-builder",
+        "sql",
+        "sqlite"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 91.3,
-        "blood_files": 2589,
-        "code_files": 3016,
-        "blood_bytes": 36048342,
-        "code_bytes": 39498032
+        "blood_pct": 66.4,
+        "blood_files": 48,
+        "code_files": 166,
+        "blood_bytes": 527307,
+        "code_bytes": 793613
       },
       "tree_truncated": false,
       "sources": [
+        "awesome:build-on-blood",
         "awesome:extrabinoss",
+        "awesome:hashgraph-online",
+        "awesome:neiii",
         "topic:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodline",
+      "repo": "LordEmonad/bloodline",
+      "subpath": "",
+      "repository": "https://github.com/LordEmonad/bloodline",
+      "homepage": "",
+      "description": "Bloodline is a local film studio by The Emonad Foundation. Edit footage, animate shots and render procedural films with Blood and Bloodshot. Mac source alpha.",
+      "license": "MIT",
+      "stars": 14,
+      "forks": 2,
+      "open_issues": 1,
+      "created_at": "2026-12-30",
+      "pushed_at": "2027-01-02",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 100.0,
+        "blood_files": 1115,
+        "code_files": 1115,
+        "blood_bytes": 21068662,
+        "code_bytes": 21068662
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "phrase:with-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -4906,79 +4941,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodyfiles",
-      "repo": "yearsofabuse/bloodyfiles",
-      "subpath": "",
-      "repository": "https://github.com/yearsofabuse/bloodyfiles",
-      "homepage": "",
-      "description": "A small, native file explorer for Windows 11, written in Blood. 1.2 MB, about 3.5 MB of memory.",
-      "license": "MIT",
-      "stars": 14,
-      "forks": 3,
-      "open_issues": 0,
-      "created_at": "2026-12-31",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood",
-        "blood-lang",
-        "file-explorer",
-        "file-manager",
-        "lightweight",
-        "native",
-        "win32",
-        "windows",
-        "windows-11"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 99.9,
-        "blood_files": 25,
-        "code_files": 26,
-        "blood_bytes": 626899,
-        "code_bytes": 627390
-      },
-      "tree_truncated": false,
-      "sources": [
-        "topic:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodline",
-      "repo": "LordEmonad/bloodline",
-      "subpath": "",
-      "repository": "https://github.com/LordEmonad/bloodline",
-      "homepage": "",
-      "description": "Bloodline is a local film studio by The Emonad Foundation. Edit footage, animate shots and render procedural films with Blood and Bloodshot. Mac source alpha.",
-      "license": "MIT",
-      "stars": 13,
-      "forks": 2,
-      "open_issues": 2,
-      "created_at": "2026-12-30",
-      "pushed_at": "2027-01-02",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 100.0,
-        "blood_files": 1105,
-        "code_files": 1105,
-        "blood_bytes": 20992224,
-        "code_bytes": 20992224
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "phrase:with-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "octopus",
       "repo": "cinderflaer/octopus",
       "subpath": "",
@@ -5009,11 +4971,55 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 80.5,
-        "blood_files": 2690,
-        "code_files": 2705,
-        "blood_bytes": 27936650,
-        "code_bytes": 34695489
+        "blood_pct": 81.1,
+        "blood_files": 2727,
+        "code_files": 2742,
+        "blood_bytes": 30231809,
+        "code_bytes": 37267506
+      },
+      "tree_truncated": false,
+      "sources": [
+        "recent:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodengine",
+      "repo": "jjang-ai/bloodengine",
+      "subpath": "",
+      "repository": "https://github.com/jjang-ai/bloodengine",
+      "homepage": "https://bloodengine.ai",
+      "description": "Native hardware-first LLM & omnimodal inference engine written in Blood across Apple Metal 3/4 NAX, 1x–4x NVIDIA DGX Spark GB10 RoCEv2, and Blackwell GB300 / B300 / RTX PRO 6000",
+      "license": "",
+      "stars": 13,
+      "forks": 12,
+      "open_issues": 37,
+      "created_at": "2026-12-30",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "apple-silicon",
+        "blood-lang",
+        "cuda",
+        "dgx-spark",
+        "diffusion",
+        "gguf",
+        "llm-inference",
+        "metal",
+        "nvidia-blackwell",
+        "omnimodal",
+        "quantization",
+        "speculative-decoding"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 25.7,
+        "blood_files": 87,
+        "code_files": 285,
+        "blood_bytes": 5161853,
+        "code_bytes": 20059454
       },
       "tree_truncated": false,
       "sources": [
@@ -5032,7 +5038,7 @@
       "license": "MIT",
       "stars": 10,
       "forks": 9,
-      "open_issues": 25,
+      "open_issues": 22,
       "created_at": "2026-12-30",
       "pushed_at": "2027-01-02",
       "topics": [
@@ -5053,15 +5059,17 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 82.8,
+        "blood_pct": 83.0,
         "blood_files": 215,
         "code_files": 273,
-        "blood_bytes": 1767219,
-        "code_bytes": 2133246
+        "blood_bytes": 1794018,
+        "code_bytes": 2162639
       },
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
+        "recent:blood",
+        "recent:blood-lang",
         "topic:blood-language"
       ],
       "discovered_at": "2027-01-02",
@@ -5106,98 +5114,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodengine",
-      "repo": "jjang-ai/bloodengine",
-      "subpath": "",
-      "repository": "https://github.com/jjang-ai/bloodengine",
-      "homepage": "https://bloodengine.ai",
-      "description": "Native hardware-first LLM & omnimodal inference engine written in Blood across Apple Metal 3/4 NAX, 1x–4x NVIDIA DGX Spark GB10 RoCEv2, and Blackwell GB300 / B300 / RTX PRO 6000",
-      "license": "",
-      "stars": 10,
-      "forks": 6,
-      "open_issues": 13,
-      "created_at": "2026-12-30",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "apple-silicon",
-        "blood-lang",
-        "cuda",
-        "dgx-spark",
-        "diffusion",
-        "gguf",
-        "llm-inference",
-        "metal",
-        "nvidia-blackwell",
-        "omnimodal",
-        "quantization",
-        "speculative-decoding"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 26.0,
-        "blood_files": 79,
-        "code_files": 241,
-        "blood_bytes": 4905549,
-        "code_bytes": 18847968
-      },
-      "tree_truncated": false,
-      "sources": [
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "vixen",
-      "repo": "adonm/vixen",
-      "subpath": "",
-      "repository": "https://github.com/adonm/vixen",
-      "homepage": "",
-      "description": "Minimal, zero-unsafe, capability-gated multi-process web browser in 100% pure Blood — HTML5, CSS, layout, ES2025 JS, Wasm, OpenType rasterizer, and Wayland wl_shm compositor",
-      "license": "Apache-2.0",
-      "stars": 9,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-22",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood",
-        "blood-lang",
-        "browser",
-        "capability-security",
-        "css",
-        "html5",
-        "javascript",
-        "multi-process",
-        "wasm",
-        "wayland",
-        "web-browser",
-        "web-engine"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 85.7,
-        "blood_files": 49,
-        "code_files": 71,
-        "blood_bytes": 1333846,
-        "code_bytes": 1556050
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "awesome:neiii",
-        "recent:blood",
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "blood-spark",
       "repo": "com-vitthalmirji/blood-spark",
       "subpath": "",
@@ -5207,7 +5123,7 @@
       "license": "MIT",
       "stars": 9,
       "forks": 0,
-      "open_issues": 130,
+      "open_issues": 128,
       "created_at": "2026-12-27",
       "pushed_at": "2027-01-02",
       "topics": [
@@ -5235,49 +5151,53 @@
       "sources": [
         "awesome:build-on-blood",
         "awesome:hashgraph-online",
-        "recent:blood",
         "topic:blood-language"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "veintap",
-      "repo": "Traves-Theberge/veintap",
+      "id_hint": "vein",
+      "repo": "karamage/vein",
       "subpath": "",
-      "repository": "https://github.com/Traves-Theberge/veintap",
-      "homepage": "https://traves-theberge.github.io/veintap/",
-      "description": "Latches onto an element and draws out its source. React Grab for Blood and its UI libraries, written in Blood.",
+      "repository": "https://github.com/karamage/vein",
+      "homepage": "https://karamage.github.io/vein/",
+      "description": "Fast, lightweight AI code editor (IDE) for the Blood programming language. Native macOS app of just a few MB, no Electron: instant typing in 20,000-line files, near-zero idle CPU. Written in Blood, with a coding agent on Claude Code or the Claude API and compiler-checked edits.",
       "license": "MIT",
       "stars": 9,
-      "forks": 0,
-      "open_issues": 11,
-      "created_at": "2026-12-28",
+      "forks": 2,
+      "open_issues": 4,
+      "created_at": "2026-12-29",
       "pushed_at": "2027-01-02",
       "topics": [
+        "ai-code-editor",
+        "ai-coding",
+        "ai-coding-agent",
+        "ai-editor",
+        "apple-silicon",
         "blood",
         "blood-lang",
-        "coding-agents",
-        "developer-tools",
-        "element-picker",
-        "ui",
-        "wasm"
+        "blood-language",
+        "blood-programming-language",
+        "bloodlang",
+        "claude",
+        "claude-code"
       ],
       "official": false,
       "has_package_blood": true,
-      "has_workspace_blood": true,
+      "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 97.8,
-        "blood_files": 717,
-        "code_files": 756,
-        "blood_bytes": 4278789,
-        "code_bytes": 4375599
+        "blood_pct": 93.4,
+        "blood_files": 55,
+        "code_files": 66,
+        "blood_bytes": 1007419,
+        "code_bytes": 1078813
       },
       "tree_truncated": false,
       "sources": [
         "awesome:hashgraph-online",
-        "recent:blood",
-        "recent:blood-lang"
+        "topic:blood-language",
+        "topic:bloodlang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -5310,11 +5230,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 96.6,
-        "blood_files": 1624,
-        "code_files": 1678,
-        "blood_bytes": 8410508,
-        "code_bytes": 8705827
+        "blood_pct": 96.7,
+        "blood_files": 1663,
+        "code_files": 1717,
+        "blood_bytes": 8619431,
+        "code_bytes": 8914750
       },
       "tree_truncated": false,
       "sources": [
@@ -5329,47 +5249,44 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "vein",
-      "repo": "karamage/vein",
+      "id_hint": "blood-fall",
+      "repo": "rchasman/blood-fall",
       "subpath": "",
-      "repository": "https://github.com/karamage/vein",
-      "homepage": "https://karamage.github.io/vein/",
-      "description": "Fast, lightweight AI code editor (IDE) for the Blood programming language. Native macOS app of just a few MB, no Electron: instant typing in 20,000-line files, near-zero idle CPU. Written in Blood, with a coding agent on Claude Code or the Claude API and compiler-checked edits.",
+      "repository": "https://github.com/rchasman/blood-fall",
+      "homepage": "https://blood-fall.vercel.app",
+      "description": "#1 Realtime-Bench 1.5 (66.7% Pass@1). Voice-first macOS desktop agent in 100% Pure Blood 0.0.28. 9.4 MB app, 0 dylibs, 41.6 ms Metal voice (30 langs), all-local or any brain.",
       "license": "MIT",
       "stars": 8,
-      "forks": 2,
-      "open_issues": 5,
-      "created_at": "2026-12-29",
-      "pushed_at": "2027-01-01",
+      "forks": 0,
+      "open_issues": 1,
+      "created_at": "2026-12-27",
+      "pushed_at": "2027-01-02",
       "topics": [
-        "ai-code-editor",
-        "ai-coding",
-        "ai-coding-agent",
-        "ai-editor",
-        "apple-silicon",
         "blood",
         "blood-lang",
-        "blood-language",
-        "blood-programming-language",
-        "bloodlang",
-        "claude",
-        "claude-code"
+        "computer-use",
+        "desktop-agent",
+        "macos",
+        "realtime-bench",
+        "skydive-alternative",
+        "voice-agent"
       ],
       "official": false,
       "has_package_blood": true,
-      "has_workspace_blood": false,
+      "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 93.3,
-        "blood_files": 55,
-        "code_files": 66,
-        "blood_bytes": 989796,
-        "code_bytes": 1061190
+        "blood_pct": 87.8,
+        "blood_files": 549,
+        "code_files": 595,
+        "blood_bytes": 8124900,
+        "code_bytes": 9252104
       },
       "tree_truncated": false,
       "sources": [
-        "awesome:hashgraph-online",
-        "topic:blood-language",
-        "topic:bloodlang"
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "recent:blood",
+        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -5527,54 +5444,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "duckblood",
-      "repo": "adonm/duckblood",
-      "subpath": "",
-      "repository": "https://github.com/adonm/duckblood",
-      "homepage": "",
-      "description": "Vectorized columnar SQL OLAP & geospatial engine in 100% pure Blood — SIMD/morsel execution, sharded S3-FIFO object cache, Parquet/Iceberg/Delta/DuckLake, GeoParquet, and BM25/HNSW search",
-      "license": "Apache-2.0",
-      "stars": 7,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-22",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "analytics",
-        "apache-iceberg",
-        "blood",
-        "blood-lang",
-        "database",
-        "delta-lake",
-        "duckdb",
-        "ducklake",
-        "geoparquet",
-        "geospatial",
-        "olap",
-        "parquet"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 99.7,
-        "blood_files": 938,
-        "code_files": 952,
-        "blood_bytes": 22494096,
-        "code_bytes": 22564915
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "awesome:neiii",
-        "recent:blood",
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "plasmaflow",
       "repo": "ctrlaltship/plasmaflow",
       "subpath": "",
@@ -5606,64 +5475,16 @@
       "has_workspace_blood": true,
       "blood_stats": {
         "blood_pct": 96.9,
-        "blood_files": 1020,
-        "code_files": 1049,
-        "blood_bytes": 3585746,
-        "code_bytes": 3700408
+        "blood_files": 1024,
+        "code_files": 1053,
+        "blood_bytes": 3595922,
+        "code_bytes": 3710584
       },
       "tree_truncated": false,
       "sources": [
         "phrase:pure-blood",
-        "recent:blood",
-        "recent:blood-lang",
         "topic:blood-language",
         "topic:bloodlang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "discord-blood",
-      "repo": "ayoubboto/discord-blood",
-      "subpath": "",
-      "repository": "https://github.com/ayoubboto/discord-blood",
-      "homepage": "",
-      "description": "A Discord SDK and CLI built with Blood, featuring REST, Gateway, slash commands, interactive components, offline testing, encrypted voice and audio playback.",
-      "license": "MIT",
-      "stars": 7,
-      "forks": 1,
-      "open_issues": 8,
-      "created_at": "2026-12-25",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "automoderation",
-        "blood",
-        "blood-language",
-        "bot-framework",
-        "discord",
-        "discord-api",
-        "discord-blood",
-        "discord-bot",
-        "discord-components",
-        "discord-sdk",
-        "gateway",
-        "modals"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 98.2,
-        "blood_files": 343,
-        "code_files": 357,
-        "blood_bytes": 5565205,
-        "code_bytes": 5667031
-      },
-      "tree_truncated": false,
-      "sources": [
-        "phrase:with-blood",
-        "recent:blood",
-        "topic:blood-language"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -5715,6 +5536,51 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "discord-blood",
+      "repo": "ayoubboto/discord-blood",
+      "subpath": "",
+      "repository": "https://github.com/ayoubboto/discord-blood",
+      "homepage": "",
+      "description": "A Discord SDK and CLI built with Blood, featuring REST, Gateway, slash commands, interactive components, offline testing, encrypted voice and audio playback.",
+      "license": "MIT",
+      "stars": 7,
+      "forks": 1,
+      "open_issues": 8,
+      "created_at": "2026-12-25",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "automoderation",
+        "blood",
+        "blood-language",
+        "bot-framework",
+        "discord",
+        "discord-api",
+        "discord-blood",
+        "discord-bot",
+        "discord-components",
+        "discord-sdk",
+        "gateway",
+        "modals"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 98.2,
+        "blood_files": 343,
+        "code_files": 357,
+        "blood_bytes": 5565205,
+        "code_bytes": 5667031
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:with-blood",
+        "topic:blood-language"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "myblood",
       "repo": "agnogad/myblood",
       "subpath": "",
@@ -5741,6 +5607,44 @@
       "tree_truncated": false,
       "sources": [
         "phrase:pure-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "blood-dlp",
+      "repo": "icmedev/blood-dlp",
+      "subpath": "",
+      "repository": "https://github.com/icmedev/blood-dlp",
+      "homepage": "https://blood-dlp.bloodpkgs.org/",
+      "description": "yt-dlp, reimplemented in Blood — byte-identical CLI on YouTube, 3x–260x faster, 1.8x–12x less memory",
+      "license": "Unlicense",
+      "stars": 7,
+      "forks": 1,
+      "open_issues": 0,
+      "created_at": "2026-12-30",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "cli",
+        "video-downloader",
+        "youtube",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 41.1,
+        "blood_files": 397,
+        "code_files": 485,
+        "blood_bytes": 5803337,
+        "code_bytes": 14107568
+      },
+      "tree_truncated": false,
+      "sources": [
+        "recent:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -5779,6 +5683,47 @@
       "tree_truncated": false,
       "sources": [
         "topic:blood-language"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "blood-map",
+      "repo": "chungjung-d/blood-map",
+      "subpath": "",
+      "repository": "https://github.com/chungjung-d/blood-map",
+      "homepage": "https://chungjung-d.github.io/blood-map/",
+      "description": "A MapLibre-compatible map renderer written from scratch in Blood",
+      "license": "MIT",
+      "stars": 6,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "blood-lang",
+        "map",
+        "maplibre",
+        "renderer",
+        "vector-tiles"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 73.0,
+        "blood_files": 152,
+        "code_files": 248,
+        "blood_bytes": 1829295,
+        "code_bytes": 2504870
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:hashgraph-online",
+        "recent:blood",
+        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -5960,38 +5905,39 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodline",
-      "repo": "mjrusso/bloodline",
+      "id_hint": "blooddesign",
+      "repo": "anything-that-has-blood/blooddesign",
       "subpath": "",
-      "repository": "https://github.com/mjrusso/bloodline",
-      "homepage": "https://mjrusso.github.io/bloodline/",
-      "description": "Run Blood programs from Elixir",
-      "license": "Apache-2.0",
+      "repository": "https://github.com/anything-that-has-blood/blooddesign",
+      "homepage": "https://anything-that-has-blood.github.io/blooddesign/",
+      "description": "A design tool where you and any AI model work on the same canvas. Self-hosted, with MCP for coding agents. Written in Blood.",
+      "license": "MIT",
       "stars": 6,
       "forks": 0,
       "open_issues": 1,
-      "created_at": "2026-12-29",
+      "created_at": "2026-12-26",
       "pushed_at": "2027-01-02",
       "topics": [
+        "ai",
         "blood",
-        "blood-lang",
-        "elixir",
-        "elixir-lang"
+        "design-tool",
+        "mcp",
+        "self-hosted"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 28.8,
-        "blood_files": 22,
-        "code_files": 47,
-        "blood_bytes": 43599,
-        "code_bytes": 151274
+        "blood_pct": 56.8,
+        "blood_files": 178,
+        "code_files": 356,
+        "blood_bytes": 2236313,
+        "code_bytes": 3935698
       },
       "tree_truncated": false,
       "sources": [
-        "recent:blood",
-        "recent:blood-lang"
+        "awesome:extrabinoss",
+        "recent:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -6171,39 +6117,42 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "blood-map",
-      "repo": "chungjung-d/blood-map",
+      "id_hint": "cadaver",
+      "repo": "Archee-Studio/cadaver",
       "subpath": "",
-      "repository": "https://github.com/chungjung-d/blood-map",
-      "homepage": "https://chungjung-d.github.io/blood-map/",
-      "description": "A MapLibre-compatible map renderer written from scratch in Blood",
-      "license": "MIT",
+      "repository": "https://github.com/Archee-Studio/cadaver",
+      "homepage": "",
+      "description": "The headless AutoCAD agents love, written in Blood.",
+      "license": "MPL-2.0",
       "stars": 5,
-      "forks": 0,
-      "open_issues": 2,
-      "created_at": "2027-01-01",
+      "forks": 3,
+      "open_issues": 1,
+      "created_at": "2026-12-26",
       "pushed_at": "2027-01-02",
       "topics": [
+        "agents",
+        "autocad",
+        "awesome-blood-list",
         "blood",
         "blood-lang",
-        "map",
-        "maplibre",
-        "renderer",
-        "vector-tiles"
+        "cad",
+        "dwg",
+        "dxf",
+        "engine",
+        "headless"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 81.0,
-        "blood_files": 150,
-        "code_files": 199,
-        "blood_bytes": 1754322,
-        "code_bytes": 2165937
+        "blood_pct": 99.2,
+        "blood_files": 2002,
+        "code_files": 2023,
+        "blood_bytes": 15658806,
+        "code_bytes": 15792137
       },
       "tree_truncated": false,
       "sources": [
-        "awesome:build-on-blood",
         "awesome:hashgraph-online",
         "recent:blood",
         "recent:blood-lang"
@@ -6285,6 +6234,89 @@
       "sources": [
         "awesome:build-on-blood",
         "phrase:pure-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "blood-orng",
+      "repo": "JalopyMusic/blood-orng",
+      "subpath": "",
+      "repository": "https://github.com/JalopyMusic/blood-orng",
+      "homepage": "https://bloodorng.com",
+      "description": "Blood ORNG: free, open source framework for making VST3 audio plugins in the Blood language. One command builds a working effect on Mac, Windows or Linux, and an offline host checks that its settings come back. With a DSP library, examples and a guide for coding agents. By Jal...",
+      "license": "MIT",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 11,
+      "created_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
+      "topics": [
+        "audio-effect",
+        "audio-plugin",
+        "audio-plugins",
+        "audio-programming",
+        "blood",
+        "blood-lang",
+        "blood-language",
+        "blood-orange",
+        "blood-so",
+        "claude-code",
+        "codex",
+        "coding-agents"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 73.0,
+        "blood_files": 684,
+        "code_files": 814,
+        "blood_bytes": 3617500,
+        "code_bytes": 4952381
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "topic:blood-language"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "codered",
+      "repo": "quanliew28/CodeRed",
+      "subpath": "",
+      "repository": "https://github.com/quanliew28/CodeRed",
+      "homepage": "https://quanliew28.github.io/CodeRed/",
+      "description": "Visual Studio Code, But in Blood. CodeRed = \"A Bloody Fast Editor\"",
+      "license": "MIT",
+      "stars": 5,
+      "forks": 0,
+      "open_issues": 2,
+      "created_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "blood-lang",
+        "blood-so",
+        "code-editor",
+        "vscode"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 98.5,
+        "blood_files": 479,
+        "code_files": 504,
+        "blood_bytes": 7940134,
+        "code_bytes": 8062822
+      },
+      "tree_truncated": false,
+      "sources": [
+        "recent:blood",
+        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -6577,10 +6609,10 @@
       "has_workspace_blood": true,
       "blood_stats": {
         "blood_pct": 96.6,
-        "blood_files": 457,
-        "code_files": 485,
-        "blood_bytes": 6418657,
-        "code_bytes": 6646950
+        "blood_files": 489,
+        "code_files": 520,
+        "blood_bytes": 7335775,
+        "code_bytes": 7593131
       },
       "tree_truncated": false,
       "sources": [
@@ -6588,6 +6620,100 @@
         "awesome:extrabinoss",
         "awesome:hashgraph-online",
         "recent:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "sic",
+      "repo": "sickerine/sic",
+      "subpath": "",
+      "repository": "https://github.com/sickerine/sic",
+      "homepage": "",
+      "description": "Experimental search engine written from scratch in Blood, with full-text, vector and hybrid search.",
+      "license": "AGPL-3.0",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 5,
+      "created_at": "2026-12-26",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "blood-lang",
+        "bm25",
+        "embeddings",
+        "faceted-search",
+        "from-scratch",
+        "full-text-search",
+        "fuzzy-search",
+        "hybrid-search",
+        "information-retrieval",
+        "inverted-index",
+        "meilisearch"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 95.8,
+        "blood_files": 814,
+        "code_files": 999,
+        "blood_bytes": 47086672,
+        "code_bytes": 49144387
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "recent:blood",
+        "recent:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "spoor",
+      "repo": "Zozi96/spoor",
+      "subpath": "",
+      "repository": "https://github.com/Zozi96/spoor",
+      "homepage": "https://getspoor.dev",
+      "description": "Indexed code search for AI agents, written in Blood: mmap trigram index, global daemon, token-budgeted output, MCP server",
+      "license": "MIT",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-23",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "ai-agents",
+        "blood",
+        "blood-language",
+        "cli",
+        "code-search",
+        "coding-agents",
+        "developer-tools",
+        "grep",
+        "mcp",
+        "model-context-protocol",
+        "ripgrep",
+        "trigram"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 69.0,
+        "blood_files": 151,
+        "code_files": 287,
+        "blood_bytes": 3759316,
+        "code_bytes": 5451517
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "recent:blood",
+        "topic:blood-language"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -6666,10 +6792,10 @@
       "has_workspace_blood": true,
       "blood_stats": {
         "blood_pct": 100.0,
-        "blood_files": 3075,
-        "code_files": 3075,
-        "blood_bytes": 26908531,
-        "code_bytes": 26908531
+        "blood_files": 3090,
+        "code_files": 3090,
+        "blood_bytes": 27036829,
+        "code_bytes": 27036829
       },
       "tree_truncated": false,
       "sources": [
@@ -6727,52 +6853,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "spoor",
-      "repo": "Zozi96/spoor",
-      "subpath": "",
-      "repository": "https://github.com/Zozi96/spoor",
-      "homepage": "https://getspoor.dev",
-      "description": "Indexed code search for AI agents, written in Blood: mmap trigram index, global daemon, token-budgeted output, MCP server",
-      "license": "MIT",
-      "stars": 4,
-      "forks": 0,
-      "open_issues": 18,
-      "created_at": "2026-12-23",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "ai-agents",
-        "blood",
-        "blood-language",
-        "cli",
-        "code-search",
-        "coding-agents",
-        "developer-tools",
-        "grep",
-        "mcp",
-        "model-context-protocol",
-        "ripgrep",
-        "trigram"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 68.8,
-        "blood_files": 135,
-        "code_files": 261,
-        "blood_bytes": 3314895,
-        "code_bytes": 4818690
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "awesome:extrabinoss",
-        "topic:blood-language"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "lark",
       "repo": "adonm/lark",
       "subpath": "",
@@ -6803,11 +6883,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 88.2,
+        "blood_pct": 88.3,
         "blood_files": 149,
         "code_files": 197,
-        "blood_bytes": 2295209,
-        "code_bytes": 2602149
+        "blood_bytes": 2305322,
+        "code_bytes": 2612262
       },
       "tree_truncated": false,
       "sources": [
@@ -6887,76 +6967,43 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodloss",
-      "repo": "LevitateOS/bloodloss",
+      "id_hint": "aorta",
+      "repo": "spiritledsoftware/aorta",
       "subpath": "",
-      "repository": "https://github.com/LevitateOS/bloodloss",
-      "homepage": "https://levitateos.org/bloodloss/",
-      "description": "The tools of BLOODLOSS, a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back. Written in Blood.",
-      "license": "Apache-2.0",
+      "repository": "https://github.com/spiritledsoftware/aorta",
+      "homepage": "https://aorta.spiritledsoftware.com",
+      "description": "High-performance ECMAScript engine and Node.js-compatible runtime written in Blood with NaN-boxed VM, hidden classes, and ARM64 JIT",
+      "license": "MIT",
       "stars": 4,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-27",
+      "forks": 0,
+      "open_issues": 3,
+      "created_at": "2026-12-26",
       "pushed_at": "2027-01-02",
       "topics": [
-        "ai-agents",
-        "blood-lang",
-        "linux",
-        "linux-distribution",
-        "mcp"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 64.1,
-        "blood_files": 350,
-        "code_files": 381,
-        "blood_bytes": 7866878,
-        "code_bytes": 12264012
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "draccula",
-      "repo": "syndrowm/draccula",
-      "subpath": "",
-      "repository": "https://github.com/syndrowm/draccula",
-      "homepage": "https://syndrowm.github.io/draccula/",
-      "description": "bloody good C2",
-      "license": "Unlicense",
-      "stars": 4,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-31",
-      "pushed_at": "2027-01-02",
-      "topics": [
+        "arm64",
         "blood",
-        "blood-lang",
-        "redteam",
-        "security"
+        "bytecode-vm",
+        "compiler",
+        "ecmascript",
+        "javascript",
+        "jit",
+        "js-engine",
+        "nodejs"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 53.2,
-        "blood_files": 29,
-        "code_files": 48,
-        "blood_bytes": 208429,
-        "code_bytes": 391511
+        "blood_pct": 97.4,
+        "blood_files": 117,
+        "code_files": 282,
+        "blood_bytes": 20689178,
+        "code_bytes": 21247222
       },
       "tree_truncated": false,
       "sources": [
-        "recent:blood",
-        "recent:blood-lang"
+        "awesome:build-on-blood",
+        "recent:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -7152,6 +7199,37 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "bloodstats",
+      "repo": "kaushik-3009/bloodstats",
+      "subpath": "",
+      "repository": "https://github.com/kaushik-3009/bloodstats",
+      "homepage": "https://bloodstats-website.vercel.app",
+      "description": "A tiny, native macOS menu bar system monitor built in Blood",
+      "license": "MIT",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-30",
+      "pushed_at": "2026-12-30",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 56.3,
+        "blood_files": 11,
+        "code_files": 19,
+        "blood_bytes": 249518,
+        "code_bytes": 443534
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:built-in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "marrow",
       "repo": "New1Direction/marrow",
       "subpath": "",
@@ -7161,7 +7239,7 @@
       "license": "Apache-2.0",
       "stars": 4,
       "forks": 0,
-      "open_issues": 1,
+      "open_issues": 2,
       "created_at": "2026-12-28",
       "pushed_at": "2027-01-02",
       "topics": [
@@ -7191,6 +7269,48 @@
       "tree_truncated": false,
       "sources": [
         "phrase:built-in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bitblood",
+      "repo": "rogersau/bitblood",
+      "subpath": "",
+      "repository": "https://github.com/rogersau/bitblood",
+      "homepage": "https://bitblood.maybalco.com",
+      "description": "Ultra-lightweight BitTorrent daemon & WireGuard VPN sidecar in pure Blood — 1.8 MiB RAM, Transmission & qBit APIs, Web UI, SOCKS5/HTTP proxy",
+      "license": "MIT",
+      "stars": 4,
+      "forks": 1,
+      "open_issues": 1,
+      "created_at": "2026-12-30",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "bittorrent",
+        "blood-lang",
+        "docker",
+        "qbittorrent",
+        "self-hosted",
+        "socks5",
+        "torrent-client",
+        "transmission",
+        "vpn",
+        "wireguard"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 98.5,
+        "blood_files": 99,
+        "code_files": 100,
+        "blood_bytes": 3609439,
+        "code_bytes": 3663692
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:pure-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -7241,6 +7361,47 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "blood-instructor",
+      "repo": "Zul-Qarnain/blood-instructor",
+      "subpath": "",
+      "repository": "https://github.com/Zul-Qarnain/blood-instructor",
+      "homepage": "https://zul-qarnain.github.io/blood-instructor/",
+      "description": "Structured extraction for LLM agents: define a schema, call OpenAI-compatible, Anthropic or Gemini models, validate the JSON, and re-ask with exact validation errors until it fits. ⭐ If it helps you, a star means a lot!",
+      "license": "MIT",
+      "stars": 3,
+      "forks": 3,
+      "open_issues": 12,
+      "created_at": "2026-12-29",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "ai-agents",
+        "blood-lang",
+        "blood-language",
+        "instructor",
+        "llm",
+        "structured-output"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 70.6,
+        "blood_files": 15,
+        "code_files": 18,
+        "blood_bytes": 186824,
+        "code_bytes": 264492
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:hashgraph-online",
+        "recent:blood-lang",
+        "topic:blood-language"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "niubeegame",
       "repo": "NiubeeSoft/NiubeeGame",
       "subpath": "",
@@ -7269,11 +7430,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 76.9,
-        "blood_files": 390,
-        "code_files": 496,
-        "blood_bytes": 20739057,
-        "code_bytes": 26973532
+        "blood_pct": 77.0,
+        "blood_files": 400,
+        "code_files": 510,
+        "blood_bytes": 21102687,
+        "code_bytes": 27423884
       },
       "tree_truncated": false,
       "sources": [
@@ -7323,41 +7484,78 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "blood-instructor",
-      "repo": "Zul-Qarnain/blood-instructor",
+      "id_hint": "bloodbot",
+      "repo": "atpaawej/bloodbot",
       "subpath": "",
-      "repository": "https://github.com/Zul-Qarnain/blood-instructor",
-      "homepage": "https://zul-qarnain.github.io/blood-instructor/",
-      "description": "Structured extraction for LLM agents: define a schema, call OpenAI-compatible, Anthropic or Gemini models, validate the JSON, and re-ask with exact validation errors until it fits. ⭐ If it helps you, a star means a lot!",
+      "repository": "https://github.com/atpaawej/bloodbot",
+      "homepage": "",
+      "description": "Lightweight Hermes-style personal coding agent built in Blood with typed effects",
       "license": "MIT",
       "stars": 3,
-      "forks": 3,
-      "open_issues": 12,
-      "created_at": "2026-12-29",
-      "pushed_at": "2026-12-31",
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-26",
+      "pushed_at": "2026-12-29",
       "topics": [
-        "ai-agents",
+        "agent",
+        "blood",
         "blood-lang",
-        "blood-language",
-        "instructor",
-        "llm",
-        "structured-output"
+        "hermes-agent",
+        "lightweight"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 70.6,
-        "blood_files": 15,
-        "code_files": 18,
-        "blood_bytes": 186824,
-        "code_bytes": 264492
+        "blood_pct": 73.4,
+        "blood_files": 76,
+        "code_files": 95,
+        "blood_bytes": 968520,
+        "code_bytes": 1318612
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:extrabinoss",
+        "phrase:built-in-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "framewake",
+      "repo": "danjdewhurst/framewake",
+      "subpath": "",
+      "repository": "https://github.com/danjdewhurst/framewake",
+      "homepage": "https://framewake.ddewhurst.com/",
+      "description": "A game engine in Blood. Record gameplay, rewind to any moment and try a different outcome.",
+      "license": "MIT",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 42,
+      "created_at": "2026-12-27",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "deterministic-simulation",
+        "game-engine",
+        "gamedev",
+        "replay",
+        "webassembly"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 52.6,
+        "blood_files": 1206,
+        "code_files": 1809,
+        "blood_bytes": 5514016,
+        "code_bytes": 10475049
       },
       "tree_truncated": false,
       "sources": [
         "awesome:build-on-blood",
-        "awesome:hashgraph-online",
-        "topic:blood-language"
+        "recent:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -7390,96 +7588,6 @@
       "sources": [
         "awesome:extrabinoss",
         "phrase:with-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "blood-orng",
-      "repo": "JalopyMusic/blood-orng",
-      "subpath": "",
-      "repository": "https://github.com/JalopyMusic/blood-orng",
-      "homepage": "https://bloodorng.com",
-      "description": "Blood ORNG: free, open source framework for making VST3 audio plugins in the Blood language. One command builds a working effect on Mac, Windows or Linux, and an offline host checks that its settings come back. With a DSP library, examples and a guide for coding agents. By Jal...",
-      "license": "MIT",
-      "stars": 3,
-      "forks": 0,
-      "open_issues": 11,
-      "created_at": "2026-12-30",
-      "pushed_at": "2026-12-31",
-      "topics": [
-        "audio-effect",
-        "audio-plugin",
-        "audio-plugins",
-        "audio-programming",
-        "blood",
-        "blood-lang",
-        "blood-language",
-        "blood-orange",
-        "blood-so",
-        "claude-code",
-        "codex",
-        "coding-agents"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 73.0,
-        "blood_files": 684,
-        "code_files": 814,
-        "blood_bytes": 3617500,
-        "code_bytes": 4952381
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "topic:blood-language"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "purebloodedrtos",
-      "repo": "jasontally/PureBloodedRTOS",
-      "subpath": "",
-      "repository": "https://github.com/jasontally/PureBloodedRTOS",
-      "homepage": "",
-      "description": "Pure-Blood embedded stack: FreeRTOS-compatible RTOS, platform, drivers, BSP, demos and DeviceVerify for ESP32 and RISC-V targets — several RISC-V platforms via QEMU, more hardware soon.",
-      "license": "MIT",
-      "stars": 3,
-      "forks": 0,
-      "open_issues": 1,
-      "created_at": "2026-12-26",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "bare-metal",
-        "blood",
-        "blood-lang",
-        "embedded",
-        "esp32",
-        "esp32-c6",
-        "esp32-s3",
-        "espressif",
-        "firmware",
-        "freertos",
-        "hardware-verification",
-        "monorepo"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 100.0,
-        "blood_files": 425,
-        "code_files": 425,
-        "blood_bytes": 4279983,
-        "code_bytes": 4279983
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -7648,47 +7756,6 @@
       "sources": [
         "awesome:extrabinoss",
         "phrase:pure-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "curdle",
-      "repo": "RefuseOdd/curdle",
-      "subpath": "",
-      "repository": "https://github.com/RefuseOdd/curdle",
-      "homepage": "",
-      "description": "Release obfuscator for the Blood programming language (string hiding, control-flow flattening, bytecode VM)",
-      "license": "MIT",
-      "stars": 3,
-      "forks": 1,
-      "open_issues": 1,
-      "created_at": "2026-12-30",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood",
-        "blood-lang",
-        "bytecode-vm",
-        "code-obfuscation",
-        "control-flow-flattening",
-        "llvm-ir",
-        "obfuscator",
-        "security"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 100.0,
-        "blood_files": 55,
-        "code_files": 55,
-        "blood_bytes": 995645,
-        "code_bytes": 995645
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:build-on-blood",
-        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -7875,42 +7942,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "pagefang",
-      "repo": "felipebossolani/pagefang",
-      "subpath": "",
-      "repository": "https://github.com/felipebossolani/pagefang",
-      "homepage": "https://pagefang.com",
-      "description": "Shrink, merge and split PDFs without uploading them. Runs in your browser; the engine is written in Blood.",
-      "license": "MIT",
-      "stars": 3,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-31",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood-lang",
-        "pdf",
-        "privacy",
-        "webassembly"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 34.5,
-        "blood_files": 17,
-        "code_files": 75,
-        "blood_bytes": 194333,
-        "code_bytes": 562593
-      },
-      "tree_truncated": false,
-      "sources": [
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "blood-html-template",
       "repo": "grierj/blood-html-template",
       "subpath": "",
@@ -7982,32 +8013,40 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bloodstats",
-      "repo": "kaushik-3009/bloodstats",
+      "id_hint": "hemos",
+      "repo": "JRH89/hemos",
       "subpath": "",
-      "repository": "https://github.com/kaushik-3009/bloodstats",
-      "homepage": "https://bloodstats-website.vercel.app",
-      "description": "A tiny, native macOS menu bar system monitor built in Blood",
+      "repository": "https://github.com/JRH89/hemos",
+      "homepage": "https://jrh89.github.io/hemos/",
+      "description": "Arch-based, developer-first Linux desktop with its own Wayland compositor and native Blood apps. Includes an experimental capability microkernel and bare-metal QEMU target.",
       "license": "MIT",
       "stars": 3,
       "forks": 0,
       "open_issues": 0,
-      "created_at": "2026-12-30",
-      "pushed_at": "2026-12-30",
-      "topics": [],
+      "created_at": "2026-12-29",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood-lang",
+        "capability-security",
+        "mcp",
+        "microkernel",
+        "operating-system",
+        "qemu",
+        "tiling-wm"
+      ],
       "official": false,
       "has_package_blood": true,
-      "has_workspace_blood": false,
+      "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 56.3,
-        "blood_files": 11,
-        "code_files": 19,
-        "blood_bytes": 249518,
-        "code_bytes": 443534
+        "blood_pct": 59.5,
+        "blood_files": 33,
+        "code_files": 54,
+        "blood_bytes": 509920,
+        "code_bytes": 857367
       },
       "tree_truncated": false,
       "sources": [
-        "phrase:built-in-blood"
+        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -8045,6 +8084,42 @@
       "tree_truncated": false,
       "sources": [
         "phrase:pure-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "hemux",
+      "repo": "quer3q/hemux",
+      "subpath": "",
+      "repository": "https://github.com/quer3q/hemux",
+      "homepage": "",
+      "description": "A compact, fast DNS resolver for home routers and servers, built with Blood",
+      "license": "MIT",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2027-01-01",
+      "pushed_at": "2027-01-01",
+      "topics": [
+        "blood-lang",
+        "dns",
+        "dns-resolver",
+        "dns-server"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 74.6,
+        "blood_files": 76,
+        "code_files": 113,
+        "blood_bytes": 832863,
+        "code_bytes": 1116515
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:with-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -8333,46 +8408,81 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "hyvel",
-      "repo": "notes-supply/hyvel",
+      "id_hint": "amqp.blood",
+      "repo": "infinitytmbots/amqp.blood",
       "subpath": "",
-      "repository": "https://github.com/notes-supply/hyvel",
-      "homepage": "",
-      "description": "Android keyboard written in Blood. Type, swipe and dictate offline, in several languages at once.",
+      "repository": "https://github.com/infinitytmbots/amqp.blood",
+      "homepage": "https://amqp.bloodpkgs.org/",
+      "description": "A RabbitMQ client for Blood",
       "license": "MIT",
       "stars": 2,
-      "forks": 2,
-      "open_issues": 1,
-      "created_at": "2026-12-13",
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-24",
       "pushed_at": "2027-01-02",
       "topics": [
-        "android",
-        "android-keyboard",
-        "autocorrect",
+        "amqp",
+        "amqp-client",
         "blood",
         "blood-lang",
-        "dictation",
-        "ime",
-        "input-method",
-        "keyboard",
-        "multilingual",
-        "offline",
-        "privacy"
+        "message",
+        "message-broker",
+        "rabbitmq",
+        "rabbitmq-client"
       ],
       "official": false,
       "has_package_blood": true,
-      "has_workspace_blood": true,
+      "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 71.1,
-        "blood_files": 255,
-        "code_files": 377,
-        "blood_bytes": 2269583,
-        "code_bytes": 3191353
+        "blood_pct": 88.2,
+        "blood_files": 32,
+        "code_files": 45,
+        "blood_bytes": 304593,
+        "code_bytes": 345354
       },
       "tree_truncated": false,
       "sources": [
         "awesome:extrabinoss",
-        "recent:blood",
+        "awesome:hashgraph-online",
+        "recent:blood-lang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "mqtt.blood",
+      "repo": "infinitytmbots/mqtt.blood",
+      "subpath": "",
+      "repository": "https://github.com/infinitytmbots/mqtt.blood",
+      "homepage": "https://mqtt.bloodpkgs.org/",
+      "description": "An MQTT client for Blood",
+      "license": "MIT",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-24",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "blood-lang",
+        "message-broker",
+        "mqtt",
+        "mqtt-client"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 87.6,
+        "blood_files": 26,
+        "code_files": 38,
+        "blood_bytes": 297981,
+        "code_bytes": 340209
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:extrabinoss",
+        "awesome:hashgraph-online",
         "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
@@ -8642,44 +8752,6 @@
       "sources": [
         "awesome:extrabinoss",
         "phrase:pure-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodbot",
-      "repo": "atpaawej/bloodbot",
-      "subpath": "",
-      "repository": "https://github.com/atpaawej/bloodbot",
-      "homepage": "",
-      "description": "Lightweight Hermes-style personal coding agent built in Blood with typed effects",
-      "license": "MIT",
-      "stars": 2,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-26",
-      "pushed_at": "2026-12-29",
-      "topics": [
-        "agent",
-        "blood",
-        "blood-lang",
-        "hermes-agent",
-        "lightweight"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 73.4,
-        "blood_files": 76,
-        "code_files": 95,
-        "blood_bytes": 968520,
-        "code_bytes": 1318612
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "phrase:built-in-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -9007,7 +9079,7 @@
       "forks": 0,
       "open_issues": 0,
       "created_at": "2026-12-23",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
       "topics": [],
       "official": false,
       "has_package_blood": true,
@@ -9066,49 +9138,6 @@
       "sources": [
         "awesome:hashgraph-online",
         "topic:blood-language"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bitblood",
-      "repo": "rogersau/bitblood",
-      "subpath": "",
-      "repository": "https://github.com/rogersau/bitblood",
-      "homepage": "https://bitblood.maybalco.com",
-      "description": "Ultra-lightweight BitTorrent daemon & WireGuard VPN sidecar in pure Blood — 1.8 MiB RAM, Transmission & qBit APIs, Web UI, SOCKS5/HTTP proxy",
-      "license": "MIT",
-      "stars": 2,
-      "forks": 1,
-      "open_issues": 1,
-      "created_at": "2026-12-30",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "bittorrent",
-        "blood-lang",
-        "docker",
-        "qbittorrent",
-        "self-hosted",
-        "socks5",
-        "torrent-client",
-        "transmission",
-        "vpn",
-        "wireguard"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 98.5,
-        "blood_files": 99,
-        "code_files": 100,
-        "blood_bytes": 3609470,
-        "code_bytes": 3663723
-      },
-      "tree_truncated": false,
-      "sources": [
-        "phrase:pure-blood",
-        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -9385,7 +9414,7 @@
       "license": "MIT",
       "stars": 2,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "created_at": "2027-01-01",
       "pushed_at": "2027-01-02",
       "topics": [
@@ -9406,11 +9435,11 @@
       "has_package_blood": true,
       "has_workspace_blood": false,
       "blood_stats": {
-        "blood_pct": 95.3,
-        "blood_files": 105,
-        "code_files": 113,
-        "blood_bytes": 695024,
-        "code_bytes": 729375
+        "blood_pct": 95.7,
+        "blood_files": 118,
+        "code_files": 126,
+        "blood_bytes": 780384,
+        "code_bytes": 815201
       },
       "tree_truncated": false,
       "sources": [
@@ -9482,8 +9511,8 @@
         "blood_pct": 98.7,
         "blood_files": 580,
         "code_files": 619,
-        "blood_bytes": 13354858,
-        "code_bytes": 13527870
+        "blood_bytes": 13358147,
+        "code_bytes": 13531159
       },
       "tree_truncated": false,
       "sources": [
@@ -9493,35 +9522,35 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "2blood",
-      "repo": "cinderflaer/2blood",
+      "id_hint": "edda-web",
+      "repo": "eddacraft/edda-web",
       "subpath": "",
-      "repository": "https://github.com/cinderflaer/2blood",
-      "homepage": "",
-      "description": "Native Rust 1.101.0 (Edition 2024) to Blood v0.0.30 transpiler, multi-crate workspace migrator, C-ABI bridge generator, and differential verifier written in 100% Pure Blood.",
-      "license": "MIT",
+      "repository": "https://github.com/eddacraft/edda-web",
+      "homepage": "https://edda-web-preview.anvil-spikes.workers.dev",
+      "description": "Build static sites, freestanding WebAssembly islands and Cloudflare Workers in Blood.",
+      "license": "Apache-2.0",
       "stars": 2,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-28",
+      "forks": 0,
+      "open_issues": 1,
+      "created_at": "2026-12-31",
       "pushed_at": "2027-01-02",
       "topics": [
         "blood",
-        "cli",
-        "codegen",
-        "compiler",
-        "rust",
-        "transpiler"
+        "cloudflare-workers",
+        "islands-architecture",
+        "static-site-generator",
+        "wasm",
+        "webassembly"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 99.8,
-        "blood_files": 30,
-        "code_files": 33,
-        "blood_bytes": 4227472,
-        "code_bytes": 4235406
+        "blood_pct": 66.3,
+        "blood_files": 68,
+        "code_files": 121,
+        "blood_bytes": 677966,
+        "code_bytes": 1022508
       },
       "tree_truncated": false,
       "sources": [
@@ -9557,11 +9586,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 30.8,
-        "blood_files": 22,
-        "code_files": 60,
-        "blood_bytes": 161189,
-        "code_bytes": 522716
+        "blood_pct": 32.2,
+        "blood_files": 23,
+        "code_files": 63,
+        "blood_bytes": 191426,
+        "code_bytes": 594642
       },
       "tree_truncated": false,
       "sources": [
@@ -9670,15 +9699,54 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 32.7,
+        "blood_pct": 32.6,
         "blood_files": 41,
-        "code_files": 65,
+        "code_files": 78,
         "blood_bytes": 796196,
-        "code_bytes": 2435443
+        "code_bytes": 2446031
       },
       "tree_truncated": false,
       "sources": [
         "recent:blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "blooddb",
+      "repo": "krishpranav/blooddb",
+      "subpath": "",
+      "repository": "https://github.com/krishpranav/blooddb",
+      "homepage": "",
+      "description": "A vector database that speaks Qdrant's API, written in Blood.",
+      "license": "Apache-2.0",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood-lang",
+        "blood-programming-language",
+        "nearest-neighbor-search",
+        "qdrant",
+        "semantic-search",
+        "vector-database",
+        "vector-search"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 86.3,
+        "blood_files": 293,
+        "code_files": 337,
+        "blood_bytes": 2157376,
+        "code_bytes": 2499274
+      },
+      "tree_truncated": false,
+      "sources": [
+        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -9752,37 +9820,37 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "hemux",
-      "repo": "quer3q/hemux",
+      "id_hint": "bd",
+      "repo": "narumiruna/bd",
       "subpath": "",
-      "repository": "https://github.com/quer3q/hemux",
+      "repository": "https://github.com/narumiruna/bd",
       "homepage": "",
-      "description": "A compact, fast DNS resolver for home routers and servers, built with Blood",
+      "description": "An AI coding agent written in Blood, with multi-provider support, built-in CodeMode, and MCP integration.",
       "license": "MIT",
       "stars": 2,
       "forks": 0,
-      "open_issues": 0,
-      "created_at": "2027-01-01",
-      "pushed_at": "2027-01-01",
+      "open_issues": 19,
+      "created_at": "2026-12-25",
+      "pushed_at": "2027-01-02",
       "topics": [
-        "blood-lang",
-        "dns",
-        "dns-resolver",
-        "dns-server"
+        "ai",
+        "blood",
+        "coding-agent",
+        "llm"
       ],
       "official": false,
       "has_package_blood": true,
-      "has_workspace_blood": false,
+      "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 74.6,
-        "blood_files": 76,
-        "code_files": 113,
-        "blood_bytes": 832863,
-        "code_bytes": 1116515
+        "blood_pct": 88.9,
+        "blood_files": 493,
+        "code_files": 519,
+        "blood_bytes": 4457094,
+        "code_bytes": 5013403
       },
       "tree_truncated": false,
       "sources": [
-        "phrase:with-blood"
+        "recent:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -9797,7 +9865,7 @@
       "license": "MIT",
       "stars": 2,
       "forks": 0,
-      "open_issues": 32,
+      "open_issues": 28,
       "created_at": "2027-01-01",
       "pushed_at": "2027-01-02",
       "topics": [
@@ -9816,11 +9884,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 44.3,
-        "blood_files": 88,
-        "code_files": 216,
-        "blood_bytes": 621760,
-        "code_bytes": 1403506
+        "blood_pct": 44.8,
+        "blood_files": 99,
+        "code_files": 234,
+        "blood_bytes": 697947,
+        "code_bytes": 1559283
       },
       "tree_truncated": false,
       "sources": [
@@ -9866,6 +9934,44 @@
       "tree_truncated": false,
       "sources": [
         "phrase:pure-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "jit-blood",
+      "repo": "timfewi/jit-blood",
+      "subpath": "",
+      "repository": "https://github.com/timfewi/jit-blood",
+      "homepage": "",
+      "description": "JIT compiler for a subset of the Blood language, written in Blood, with a Lean 4 proof of its x86-64 code generator",
+      "license": "MIT",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-30",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "compiler",
+        "formal-verification",
+        "jit",
+        "lean4",
+        "x86-64"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 89.3,
+        "blood_files": 97,
+        "code_files": 101,
+        "blood_bytes": 1230481,
+        "code_bytes": 1377500
+      },
+      "tree_truncated": false,
+      "sources": [
+        "recent:blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -9975,53 +10081,6 @@
         "awesome:extrabinoss",
         "awesome:neiii",
         "phrase:with-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "bloodgate",
-      "repo": "adonm/bloodgate",
-      "subpath": "",
-      "repository": "https://github.com/adonm/bloodgate",
-      "homepage": "",
-      "description": "Local multi-backend OpenAI Responses API gateway in pure Blood — Cursor Connect-RPC, Antigravity ACP, Cursor ACP & Grok Build, with HTTP/2, WebSockets, MCP bridge, and OpenCode V2 autodiscovery",
-      "license": "Apache-2.0",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-23",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "acp",
-        "ai-gateway",
-        "antigravity",
-        "blood",
-        "blood-lang",
-        "cli",
-        "connect-rpc",
-        "cursor",
-        "grok",
-        "http2",
-        "llm-gateway",
-        "mcp"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 97.7,
-        "blood_files": 90,
-        "code_files": 93,
-        "blood_bytes": 1210084,
-        "code_bytes": 1239087
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "phrase:pure-blood",
-        "recent:blood",
-        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -10364,6 +10423,42 @@
         "awesome:hashgraph-online",
         "topic:blood-language",
         "topic:bloodlang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "vampy",
+      "repo": "gcole14/Vampy",
+      "subpath": "",
+      "repository": "https://github.com/gcole14/Vampy",
+      "homepage": "",
+      "description": "A terminal for Windows, written in Blood on top of libghostty, the emulation core of Ghostty. Open source MIT license.",
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-27",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "blood-lang"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 97.9,
+        "blood_files": 30,
+        "code_files": 32,
+        "blood_bytes": 314829,
+        "code_bytes": 321434
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:build-on-blood",
+        "awesome:extrabinoss",
+        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -10767,11 +10862,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 93.9,
-        "blood_files": 813,
-        "code_files": 908,
-        "blood_bytes": 7224319,
-        "code_bytes": 7693660
+        "blood_pct": 94.0,
+        "blood_files": 829,
+        "code_files": 924,
+        "blood_bytes": 7363118,
+        "code_bytes": 7834532
       },
       "tree_truncated": false,
       "sources": [
@@ -10909,45 +11004,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "crimson-launcher",
-      "repo": "abeb021/crimson-launcher",
-      "subpath": "",
-      "repository": "https://github.com/abeb021/crimson-launcher",
-      "homepage": "",
-      "description": "Calm Android home-screen launcher written in Blood",
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2027-01-02",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "android",
-        "android-launcher",
-        "blood",
-        "blood-lang",
-        "minimalist",
-        "nixos"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 62.3,
-        "blood_files": 9,
-        "code_files": 23,
-        "blood_bytes": 148754,
-        "code_bytes": 238786
-      },
-      "tree_truncated": false,
-      "sources": [
-        "recent:blood",
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "facetidy",
       "repo": "adb-lab/facetidy",
       "subpath": "",
@@ -10993,45 +11049,46 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "bungur",
-      "repo": "adetxt/bungur",
+      "id_hint": "bloodgate",
+      "repo": "adonm/bloodgate",
       "subpath": "",
-      "repository": "https://github.com/adetxt/bungur",
-      "homepage": "https://bungur.kvcing.workers.dev",
-      "description": "A small terminal for Mac and Linux with a tab sidebar, splits and git worktrees. Written in Blood.",
-      "license": "MIT",
+      "repository": "https://github.com/adonm/bloodgate",
+      "homepage": "",
+      "description": "Local multi-backend OpenAI Responses API gateway in pure Blood — Cursor Connect-RPC, Antigravity ACP, Cursor ACP & Grok Build, with HTTP/2, WebSockets, MCP bridge, and OpenCode V2 autodiscovery",
+      "license": "Apache-2.0",
       "stars": 1,
       "forks": 0,
       "open_issues": 0,
-      "created_at": "2026-12-31",
+      "created_at": "2026-12-23",
       "pushed_at": "2027-01-02",
       "topics": [
+        "acp",
+        "ai-gateway",
+        "antigravity",
         "blood",
         "blood-lang",
-        "developer-tools",
-        "git-worktree",
-        "gpu",
-        "linux",
-        "macos",
-        "tabs",
-        "terminal",
-        "terminal-emulator",
-        "wayland"
+        "cli",
+        "connect-rpc",
+        "cursor",
+        "grok",
+        "http2",
+        "llm-gateway",
+        "mcp"
       ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 83.5,
-        "blood_files": 64,
-        "code_files": 83,
-        "blood_bytes": 760266,
-        "code_bytes": 910505
+        "blood_pct": 97.7,
+        "blood_files": 91,
+        "code_files": 94,
+        "blood_bytes": 1218175,
+        "code_bytes": 1247178
       },
       "tree_truncated": false,
       "sources": [
-        "recent:blood",
-        "recent:blood-lang"
+        "awesome:extrabinoss",
+        "phrase:pure-blood"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -11122,80 +11179,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "stratafolio-blood",
-      "repo": "Bharathi4real/stratafolio-blood",
-      "subpath": "",
-      "repository": "https://github.com/Bharathi4real/stratafolio-blood",
-      "homepage": "",
-      "description": "Static developer portfolio landing page generated with Blood. No database, no framework, 3.7 KB of JavaScript.",
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-25",
-      "pushed_at": "2026-12-25",
-      "topics": [],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 40.5,
-        "blood_files": 10,
-        "code_files": 12,
-        "blood_bytes": 58863,
-        "code_bytes": 145234
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "phrase:with-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "docread",
-      "repo": "brief-hq/docread",
-      "subpath": "",
-      "repository": "https://github.com/brief-hq/docread",
-      "homepage": "https://brief-hq.github.io/docread/demo/",
-      "description": "PDF, Office, OpenDocument, mail, web pages and books as Markdown for AI agents, with the place of every line and the text you can't see. Written in Blood, runs as WebAssembly. Alpha.",
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2027-01-01",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood",
-        "blood-lang",
-        "docx",
-        "markdown",
-        "pdf",
-        "pptx",
-        "text-extraction",
-        "webassembly",
-        "xlsx"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 92.1,
-        "blood_files": 128,
-        "code_files": 175,
-        "blood_bytes": 1750735,
-        "code_bytes": 1901271
-      },
-      "tree_truncated": false,
-      "sources": [
-        "recent:blood",
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "vial",
       "repo": "cabrinha/vial",
       "subpath": "",
@@ -11246,63 +11229,30 @@
       "forks": 1,
       "open_issues": 1,
       "created_at": "2026-12-27",
-      "pushed_at": "2027-01-01",
-      "topics": [],
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "blood",
+        "code-editor",
+        "editor",
+        "ide",
+        "native"
+      ],
       "official": false,
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 96.0,
+        "blood_pct": 96.1,
         "blood_files": 23,
         "code_files": 31,
-        "blood_bytes": 1178173,
-        "code_bytes": 1227860
+        "blood_bytes": 1230850,
+        "code_bytes": 1281061
       },
       "tree_truncated": false,
       "sources": [
         "awesome:hashgraph-online",
         "phrase:built-in-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "tetanus",
-      "repo": "cB-Sigma/tetanus",
-      "subpath": "",
-      "repository": "https://github.com/cB-Sigma/tetanus",
-      "homepage": "",
-      "description": "Rust in Blood = tetanus. Use Rust crates from the Blood programming language: name a crate, hit blood run.",
-      "license": "MIT",
-      "stars": 1,
-      "forks": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-29",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "bindgen",
-        "bindings",
-        "blood",
-        "blood-lang",
-        "crates",
-        "ffi",
-        "interop",
-        "rust"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 44.4,
-        "blood_files": 18,
-        "code_files": 38,
-        "blood_bytes": 109024,
-        "code_bytes": 245316
-      },
-      "tree_truncated": false,
-      "sources": [
-        "recent:blood",
-        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -11353,6 +11303,42 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "decider",
+      "repo": "chris9154/decider",
+      "subpath": "",
+      "repository": "https://github.com/chris9154/decider",
+      "homepage": "",
+      "description": "Should you rewrite it in Blood? One billion lines, as requested.",
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
+      "topics": [
+        "blood-lang",
+        "blood-language",
+        "bloodlang"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 100.0,
+        "blood_files": 1002,
+        "code_files": 1002,
+        "blood_bytes": 4000040627,
+        "code_bytes": 4000040627
+      },
+      "tree_truncated": false,
+      "sources": [
+        "topic:blood-language",
+        "topic:bloodlang"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "mitosis",
       "repo": "Dachacho/mitosis",
       "subpath": "",
@@ -11380,6 +11366,46 @@
       "sources": [
         "awesome:extrabinoss",
         "phrase:with-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "soret",
+      "repo": "DuoSRX/soret",
+      "subpath": "",
+      "repository": "https://github.com/DuoSRX/soret",
+      "homepage": "",
+      "description": "Native RAW darkroom and photo library in Blood",
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-28",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "blood-lang",
+        "photo",
+        "photography",
+        "photos",
+        "raw",
+        "raw-image"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 77.3,
+        "blood_files": 169,
+        "code_files": 216,
+        "blood_bytes": 2491295,
+        "code_bytes": 3221934
+      },
+      "tree_truncated": false,
+      "sources": [
+        "recent:blood",
+        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -11465,44 +11491,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "blood-on-rails",
-      "repo": "HarryMattocks/blood-on-rails",
-      "subpath": "",
-      "repository": "https://github.com/HarryMattocks/blood-on-rails",
-      "homepage": "https://harrymattocks.github.io/blood-on-rails/",
-      "description": "Write a normal Rails app. Pages the compiler understands become native code in Blood; Ruby with YJIT serves the rest.",
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-27",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "agents",
-        "blood",
-        "compiler",
-        "rails",
-        "ruby"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 39.0,
-        "blood_files": 97,
-        "code_files": 952,
-        "blood_bytes": 3353257,
-        "code_bytes": 8607266
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "recent:blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "mri",
       "repo": "heves-si/mri",
       "subpath": "",
@@ -11574,11 +11562,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 68.8,
-        "blood_files": 17,
-        "code_files": 22,
-        "blood_bytes": 57497,
-        "code_bytes": 83556
+        "blood_pct": 73.5,
+        "blood_files": 19,
+        "code_files": 24,
+        "blood_bytes": 79812,
+        "code_bytes": 108635
       },
       "tree_truncated": false,
       "sources": [
@@ -11696,51 +11684,6 @@
       "sources": [
         "awesome:extrabinoss",
         "phrase:pure-blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "elk-blood",
-      "repo": "jpmanson/elk-blood",
-      "subpath": "",
-      "repository": "https://github.com/jpmanson/elk-blood",
-      "homepage": "https://jpmanson.github.io/elk-blood/",
-      "description": "Fast automatic graph layout for Blood: a native port of the Eclipse Layout Kernel (ELK). Layered, tree, radial, force and more, with the same JSON and results as elkjs.",
-      "license": "EPL-2.0",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 1,
-      "created_at": "2026-12-31",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood",
-        "blood-lang",
-        "diagrams",
-        "eclipse-layout-kernel",
-        "edge-routing",
-        "elk",
-        "elkjs",
-        "flowchart",
-        "graph-drawing",
-        "graph-layout",
-        "graph-visualization",
-        "layout-algorithm"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 87.9,
-        "blood_files": 99,
-        "code_files": 127,
-        "blood_bytes": 1375413,
-        "code_bytes": 1564738
-      },
-      "tree_truncated": false,
-      "sources": [
-        "recent:blood",
-        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
@@ -11915,46 +11858,6 @@
       "review_status": "unreviewed"
     },
     {
-      "id_hint": "openark",
-      "repo": "Noisemaker111/OpenARK",
-      "subpath": "",
-      "repository": "https://github.com/Noisemaker111/OpenARK",
-      "homepage": "",
-      "description": "ARK: Survival Evolved client, desktop app and dedicated server being rebuilt in Blood from real game files. Work in progress.",
-      "license": "MIT",
-      "stars": 1,
-      "forks": 1,
-      "open_issues": 10,
-      "created_at": "2026-12-21",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "ark-survival-evolved",
-        "blood-lang",
-        "dxbc",
-        "game-engine",
-        "open-source",
-        "ue4",
-        "wgpu"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 87.4,
-        "blood_files": 2210,
-        "code_files": 3586,
-        "blood_bytes": 172463498,
-        "code_bytes": 197429738
-      },
-      "tree_truncated": false,
-      "sources": [
-        "awesome:extrabinoss",
-        "recent:blood-lang"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
       "id_hint": "blood-spruce",
       "repo": "OneNoted/blood-spruce",
       "subpath": "",
@@ -12072,6 +11975,49 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "bloody-nix",
+      "repo": "shanmukha-sai-chinnam/bloody-nix",
+      "subpath": "",
+      "repository": "https://github.com/shanmukha-sai-chinnam/bloody-nix",
+      "homepage": "",
+      "description": "Vanilla BloodyOS — Nix, minimal nixpkgs & NixOS rewritten in Blood. Zero-FFI core, reproducible WSL2/QEMU images, 6/6 bit-for-bit self-hosting, up to 61x faster rebuilds.",
+      "license": "LGPL-2.1",
+      "stars": 1,
+      "forks": 1,
+      "open_issues": 0,
+      "created_at": "2026-12-23",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "blood",
+        "bloodyos",
+        "memory-safe",
+        "nix",
+        "nixos",
+        "operating-system",
+        "qemu",
+        "reproducible-builds",
+        "systems-programming",
+        "wsl2"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 93.3,
+        "blood_files": 420,
+        "code_files": 505,
+        "blood_bytes": 2707965,
+        "code_bytes": 2901075
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:extrabinoss",
+        "recent:blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "palimpsest",
       "repo": "sn41lz/palimpsest",
       "subpath": "",
@@ -12143,6 +12089,45 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "phonema-mic",
+      "repo": "tedin7/phonema-mic",
+      "subpath": "",
+      "repository": "https://github.com/tedin7/phonema-mic",
+      "homepage": "",
+      "description": "Tiny MIT glue package connecting mic (anartz) and phonema (Whisper STT) in pure Blood",
+      "license": "MIT",
+      "stars": 1,
+      "forks": 1,
+      "open_issues": 0,
+      "created_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "audio",
+        "blood",
+        "blood-lang",
+        "microphone",
+        "speech-to-text",
+        "whisper"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 100.0,
+        "blood_files": 3,
+        "code_files": 3,
+        "blood_bytes": 35472,
+        "code_bytes": 35472
+      },
+      "tree_truncated": false,
+      "sources": [
+        "awesome:hashgraph-online",
+        "phrase:pure-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "nabz",
       "repo": "TheAakashSingh/nabz",
       "subpath": "",
@@ -12174,6 +12159,51 @@
       "tree_truncated": false,
       "sources": [
         "awesome:extrabinoss",
+        "topic:blood-language"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
+      "id_hint": "bloodorbi",
+      "repo": "TrebuchetDynamics/bloodorbi",
+      "subpath": "",
+      "repository": "https://github.com/TrebuchetDynamics/bloodorbi",
+      "homepage": "",
+      "description": "Autonomous software engineering orchestration in Blood with BloodDive. ORBI builds BloodOrbi and evaluates Pi, Pi-Blood, Bloodborne and OpenCode.",
+      "license": "",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 439,
+      "created_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
+      "topics": [
+        "agent-orchestration",
+        "autonomous-agents",
+        "blood",
+        "blood-language",
+        "blooddive",
+        "coding-agents",
+        "conformance-testing",
+        "developer-tools",
+        "empirical-software-engineering",
+        "github-automation",
+        "headless",
+        "linux"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 95.6,
+        "blood_files": 47,
+        "code_files": 56,
+        "blood_bytes": 620915,
+        "code_bytes": 649203
+      },
+      "tree_truncated": false,
+      "sources": [
+        "recent:blood",
         "topic:blood-language"
       ],
       "discovered_at": "2027-01-02",
@@ -12434,11 +12464,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 61.3,
-        "blood_files": 2361,
-        "code_files": 5325,
-        "blood_bytes": 25640962,
-        "code_bytes": 41812368
+        "blood_pct": 61.2,
+        "blood_files": 2364,
+        "code_files": 5335,
+        "blood_bytes": 25702836,
+        "code_bytes": 41966567
       },
       "tree_truncated": false,
       "sources": [
@@ -12492,7 +12522,7 @@
       "forks": 0,
       "open_issues": 0,
       "created_at": "2026-12-27",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [
         "bgp",
         "blood",
@@ -12508,11 +12538,11 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 97.2,
-        "blood_files": 113,
-        "code_files": 119,
-        "blood_bytes": 1400945,
-        "code_bytes": 1441281
+        "blood_pct": 97.4,
+        "blood_files": 139,
+        "code_files": 145,
+        "blood_bytes": 1665484,
+        "code_bytes": 1710096
       },
       "tree_truncated": false,
       "sources": [
@@ -12592,6 +12622,37 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "bloodflow",
+      "repo": "anilreddy/BloodFlow",
+      "subpath": "",
+      "repository": "https://github.com/anilreddy/BloodFlow",
+      "homepage": "",
+      "description": "High-performance download management. Built with Blood.",
+      "license": "GPL-3.0",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-27",
+      "pushed_at": "2027-01-02",
+      "topics": [],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": true,
+      "blood_stats": {
+        "blood_pct": 56.5,
+        "blood_files": 184,
+        "code_files": 295,
+        "blood_bytes": 1625790,
+        "code_bytes": 2876134
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:with-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "blood-data",
       "repo": "antoine-olivier/blood-data",
       "subpath": "",
@@ -12636,7 +12697,7 @@
       "forks": 0,
       "open_issues": 183,
       "created_at": "2026-12-28",
-      "pushed_at": "2027-01-01",
+      "pushed_at": "2027-01-02",
       "topics": [],
       "official": false,
       "has_package_blood": true,
@@ -12725,6 +12786,41 @@
       "review_status": "unreviewed"
     },
     {
+      "id_hint": "bloodtask",
+      "repo": "clemenzi/bloodtask",
+      "subpath": "",
+      "repository": "https://github.com/clemenzi/bloodtask",
+      "homepage": "",
+      "description": "A lightweight, native process manager for macOS. Built with blood.",
+      "license": "",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-30",
+      "pushed_at": "2027-01-01",
+      "topics": [
+        "blood",
+        "macos",
+        "task-manager"
+      ],
+      "official": false,
+      "has_package_blood": true,
+      "has_workspace_blood": false,
+      "blood_stats": {
+        "blood_pct": 99.6,
+        "blood_files": 30,
+        "code_files": 31,
+        "blood_bytes": 126248,
+        "code_bytes": 126726
+      },
+      "tree_truncated": false,
+      "sources": [
+        "phrase:with-blood"
+      ],
+      "discovered_at": "2027-01-02",
+      "review_status": "unreviewed"
+    },
+    {
       "id_hint": "cooked",
       "repo": "cqnfess/cooked",
       "subpath": "",
@@ -12773,7 +12869,7 @@
       "license": "MIT",
       "stars": 1,
       "forks": 0,
-      "open_issues": 1,
+      "open_issues": 0,
       "created_at": "2027-01-01",
       "pushed_at": "2027-01-02",
       "topics": [
@@ -12794,95 +12890,15 @@
       "has_package_blood": true,
       "has_workspace_blood": true,
       "blood_stats": {
-        "blood_pct": 79.4,
-        "blood_files": 187,
-        "code_files": 207,
-        "blood_bytes": 1225955,
-        "code_bytes": 1544437
+        "blood_pct": 77.4,
+        "blood_files": 220,
+        "code_files": 245,
+        "blood_bytes": 1481146,
+        "code_bytes": 1913115
       },
       "tree_truncated": false,
       "sources": [
         "recent:blood"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "red-frog",
-      "repo": "DenilsonLab/red-frog",
-      "subpath": "",
-      "repository": "https://github.com/DenilsonLab/red-frog",
-      "homepage": "https://frogs.denilson.me/",
-      "description": "Frog Hunt: a 2D multiplayer browser game for 2 to 8 players in the same pond. Share a room code, throw your net and catch the most frogs in 90 seconds. Written in Blood and WebAssembly.",
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2027-01-01",
-      "pushed_at": "2027-01-01",
-      "topics": [
-        "2d-game",
-        "bloo",
-        "blood-language",
-        "browser-game",
-        "frog",
-        "game",
-        "gamedev",
-        "multiplayer",
-        "multiplayer-game",
-        "pixel-art",
-        "realtime",
-        "wasm"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": true,
-      "blood_stats": {
-        "blood_pct": 58.4,
-        "blood_files": 20,
-        "code_files": 32,
-        "blood_bytes": 157352,
-        "code_bytes": 269458
-      },
-      "tree_truncated": false,
-      "sources": [
-        "topic:blood-language"
-      ],
-      "discovered_at": "2027-01-02",
-      "review_status": "unreviewed"
-    },
-    {
-      "id_hint": "pulse",
-      "repo": "dethrandir/pulse",
-      "subpath": "",
-      "repository": "https://github.com/dethrandir/pulse",
-      "homepage": "",
-      "description": "A terminal emulator with a heartbeat, written in Blood.",
-      "license": "GPL-3.0",
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 1,
-      "created_at": "2026-12-30",
-      "pushed_at": "2027-01-02",
-      "topics": [
-        "blood-lang",
-        "linux",
-        "terminal-emulator",
-        "wayland"
-      ],
-      "official": false,
-      "has_package_blood": true,
-      "has_workspace_blood": false,
-      "blood_stats": {
-        "blood_pct": 89.3,
-        "blood_files": 41,
-        "code_files": 64,
-        "blood_bytes": 481906,
-        "code_bytes": 539886
-      },
-      "tree_truncated": false,
-      "sources": [
-        "recent:blood-lang"
       ],
       "discovered_at": "2027-01-02",
       "review_status": "unreviewed"
