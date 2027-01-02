@@ -2,6 +2,7 @@
 /// Holds catalog types, deterministic search/feature ranking, and `transfuse` incumbent matching.
 Package {
     name: "bloodbank_core"
+    version: "0.2.1-alpha"
     src: "."
     caps: []
     batches: [

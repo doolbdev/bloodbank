@@ -13,8 +13,8 @@ jobs:
     name: Validate registry, CSP, palette, and static catalog
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.13"
       - name: Check manifests and generated outputs
@@ -37,7 +37,7 @@ jobs:
           fi
       - name: Sanity-check SVGs under site/icons and site/badge
         run: |
-          if grep -rniE '<script|foreignObject|javascript:|on[a-z]+=' site/icons/*.svg site/badge.svg site/badge/*.svg site/badge/apps/*.svg site/badge/pill/*.svg site/badge/purity/*.svg site/badge/stars/*.svg site/badge/specimen/*.svg site/badge/pulse/*.svg site/badge/vial/*.svg site/badge/ticket/*.svg site/catalog-chart.svg; then
+          if grep -rniE '<script|foreignObject|javascript:|on[a-z]+=' site/icons/*.svg site/badge.svg site/badge/*.svg site/badge/apps/*.svg site/badge/pill/*.svg site/badge/purity/*.svg site/badge/stars/*.svg site/badge/specimen/*.svg site/badge/pulse/*.svg site/badge/vial/*.svg site/badge/ticket/*.svg site/catalog-chart.svg site/stars-chart.svg site/purity-chart.svg; then
             echo "Unsafe SVG construct found"
             exit 1
           fi
@@ -47,7 +47,7 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ vars.ENABLE_BLOOD_CI == 'true' }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: DeterminateSystems/nix-installer-action@v23
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: DeterminateSystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa # v23
       - name: Build and verify BloodBank via flake
         run: nix flake check
