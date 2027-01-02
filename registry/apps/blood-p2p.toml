@@ -1,0 +1,12 @@
+id = "blood-p2p"
+name = "blood-p2p"
+repository = "https://github.com/anomalyco/blood-p2p"
+category = "library"
+kind = "library"
+description = "Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers"
+license = "MIT"
+stars = 90
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

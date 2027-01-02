@@ -1,0 +1,13 @@
+id = "backplane-ecad"
+name = "Backplane-eCAD"
+repository = "https://github.com/BackplaneWorks/Backplane-eCAD"
+homepage = "https://github.com/BackplaneWorks/Backplane"
+category = "desktop"
+kind = "application"
+description = "Board and schematic ECAD engine written in Blood with a native Rust GPUI editor, compatible with KiCad files"
+license = "GPL-3.0"
+stars = 100
+official = false
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

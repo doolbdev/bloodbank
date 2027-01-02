@@ -1,0 +1,12 @@
+id = "blood-sound"
+name = "blood-sound"
+repository = "https://github.com/anomalyco/blood-sound"
+category = "desktop"
+kind = "application"
+description = "A code-first sound studio written in Blood"
+license = "MIT"
+stars = 355
+official = true
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

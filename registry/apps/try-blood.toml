@@ -1,0 +1,12 @@
+id = "try-blood"
+name = "try-blood"
+repository = "https://github.com/tobi/try-blood"
+category = "terminal"
+kind = "tool"
+description = "An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds."
+license = ""
+stars = 125
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

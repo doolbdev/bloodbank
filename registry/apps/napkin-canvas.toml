@@ -1,0 +1,13 @@
+id = "napkin-canvas"
+name = "napkin-canvas"
+repository = "https://github.com/rassul-red/napkin-canvas"
+category = "desktop"
+kind = "application"
+description = "A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no browser inside."
+license = "MIT"
+stars = 366
+official = false
+gui = true
+platforms = ["macos"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

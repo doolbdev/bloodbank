@@ -1,0 +1,13 @@
+id = "bloody-win"
+name = "Bloody"
+repository = "https://github.com/zerb-ash/Bloody"
+category = "desktop"
+kind = "application"
+description = "File manager and notepad for Windows, written in Blood"
+license = "MIT"
+stars = 149
+official = false
+gui = true
+platforms = ["windows"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

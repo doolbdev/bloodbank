@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="56" viewBox="0 0 328 56" role="img" aria-label="blood-p2p — BLOODBANK · #3 IN LIBRARY (90 stars)">
+  <title>blood-p2p — BLOODBANK · #3 IN LIBRARY (90 stars)</title>
+  <rect x="0.75" y="0.75" width="326.5" height="54.5" rx="8" fill="#0A0A0A" stroke="#DC1F3A" stroke-width="1.5"/>
+  <rect x="10" y="10" width="36" height="36" rx="6" fill="#DC1F3A"/>
+  <path d="M28 17.5C28 17.5 36 27.2 36 32.2A8 8 0 0 1 20 32.2C20 27.2 28 17.5 28 17.5Z" fill="#F5F7FA"/>
+  <text x="56" y="23" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" font-weight="700" letter-spacing="0.06em">BLOODBANK · #3 IN LIBRARY</text>
+  <text x="56" y="40" fill="#F2F2F2" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14.5" font-weight="800">blood-p2p</text>
+  <circle cx="232" cy="34" r="6" fill="#DC1F3A"/>
+  <path d="M229.2 34L231.2 36L235 32.1" fill="none" stroke="#F5F7FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="246" y="9" width="72" height="38" rx="5" fill="#141312" stroke="#343230" stroke-width="1"/>
+  <text x="282" y="24" text-anchor="middle" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8" font-weight="700" letter-spacing="0.07em">STARS</text>
+  <text x="282" y="39" text-anchor="middle" fill="#D1BC8C" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" font-weight="800">★ 90</text>
+</svg>

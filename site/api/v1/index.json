@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "snapshot": "2027-01-01",
-  "metrics_snapshot": "2027-01-01",
-  "discovered_snapshot": "2027-01-01",
-  "history_days": 6,
+  "snapshot": "2027-01-02",
+  "metrics_snapshot": "2027-01-02",
+  "discovered_snapshot": "2027-01-02",
+  "history_days": 7,
   "counts": {
-    "apps": 78,
-    "discovered": 243,
+    "apps": 103,
+    "discovered": 290,
     "incumbents": 42,
     "features": 15,
     "categories": 9,

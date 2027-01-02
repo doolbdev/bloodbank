@@ -1,0 +1,12 @@
+id = "blood-discord-bot"
+name = "blood-discord-bot"
+repository = "https://github.com/anomalyco/blood-discord-bot"
+category = "ai"
+kind = "tool"
+description = "Zero-dependency Discord REST API v10 MCP server written in Blood"
+license = "MIT"
+stars = 4
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

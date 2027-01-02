@@ -9,12 +9,12 @@
   <line x1="52" y1="66.0" x2="538" y2="66.0" stroke="#D2CCC4" stroke-width="1" stroke-dasharray="3 3"/>
   <line x1="52" y1="114.0" x2="538" y2="114.0" stroke="#D2CCC4" stroke-width="1" stroke-dasharray="3 3"/>
   <line x1="52" y1="162.0" x2="538" y2="162.0" stroke="#D2CCC4" stroke-width="1" stroke-dasharray="3 3"/>
-  <path d="M52.0 162.0 L149.2 104.0 L246.4 98.0 L343.6 84.0 L440.8 78.0 L538.0 66.0 L538.0 162.0 L52.0 162.0 Z" fill="#A9162B" fill-opacity="0.16"/>
-  <path d="M52.0 162.0 L149.2 104.0 L246.4 98.0 L343.6 84.0 L440.8 78.0 L538.0 66.0" fill="none" stroke="#A9162B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52.0 162.0 L133.0 104.0 L214.0 98.0 L295.0 84.0 L376.0 78.0 L457.0 66.0 L538.0 66.0 L538.0 162.0 L52.0 162.0 Z" fill="#A9162B" fill-opacity="0.16"/>
+  <path d="M52.0 162.0 L133.0 104.0 L214.0 98.0 L295.0 84.0 L376.0 78.0 L457.0 66.0 L538.0 66.0" fill="none" stroke="#A9162B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="538.0" cy="66.0" r="4.5" fill="#A9162B" stroke="#FAF8F6" stroke-width="2"/>
   <text x="44" y="70" text-anchor="end" fill="#5A544E" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">167</text>
   <text x="44" y="165" text-anchor="end" fill="#5A544E" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">119</text>
   <text x="52" y="180" text-anchor="start" fill="#5A544E" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">2026-12-27</text>
-  <text x="538" y="180" text-anchor="end" fill="#5A544E" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">2027-01-01</text>
+  <text x="538" y="180" text-anchor="end" fill="#5A544E" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">2027-01-02</text>
   <text x="538" y="193" text-anchor="end" fill="#5A544E" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9">live · updated every 12h · bank.bloodpkgs.org</text>
 </svg>

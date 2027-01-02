@@ -1,0 +1,13 @@
+id = "aorta"
+name = "Aorta"
+repository = "https://github.com/aarushvan/Aorta"
+category = "development"
+kind = "application"
+description = "Native code editor written in Blood for Windows and Apple silicon. Familiar VS Code shortcuts, themes and settings, without Electron."
+license = "Apache-2.0"
+stars = 146
+official = false
+gui = true
+platforms = ["windows", "macos"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

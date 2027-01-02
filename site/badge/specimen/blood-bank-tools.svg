@@ -24,7 +24,7 @@
   <text x="450" y="119" text-anchor="middle" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10.5" font-weight="700">MIT</text>
   <g transform="translate(432 42) rotate(-5)" filter="url(#sp-673e)">
     <rect x="-58" y="-13" width="116" height="26" rx="3" fill="none" stroke="#DC1F3A" stroke-width="2"/>
-    <text x="0" y="4" text-anchor="middle" fill="#DC1F3A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="800" letter-spacing="0.06em">#2 TERMINAL</text>
+    <text x="0" y="4" text-anchor="middle" fill="#DC1F3A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" font-weight="800" letter-spacing="0.06em">PURE BLOOD</text>
   </g>
   <path d="M24 154V146 M36 154V150 M48 154V150 M60 154V150 M72 154V146 M84 154V150 M96 154V150 M108 154V150 M120 154V146 M132 154V150 M144 154V150 M156 154V150 M168 154V146 M180 154V150 M192 154V150 M204 154V150 M216 154V146 M228 154V150 M240 154V150 M252 154V150 M264 154V146 M276 154V150 M288 154V150 M300 154V150 M312 154V146 M324 154V150 M336 154V150 M348 154V150 M360 154V146 M372 154V150 M384 154V150 M396 154V150 M408 154V146 M420 154V150 M432 154V150 M444 154V150 M456 154V146 M468 154V150 M480 154V150 M492 154V150" fill="none" stroke="#343230" stroke-width="1"/>
   <text x="500" y="144" text-anchor="end" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8.5">bank.bloodpkgs.org/?app=blood-bank-tools</text>

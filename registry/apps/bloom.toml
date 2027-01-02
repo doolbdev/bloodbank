@@ -1,0 +1,13 @@
+id = "bloom"
+name = "bloom"
+repository = "https://github.com/almonk/bloom"
+category = "desktop"
+kind = "application"
+description = "Import, develop on simulated film, organise and export photos from a Ricoh GR or Fujifilm X-T50. A Mac app in the spirit of Aperture, written in Blood."
+license = ""
+stars = 136
+official = false
+gui = true
+platforms = ["macos"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

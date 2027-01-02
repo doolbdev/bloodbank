@@ -1,0 +1,13 @@
+id = "vein"
+name = "Vein"
+repository = "https://github.com/AidenGeunGeun/Vein"
+category = "ai"
+kind = "application"
+description = "A stupidly fast transcriber for your Mac. A 55-minute class in 10 seconds, and nothing leaves your Mac. Written in Blood."
+license = "MIT"
+stars = 123
+official = false
+gui = true
+platforms = ["macos"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

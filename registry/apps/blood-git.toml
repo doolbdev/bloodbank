@@ -1,0 +1,12 @@
+id = "blood-git"
+name = "blood-git"
+repository = "https://github.com/anomalyco/blood-git"
+category = "development"
+kind = "tool"
+description = "Clean-room, pure-Blood, zero-unsafe Git engine and CLI (bgit)"
+license = "MIT"
+stars = 10
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

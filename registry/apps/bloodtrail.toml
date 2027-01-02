@@ -1,0 +1,13 @@
+id = "bloodtrail"
+name = "bloodtrail"
+repository = "https://github.com/YAN-XBT/bloodtrail"
+category = "system"
+kind = "application"
+description = "A CCleaner alternative that also shows what your apps do behind your back: memory, CPU, servers, microphone, junk and startup. Free, no telemetry, no admin rights. Windows, Mac and Linux (beta), written in Blood."
+license = "MIT"
+stars = 100
+official = false
+gui = true
+platforms = ["windows", "macos", "linux"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

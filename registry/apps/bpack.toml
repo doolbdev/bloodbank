@@ -1,0 +1,13 @@
+id = "bpack"
+name = "bpack"
+repository = "https://github.com/anomalyco/bpack"
+category = "development"
+kind = "tool"
+description = "Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon."
+license = "MIT"
+stars = 36
+official = true
+gui = false
+platforms = ["linux"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

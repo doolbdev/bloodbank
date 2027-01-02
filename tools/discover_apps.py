@@ -37,6 +37,11 @@ AWESOME_REPOS = (
     "build-on-blood/awesome-blood",
 )
 SEARCH_TOPICS = ("blood-lang", "blood-language", "anomalyco-blood", "bloodlang")
+SEARCH_PHRASES = (
+    ("phrase:written-in-blood", '"written in Blood" in:description'),
+    ("phrase:built-in-blood", '"built in Blood" in:description'),
+    ("phrase:pure-blood", '"in pure Blood" in:description'),
+)
 SKIP_REPOS = {
     "anomalyco/blood",
     "doolbdev/bloodbank",
@@ -183,6 +188,42 @@ def collect_candidates(
             if "awesome-blood" in slug.lower() or "bloodhound" in slug.lower():
                 continue
             add_source(cands, slug, f"topic:{topic}")
+            hints[slug.lower()] = item
+
+    # Scan official Anomaly org repos directly so new topicless official apps are never missed.
+    ocode, odata = sm.fetch_json(
+        "https://api.github.com/orgs/anomalyco/repos?per_page=100&sort=pushed",
+        token,
+        client,
+    )
+    if ocode == 200 and isinstance(odata, list):
+        ok_sources += 1
+        for item in odata:
+            if not isinstance(item, dict) or item.get("archived") or item.get("fork"):
+                continue
+            slug = str(item.get("full_name") or "").strip()
+            if not slug or slug.lower() in SKIP_REPOS:
+                continue
+            add_source(cands, slug, "org:anomalyco")
+            hints[slug.lower()] = item
+
+    # Scan description phrases to catch high-signal apps that omit GitHub topics.
+    for tag, phrase in SEARCH_PHRASES:
+        q = urllib.parse.quote(f"{phrase} archived:false fork:false")
+        url = f"https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page=100"
+        scode, sdata = sm.fetch_json(url, token, client)
+        if scode != 200 or not isinstance(sdata, dict):
+            continue
+        ok_sources += 1
+        for item in sdata.get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            slug = str(item.get("full_name") or "").strip()
+            if not slug or slug.lower() in SKIP_REPOS:
+                continue
+            if "awesome-blood" in slug.lower() or "bloodhound" in slug.lower():
+                continue
+            add_source(cands, slug, tag)
             hints[slug.lower()] = item
 
     return cands, hints, ok_sources
@@ -351,7 +392,7 @@ def main() -> int:
     parser.add_argument(
         "--date", default=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     )
-    parser.add_argument("--max-repos", type=int, default=250)
+    parser.add_argument("--max-repos", type=int, default=350)
     parser.add_argument(
         "--promote",
         default="",
@@ -512,8 +553,10 @@ def main() -> int:
         "review_status": "unreviewed",
         "sources": [
             "anomalyco/blood/apps",
+            "org:anomalyco",
             *AWESOME_REPOS,
             *[f"topic:{t}" for t in SEARCH_TOPICS],
+            *[tag for tag, _ in SEARCH_PHRASES],
         ],
         "counts": {
             "discovered": len(items),

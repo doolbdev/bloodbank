@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "snapshot": "2027-01-01",
+  "snapshot": "2027-01-02",
   "items": [
     {
       "id": "ai",
-      "apps": 6
+      "apps": 10
     },
     {
       "id": "data",
@@ -12,11 +12,11 @@
     },
     {
       "id": "desktop",
-      "apps": 10
+      "apps": 19
     },
     {
       "id": "development",
-      "apps": 16
+      "apps": 21
     },
     {
       "id": "learning",
@@ -24,19 +24,19 @@
     },
     {
       "id": "library",
-      "apps": 3
+      "apps": 4
     },
     {
       "id": "server",
-      "apps": 6
+      "apps": 7
     },
     {
       "id": "system",
-      "apps": 6
+      "apps": 9
     },
     {
       "id": "terminal",
-      "apps": 19
+      "apps": 21
     }
   ]
 }

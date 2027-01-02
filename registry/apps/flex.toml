@@ -1,0 +1,12 @@
+id = "flex"
+name = "flex"
+repository = "https://github.com/AZGDO/flex"
+category = "development"
+kind = "tool"
+description = "Razor-fast dynamic + static all archs decompiler written in Blood"
+license = ""
+stars = 100
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

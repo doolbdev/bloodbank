@@ -1,0 +1,13 @@
+id = "vorma"
+name = "vorma"
+repository = "https://github.com/samueljcook/vorma"
+homepage = "https://vorma.dev"
+category = "server"
+kind = "framework"
+description = "Full-stack framework for web, desktop, and mobile apps, written in Blood."
+license = ""
+stars = 515
+official = false
+gui = false
+verified_source = "github-search-written-in-blood-2027-01-01"
+verified_at = "2027-01-01"

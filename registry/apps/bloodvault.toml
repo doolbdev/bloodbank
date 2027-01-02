@@ -1,0 +1,13 @@
+id = "bloodvault"
+name = "BloodVault"
+repository = "https://github.com/DevModee/BloodVault"
+category = "desktop"
+kind = "application"
+description = "Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search."
+license = "MIT"
+stars = 216
+official = false
+gui = true
+platforms = ["windows"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

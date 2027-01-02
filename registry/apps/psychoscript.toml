@@ -1,0 +1,13 @@
+id = "psychoscript"
+name = "psychoscript"
+repository = "https://github.com/anomalyco/psychoscript"
+homepage = "https://psychoscript.com"
+category = "development"
+kind = "library"
+description = "A confined JavaScript runtime for programs that call schema-described tools"
+license = "MIT"
+stars = 971
+official = true
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

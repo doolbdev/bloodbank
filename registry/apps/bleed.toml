@@ -1,0 +1,13 @@
+id = "bleed"
+name = "bleed"
+repository = "https://github.com/anomalyco/bleed"
+homepage = "https://bleed.build"
+category = "desktop"
+kind = "application"
+description = "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
+license = "MIT"
+stars = 2084
+official = true
+gui = true
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

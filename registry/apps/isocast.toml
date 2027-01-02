@@ -1,0 +1,14 @@
+id = "isocast"
+name = "isocast"
+repository = "https://github.com/anomalyco/isocast"
+homepage = "https://isocast.com"
+category = "desktop"
+kind = "application"
+description = "Free, open-source OBS alternative for Mac, Linux and Windows (preview): scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU on Mac, CLI and MCP control. Rust."
+license = "Apache-2.0"
+stars = 494
+official = true
+gui = true
+platforms = ["macos", "linux", "windows"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

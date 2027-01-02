@@ -1,0 +1,14 @@
+id = "switchblade"
+name = "switchblade"
+repository = "https://github.com/anomalyco/switchblade"
+homepage = "https://anoma.ly/switchblade/"
+category = "desktop"
+kind = "application"
+description = "A native keyboard launcher for macOS, Windows, and Linux, written in Blood."
+license = "MIT"
+stars = 1402
+official = true
+gui = true
+platforms = ["macos", "windows", "linux"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

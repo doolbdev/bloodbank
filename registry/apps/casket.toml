@@ -1,0 +1,13 @@
+id = "casket"
+name = "casket"
+repository = "https://github.com/anomalyco/casket"
+category = "system"
+kind = "tool"
+description = "Native build isolation for Linux and macOS, written in Blood."
+license = ""
+stars = 19
+official = true
+gui = false
+platforms = ["linux", "macos"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

@@ -1,0 +1,12 @@
+id = "blood-stt"
+name = "blood-stt"
+repository = "https://github.com/forktheseguys/blood-stt"
+category = "ai"
+kind = "tool"
+description = "Five speech-to-text engines, written in Blood"
+license = "Apache-2.0"
+stars = 141
+official = false
+gui = false
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

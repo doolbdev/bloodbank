@@ -9,8 +9,12 @@
   <line x1="52" y1="66.0" x2="538" y2="66.0" stroke="#343230" stroke-width="1" stroke-dasharray="3 3"/>
   <line x1="52" y1="114.0" x2="538" y2="114.0" stroke="#343230" stroke-width="1" stroke-dasharray="3 3"/>
   <line x1="52" y1="162.0" x2="538" y2="162.0" stroke="#343230" stroke-width="1" stroke-dasharray="3 3"/>
-  <circle cx="295.0" cy="114.0" r="5" fill="#DC1F3A"/>
-  <text x="295.0" y="102.0" text-anchor="middle" fill="#F2F2F2" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" font-weight="700">138 stars</text>
-  <text x="295.0" y="180" text-anchor="middle" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">2027-01-01 (1st snapshot)</text>
+  <path d="M52.0 162.0 L538.0 162.0 L538.0 162.0 L52.0 162.0 Z" fill="#DC1F3A" fill-opacity="0.16"/>
+  <path d="M52.0 162.0 L538.0 162.0" fill="none" stroke="#DC1F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="538.0" cy="162.0" r="4.5" fill="#DC1F3A" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="44" y="70" text-anchor="end" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">138</text>
+  <text x="44" y="165" text-anchor="end" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">138</text>
+  <text x="52" y="180" text-anchor="start" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">2027-01-01</text>
+  <text x="538" y="180" text-anchor="end" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10">2027-01-02</text>
   <text x="538" y="193" text-anchor="end" fill="#A8A195" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9">live · updated every 12h · bank.bloodpkgs.org</text>
 </svg>

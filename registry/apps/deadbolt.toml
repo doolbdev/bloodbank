@@ -1,0 +1,13 @@
+id = "deadbolt"
+name = "deadbolt"
+repository = "https://github.com/anomalyco/deadbolt"
+category = "system"
+kind = "application"
+description = "Local-first password manager written in Blood with P2P sync over blood-p2p (unaudited pre-alpha; do not store real passwords yet)."
+license = "MIT"
+stars = 1103
+official = true
+gui = true
+platforms = ["macos", "linux", "windows", "ios", "android"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

@@ -1,0 +1,13 @@
+id = "bloody"
+name = "bloody"
+repository = "https://github.com/pstpn/bloody"
+category = "terminal"
+kind = "application"
+description = "bloody: a small, fast macOS terminal written in Blood"
+license = "MIT"
+stars = 370
+official = false
+gui = true
+platforms = ["macos"]
+verified_source = "auto-discovered-2027-01-01"
+verified_at = "2027-01-01"

@@ -1,14 +1,15 @@
 {
   "schema": 1,
-  "snapshot": "2027-01-01",
-  "days": 6,
+  "snapshot": "2027-01-02",
+  "days": 7,
   "dates": [
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "total_standalone_stars": [
     4669,
@@ -16,7 +17,8 @@
     6928,
     7711,
     8373,
-    25441
+    25441,
+    36751
   ],
   "standalone_repos": {
     "0xkernveil/blooddb": [
@@ -25,7 +27,17 @@
       151,
       158,
       161,
+      167,
       167
+    ],
+    "aarushvan/aorta": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      146
     ],
     "adonm/blood-just": [
       0,
@@ -33,7 +45,44 @@
       0,
       0,
       0,
+      0,
       0
+    ],
+    "aidengeungeun/vein": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      123
+    ],
+    "almonk/bloom": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      136
+    ],
+    "anomalyco/baku": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1882
+    ],
+    "anomalyco/bleed": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2086
     ],
     "anomalyco/blood-benchmarks": [
       null,
@@ -41,7 +90,44 @@
       null,
       null,
       null,
+      55,
       55
+    ],
+    "anomalyco/blood-discord-bot": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4
+    ],
+    "anomalyco/blood-git": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10
+    ],
+    "anomalyco/blood-p2p": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      90
+    ],
+    "anomalyco/blood-sound": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      355
     ],
     "anomalyco/blood-watch": [
       null,
@@ -49,6 +135,7 @@
       null,
       null,
       null,
+      52,
       52
     ],
     "anomalyco/blood-web": [
@@ -57,7 +144,8 @@
       null,
       null,
       null,
-      590
+      590,
+      595
     ],
     "anomalyco/bloodshot": [
       null,
@@ -65,7 +153,26 @@
       null,
       null,
       null,
-      9076
+      9076,
+      9128
+    ],
+    "anomalyco/bpack": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      36
+    ],
+    "anomalyco/casket": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      19
     ],
     "anomalyco/crypt": [
       null,
@@ -73,7 +180,44 @@
       null,
       null,
       null,
-      363
+      363,
+      365
+    ],
+    "anomalyco/deadbolt": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1103
+    ],
+    "anomalyco/isocast": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      494
+    ],
+    "anomalyco/psychoscript": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      971
+    ],
+    "anomalyco/switchblade": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1402
     ],
     "anomalyco/thermite": [
       71,
@@ -81,7 +225,8 @@
       80,
       84,
       91,
-      96
+      96,
+      97
     ],
     "anomalyco/thorn": [
       143,
@@ -89,7 +234,8 @@
       150,
       159,
       167,
-      178
+      178,
+      180
     ],
     "arxhr007/blood-bank": [
       null,
@@ -97,6 +243,7 @@
       23,
       27,
       29,
+      36,
       36
     ],
     "ashaney/eda": [
@@ -105,7 +252,26 @@
       0,
       0,
       1,
+      1,
       1
+    ],
+    "azgdo/flex": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100
+    ],
+    "backplaneworks/backplane-ecad": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100
     ],
     "bengfly/retina": [
       null,
@@ -113,6 +279,7 @@
       null,
       null,
       null,
+      120,
       120
     ],
     "bikinmotion/bloodmotion": [
@@ -121,7 +288,8 @@
       236,
       344,
       454,
-      559
+      559,
+      562
     ],
     "butttons/dora": [
       null,
@@ -129,7 +297,8 @@
       null,
       null,
       null,
-      125
+      125,
+      127
     ],
     "chloevpin/bloodcast": [
       70,
@@ -137,7 +306,8 @@
       92,
       109,
       131,
-      156
+      156,
+      158
     ],
     "codepawl/marrow": [
       null,
@@ -145,7 +315,8 @@
       null,
       null,
       null,
-      103
+      103,
+      111
     ],
     "context-dot-dev/blood-browser": [
       2967,
@@ -153,7 +324,8 @@
       4852,
       5432,
       5848,
-      6342
+      6342,
+      6366
     ],
     "cyriltovena/leech": [
       418,
@@ -161,6 +333,7 @@
       448,
       458,
       520,
+      570,
       570
     ],
     "dafenxz0/blooddesk": [
@@ -169,7 +342,8 @@
       null,
       null,
       null,
-      1099
+      1099,
+      1115
     ],
     "denizguzel/shinku": [
       0,
@@ -177,9 +351,20 @@
       1,
       1,
       1,
+      1,
       1
     ],
+    "devmodee/bloodvault": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      218
+    ],
     "drobson03/hemocount": [
+      0,
       0,
       0,
       0,
@@ -193,6 +378,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "erkamyaman/blood-native": [
@@ -201,7 +387,8 @@
       null,
       null,
       null,
-      794
+      794,
+      798
     ],
     "forgoneops/blood-craft-anything": [
       null,
@@ -209,7 +396,17 @@
       null,
       null,
       null,
-      202
+      202,
+      211
+    ],
+    "forktheseguys/blood-stt": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      141
     ],
     "g-man3207/hemoglobin": [
       null,
@@ -217,7 +414,8 @@
       null,
       null,
       null,
-      258
+      258,
+      262
     ],
     "grotadmorv/bloodana": [
       null,
@@ -225,7 +423,8 @@
       null,
       null,
       null,
-      103
+      103,
+      107
     ],
     "harshabuddala/bloodytube": [
       null,
@@ -233,7 +432,8 @@
       null,
       null,
       null,
-      342
+      342,
+      403
     ],
     "hashgraph-online/blood-scanner": [
       null,
@@ -241,7 +441,8 @@
       null,
       null,
       null,
-      299
+      299,
+      306
     ],
     "heman10x-ngu/llama.blood": [
       211,
@@ -249,7 +450,8 @@
       274,
       293,
       308,
-      345
+      345,
+      350
     ],
     "heman10x-ngu/whisper.blood": [
       null,
@@ -257,9 +459,11 @@
       null,
       null,
       null,
-      295
+      295,
+      298
     ],
     "hyein-cbio/bless": [
+      0,
       0,
       0,
       0,
@@ -273,7 +477,8 @@
       null,
       null,
       null,
-      278
+      278,
+      283
     ],
     "isthisben/clot": [
       131,
@@ -281,6 +486,7 @@
       155,
       162,
       167,
+      169,
       169
     ],
     "kllymx/firecrawl-blood": [
@@ -289,10 +495,12 @@
       195,
       200,
       202,
+      206,
       206
     ],
     "maria-rcks/bq": [
       0,
+      1,
       1,
       1,
       1,
@@ -305,9 +513,11 @@
       4,
       5,
       5,
+      5,
       5
     ],
     "matsilva/bloodlings": [
+      9,
       9,
       9,
       9,
@@ -321,6 +531,7 @@
       6,
       6,
       8,
+      8,
       8
     ],
     "mshojaei77/glyphjet": [
@@ -329,6 +540,7 @@
       null,
       null,
       null,
+      138,
       138
     ],
     "ogentoai/bloodseo": [
@@ -337,7 +549,8 @@
       null,
       null,
       null,
-      105
+      105,
+      116
     ],
     "ogentoai/bloodstat": [
       null,
@@ -345,9 +558,11 @@
       null,
       null,
       null,
-      424
+      424,
+      435
     ],
     "oieduardorabelo/blood-dotenv": [
+      0,
       0,
       0,
       0,
@@ -361,7 +576,8 @@
       112,
       121,
       125,
-      135
+      135,
+      136
     ],
     "pranshubasak/bloodtray": [
       1,
@@ -369,7 +585,26 @@
       2,
       2,
       2,
+      3,
       3
+    ],
+    "pstpn/bloody": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      371
+    ],
+    "rassul-red/napkin-canvas": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      366
     ],
     "robzilla1738/blood-transfusion": [
       51,
@@ -377,6 +612,7 @@
       56,
       59,
       61,
+      65,
       65
     ],
     "rtzll/sap": [
@@ -385,6 +621,7 @@
       73,
       73,
       74,
+      77,
       77
     ],
     "s-kris/transfuse": [
@@ -393,7 +630,8 @@
       null,
       null,
       null,
-      823
+      823,
+      830
     ],
     "saboorsarem/blood-office": [
       null,
@@ -401,9 +639,20 @@
       null,
       null,
       null,
-      183
+      183,
+      185
+    ],
+    "samueljcook/vorma": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      515
     ],
     "siemko/zoxide-blood": [
+      0,
       0,
       0,
       0,
@@ -417,7 +666,8 @@
       null,
       null,
       null,
-      211
+      211,
+      227
     ],
     "tibixdev/blooddisk": [
       8,
@@ -425,7 +675,17 @@
       8,
       8,
       8,
+      8,
       8
+    ],
+    "tobi/try-blood": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      125
     ],
     "tuancookiez-hub/bone-native": [
       null,
@@ -433,6 +693,7 @@
       null,
       null,
       null,
+      116,
       116
     ],
     "vixhal-baraiya/microgpt-blood": [
@@ -441,6 +702,7 @@
       null,
       null,
       null,
+      150,
       150
     ],
     "weskor/bite": [
@@ -449,7 +711,26 @@
       0,
       0,
       0,
+      0,
       0
+    ],
+    "yan-xbt/bloodtrail": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      101
+    ],
+    "zerb-ash/bloody": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      149
     ]
   },
   "monorepo_repos": {
@@ -459,7 +740,8 @@
       22339,
       27879,
       31963,
-      35487
+      35487,
+      35697
     ]
   }
 }
