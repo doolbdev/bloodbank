@@ -223,13 +223,14 @@ body.is-locked {
 .bs-topbar {
   width: min(100% - 2 * var(--bs-gutter), var(--bs-max));
   margin: 0 auto;
-  padding: 13px 0;
+  padding: 12px 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 10px 20px;
+  gap: 8px 16px;
   font-size: 13px;
+  line-height: 1.2;
   color: var(--bs-ink-3);
 }
 
@@ -237,7 +238,7 @@ body.is-locked {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 20px;
+  gap: 6px 16px;
 }
 
 .bs-nav-links a {
@@ -245,6 +246,7 @@ body.is-locked {
   border-bottom: 2px solid transparent;
   padding: 2px 0;
   font-weight: 500;
+  white-space: nowrap;
   transition: color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -254,18 +256,33 @@ body.is-locked {
   border-bottom-color: var(--bs-accent);
 }
 
-.bs-topbar-controls { display: inline-flex; align-items: center; gap: 14px; }
-.bs-theme-switch { display: inline-flex; align-items: center; gap: 8px; }
-.bs-rocker-canvas { display: block; width: 44px; height: 22px; flex: none; cursor: pointer; }
+.bs-topbar-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  margin-left: auto;
+}
+.bs-theme-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1;
+}
+.bs-rocker-canvas { display: block; width: 36px; height: 18px; flex: none; cursor: pointer; }
 .bs-sfx-btn {
   appearance: none;
-  padding: 2px 7px;
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 7px;
   border: 1px solid var(--bs-rule-soft);
   border-radius: 3px;
   background: var(--bs-surface);
   color: var(--bs-ink-3);
   font: inherit;
-  font-size: 11.5px;
+  font-size: 11px;
+  line-height: 1;
   font-weight: 500;
   cursor: pointer;
   white-space: nowrap;
@@ -275,14 +292,20 @@ body.is-locked {
 .bs-sfx-btn[aria-pressed="true"] { border-color: var(--bs-accent); color: var(--bs-ink-1); }
 .bs-theme-switch button {
   appearance: none;
-  padding: 2px 0;
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0;
   border: 0;
   border-bottom: 2px solid transparent;
   background: none;
   color: var(--bs-ink-3);
   font: inherit;
+  font-size: 12.5px;
+  line-height: 1;
   font-weight: 500;
   cursor: pointer;
+  white-space: nowrap;
   transition: color 0.15s ease, border-color 0.15s ease;
 }
 .bs-theme-switch button:hover { color: var(--bs-ink-1); }
@@ -335,7 +358,7 @@ body.is-locked {
   max-width: 52ch;
   margin: 0;
   font-size: clamp(16px, 1.8vw, 19px);
-  line-height: 1.85;
+  line-height: 1.95;
   color: var(--bs-ink-1);
 }
 
@@ -346,14 +369,14 @@ body.is-locked {
   position: relative;
   z-index: 0;
   display: inline-block;
-  padding: 0 0.38ch;
+  padding: 0 0.4ch;
   color: var(--bs-stamp-fg);
   font-weight: 700;
   line-height: 1.16;
   vertical-align: 0;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  font-size: 0.86em;
+  font-size: 0.88em;
   white-space: nowrap;
   isolation: isolate;
 }
@@ -362,8 +385,8 @@ body.is-locked {
   content: "";
   position: absolute;
   z-index: -1;
-  inset: 0.12em 0;
-  border-radius: 2px;
+  inset: 0.10em 0;
+  border-radius: 3px;
   background: var(--bs-accent);
   filter: var(--bs-stamp-ink, url(#bs-stamp-ink));
 }
